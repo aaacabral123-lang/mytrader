@@ -1,39 +1,5 @@
 {
-  "as_of": "2026-11-29T17:05:00Z",
-  "items": [
-    {
-      "id": "rss:37a9992d-22fe-3c12-b5eb-b395ef30665b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "C",
-      "title": "B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
-      "summary": "The analyst fair value estimate for B3 Brasil Bolsa Balc\u00e3o has changed from R$21.86 to R$17.89, while current price targets now fall within a narrower range of about R$15 to R$17.50. This revision indicates more cautious perspectives on how restrictive monetary conditions and softer confidence could affect trading volumes and earnings power in the near term. Read on to see how these updated targets fit into a broader narrative you can monitor over the coming months. Analyst Price Targets...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/b3-bovespa-b3sa3-stock-sees-160758067.html?.tsrc=rss",
-      "time": "2026-11-29T16:07:58+00:00",
-      "touches": [
-        "C"
-      ],
-      "tags": [
-        "earnings",
-        "analyst"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:ce201e05-30ce-3587-8d5b-c58b11ddbc9f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "JPMorgan, Barclays Left Failed COP Eyeing \u2018Significant\u2019 Opportunities",
-      "summary": "The year\u2019s most consequential climate talks may just have imploded, but the senior bankers attending them say they identified plenty of openings to strike deals.",
-      "link": "https://finance.yahoo.com/energy/articles/jpmorgan-barclays-left-failed-cop-140000983.html?.tsrc=rss",
-      "time": "2026-11-29T14:00:00+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-11-29T17:35:00Z",
+  "items": [],
   "atencao": []
 }
