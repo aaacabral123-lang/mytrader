@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-11-29T01:35:00Z",
-  "items": [],
+  "as_of": "2026-11-29T02:05:00Z",
+  "items": [
+    {
+      "id": "rss:e8966023-a217-32f6-ac83-469da3ae9ff6",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "Hexagon (OM:HEXA B) Stock Sees Modest Fair Value Lift As Analysts Raise Targets",
+      "summary": "Hexagon\u2019s updated fair value has shifted from SEK 104.03 to SEK 110.08, which gives you a fresh reference point for thinking about the stock\u2019s price targets. That move lines up with recent analyst research that clusters price targets in the SEK 95 to SEK 125 range and highlights different views on how much upside is already reflected in the share price. Read on to see what is driving these changes and how you can track the evolving Hexagon narrative over time. Analyst Price Targets don't...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hexagon-om-hexa-b-stock-011311926.html?.tsrc=rss",
+      "time": "2026-11-29T01:13:11+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
