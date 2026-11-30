@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-30T13:05:00Z",
+  "as_of": "2026-11-30T13:35:00Z",
   "items": [
     {
-      "id": "rss:978d59ed-6676-3e3e-9b9f-c7ff90ce1774",
+      "id": "rss:e04d04e7-f56d-38d4-8bd2-78a99080a607",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "XOM",
-      "title": "Tanker Stocks Have Soared. Why It May Be Time to Switch Ships.",
-      "summary": "Product tanker companies may hold up better than their crude counterparts if shipping normalizes.",
-      "link": "https://finance.yahoo.com/m/978d59ed-6676-3e3e-9b9f-c7ff90ce1774/tanker-stocks-have-soared..html?.tsrc=rss",
-      "time": "2026-11-30T10:55:00+00:00",
+      "ticker": "JPM",
+      "title": "J.P. Morgan cuts Logitech to underweight on growth, cost worries; shares down 3%",
+      "summary": "Investing.com -- Swiss peripherals maker Logitech International\u2019s shares were down over 3% on Monday after J.P. Morgan cut its rating to \"underweight\" from \"neutral,\u201d saying it expects slower revenue growth and rising costs to squeeze profit.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-cuts-logitech-130222791.html?.tsrc=rss",
+      "time": "2026-11-30T13:02:22+00:00",
       "touches": [
-        "XOM"
+        "JPM"
       ],
       "tags": [],
       "new": true
