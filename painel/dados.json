@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-30T16:35:03Z",
+  "as_of": "2026-11-30T17:05:04Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4684.67,
+  "total": 4686.09,
   "invested": 0,
   "cash": 0.0,
-  "change": -315.33,
-  "change_pct": -6.31,
+  "change": -313.91,
+  "change_pct": -6.28,
   "positions": [],
   "targets": [
     {
@@ -26,18 +26,18 @@
   "pares": {
     "start": 4627.69,
     "cash": 2529.51,
-    "value": 4684.67,
-    "change": 56.98,
-    "change_pct": 1.23,
+    "value": 4686.09,
+    "change": 58.4,
+    "change_pct": 1.26,
     "positions": [
       {
         "symbol": "FDX",
         "qty": 0.921045186,
         "avg": 318.106,
-        "price": 312.83,
-        "value": 288.13,
-        "pl": -4.86,
-        "pl_pct": -1.66,
+        "price": 313.2901,
+        "value": 288.55,
+        "pl": -4.44,
+        "pl_pct": -1.51,
         "since": "2026-11-18",
         "pair": "UPS/FDX"
       },
@@ -45,10 +45,10 @@
         "symbol": "JPM",
         "qty": 2.924829803,
         "avg": 317.28,
-        "price": 323.6,
-        "value": 946.47,
-        "pl": 18.48,
-        "pl_pct": 1.99,
+        "price": 323.94,
+        "value": 947.47,
+        "pl": 19.48,
+        "pl_pct": 2.1,
         "since": "2026-11-25",
         "pair": "JPM/BAC"
       },
@@ -68,8 +68,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4739.99,
-    "change_pct": -5.2
+    "value": 4744.86,
+    "change_pct": -5.1
   },
   "long_term": false,
   "regime": {
@@ -1746,6 +1746,11 @@
       "t": "2026-11-30T16:35:03Z",
       "v": 4684.67,
       "b": 4739.99
+    },
+    {
+      "t": "2026-11-30T17:05:04Z",
+      "v": 4686.09,
+      "b": 4744.86
     }
   ],
   "report": "trader/relatorios/2026-11-30.md",
