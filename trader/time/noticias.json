@@ -1,32 +1,17 @@
 {
-  "as_of": "2026-11-30T15:35:00Z",
+  "as_of": "2026-11-30T16:05:00Z",
   "items": [
     {
-      "id": "rss:d7b76b3e-17e7-35c5-8016-fdc0a7eba762",
+      "id": "rss:2fcbda51-f393-3129-a18e-0ee08582544c",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "C",
-      "title": "S&P 500 technical outlook: 7,600 and the 50 SMA are the next test",
-      "summary": "Investing.com -- Stabilization could unlock the next leg higher, with the S&P 500 potentially setting its sights on 7,600.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-technical-outlook-7-150328418.html?.tsrc=rss",
-      "time": "2026-11-30T15:03:28+00:00",
+      "ticker": "VOO",
+      "title": "Equity ETFs to Keep on Your Radar for the Long Term",
+      "summary": "Market volatility, inflation and AI uncertainty make a long-term strategy worth considering. Explore ETFs to buy and hold for long-term growth and diversification.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-etfs-keep-radar-long-144100108.html?.tsrc=rss",
+      "time": "2026-11-30T14:41:00+00:00",
       "touches": [
-        "C"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:019a6357-854e-3a18-9c80-24cce160dd58",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "HSBC's India Restructuring Gains Pace Amid Cost-Cutting Push",
-      "summary": "HSBC is consolidating its finance support functions in India to boost efficiency and accelerate AI adoption as part of its broader $2-billion cost-saving push.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/hsbcs-india-restructuring-gains-pace-142100528.html?.tsrc=rss",
-      "time": "2026-11-30T14:21:00+00:00",
-      "touches": [
-        "JPM"
+        "VOO"
       ],
       "tags": [],
       "new": true

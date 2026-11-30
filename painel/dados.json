@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-30T15:35:05Z",
+  "as_of": "2026-11-30T16:05:11Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4671.11,
+  "total": 4676.72,
   "invested": 0,
   "cash": 0.0,
-  "change": -328.89,
-  "change_pct": -6.58,
+  "change": -323.28,
+  "change_pct": -6.47,
   "positions": [],
   "targets": [
     {
@@ -26,18 +26,18 @@
   "pares": {
     "start": 4627.69,
     "cash": 2529.51,
-    "value": 4671.11,
-    "change": 43.42,
-    "change_pct": 0.94,
+    "value": 4676.72,
+    "change": 49.03,
+    "change_pct": 1.06,
     "positions": [
       {
         "symbol": "FDX",
         "qty": 0.921045186,
         "avg": 318.106,
-        "price": 311.35,
-        "value": 286.77,
-        "pl": -6.22,
-        "pl_pct": -2.12,
+        "price": 312.14,
+        "value": 287.5,
+        "pl": -5.49,
+        "pl_pct": -1.88,
         "since": "2026-11-18",
         "pair": "UPS/FDX"
       },
@@ -45,10 +45,10 @@
         "symbol": "JPM",
         "qty": 2.924829803,
         "avg": 317.28,
-        "price": 322.8,
-        "value": 944.14,
-        "pl": 16.15,
-        "pl_pct": 1.74,
+        "price": 323.3,
+        "value": 945.6,
+        "pl": 17.61,
+        "pl_pct": 1.9,
         "since": "2026-11-25",
         "pair": "JPM/BAC"
       },
@@ -56,10 +56,10 @@
         "symbol": "VZ",
         "qty": 19.544860994,
         "avg": 47.48,
-        "price": 46.595,
-        "value": 910.69,
-        "pl": -17.3,
-        "pl_pct": -1.86,
+        "price": 46.77,
+        "value": 914.11,
+        "pl": -13.88,
+        "pl_pct": -1.49,
         "since": "2026-11-25",
         "pair": "T/VZ"
       }
@@ -68,8 +68,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4729.36,
-    "change_pct": -5.41
+    "value": 4738.57,
+    "change_pct": -5.23
   },
   "long_term": false,
   "regime": {
@@ -1736,6 +1736,11 @@
       "t": "2026-11-30T15:35:05Z",
       "v": 4671.11,
       "b": 4729.36
+    },
+    {
+      "t": "2026-11-30T16:05:11Z",
+      "v": 4676.72,
+      "b": 4738.57
     }
   ],
   "report": "trader/relatorios/2026-11-30.md",
