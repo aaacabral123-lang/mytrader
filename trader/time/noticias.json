@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-11-30T00:35:00Z",
-  "items": [
-    {
-      "id": "rss:27b1ac7c-303e-3df1-9347-c14a88ac3fe7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "3 Australian Dividend Stocks With Yield Up To 3%",
-      "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html?.tsrc=rss",
-      "time": "2026-11-30T00:13:24+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-11-30T01:05:00Z",
+  "items": [],
   "atencao": []
 }
