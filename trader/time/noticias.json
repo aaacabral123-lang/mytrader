@@ -1,36 +1,52 @@
 {
-  "as_of": "2026-11-30T14:35:00Z",
+  "as_of": "2026-11-30T15:05:00Z",
   "items": [
     {
-      "id": "rss:7deff839-15f1-30fa-80a6-26d9986152a3",
+      "id": "rss:ddff877d-4285-3bf0-8822-1efc6198969f",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "XOM",
-      "title": "What Winter Gas Demand Means For Funds With Oil And Gas Exposure",
-      "summary": "Oil and gas ETFs can look identical at a glance. You see similar names, similar tickers, and it feels safe to pick one and move on. Then you discover one fund was mostly a bet on producers tied to liquefied natural gas shipments, while another leaned on miners, pipelines or refiners. That mismatch matters now because disrupted LNG flows from the Persian Gulf and rising winter demand change how much gas buyers need and where they source it. With Qatar\u2019s exports curtailed and global data...",
-      "link": "https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html?.tsrc=rss",
-      "time": "2026-11-30T14:11:37+00:00",
+      "ticker": "FDX",
+      "title": "RouteSmart and Founders Honored With Prestigious 2026 INFORMS Impact Prize",
+      "summary": "COLUMBIA, Md., November 30, 2026--RouteSmart \u2013 a FedEx Company \u2013 a global leader in route planning and optimization solutions, announced today that it has been awarded the prestigious 2026 INFORMS Impact Prize. Bestowed by the Institute for Operations Research and the Management Sciences (INFORMS), the accolade honors contributions that have delivered sustained, widespread, and transformative impact on the practical application of operations research.",
+      "link": "https://finance.yahoo.com/small-business/articles/routesmart-founders-honored-prestigious-2026-150000399.html?.tsrc=rss",
+      "time": "2026-11-30T15:00:00+00:00",
       "touches": [
-        "XOM"
+        "FDX"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:70a159b1-4d1c-3ef4-aa80-5dff8b0e0541",
+      "id": "rss:864cddc4-3600-3881-a755-99a61c20b2a4",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "C",
-      "title": "JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
-      "summary": "JPM's superior profitability, diversified revenues and capital strength support its premium valuation, but rising costs and slowing earnings growth weigh.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-shares-trade-premium-valuation-125600169.html?.tsrc=rss",
-      "time": "2026-11-30T12:56:00+00:00",
+      "ticker": "VZ",
+      "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
+      "summary": "The firm sees SpaceX launching as a fourth U.S. carrier in late 2028",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/arete-downgrades-t-verizon-spacex-144957204.html?.tsrc=rss",
+      "time": "2026-11-30T14:49:57+00:00",
       "touches": [
-        "C",
-        "JPM"
+        "VZ"
       ],
       "tags": [
-        "earnings"
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:1ee4294c-0b55-3113-a7b2-9184ad71622e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "VZ",
+      "title": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
+      "summary": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html?.tsrc=rss",
+      "time": "2026-11-30T14:41:39+00:00",
+      "touches": [
+        "VZ"
+      ],
+      "tags": [
+        "analyst"
       ],
       "new": true
     }
