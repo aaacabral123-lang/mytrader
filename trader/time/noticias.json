@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-11-30T22:05:00Z",
-  "items": [
-    {
-      "id": "rss:a18f8046-9b34-3e47-a699-9833b71aadc3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VOO",
-      "title": "AI In Healthcare Good For Portfolio, Society: Nardini",
-      "summary": "Paisley Nardini, head of investment strategy at Tema ETFs, joins Scarlet Fu and Eric Balchunas on \"Bloomberg ETF IQ.\" They discuss the growth opportunities in the healthcare sector, the dangers of passively managed ETFs, and her belief that AI adoption in the healthcare sector is good for investor portfolios and society in general.",
-      "link": "https://finance.yahoo.com/video/ai-healthcare-good-portfolio-society-200404491.html?.tsrc=rss",
-      "time": "2026-11-30T20:04:04+00:00",
-      "touches": [
-        "VOO"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-11-30T22:35:00Z",
+  "items": [],
   "atencao": []
 }
