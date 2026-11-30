@@ -3,12 +3,20 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "C",
-      "side": "sell",
-      "qty": "8.18530605",
+      "symbol": "CL",
+      "side": "buy",
+      "notional": "937",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: a dist\u00e2ncia de C/WFC voltou ao normal (z -0.00)"
+      "why": "pares, entrada: CL ficou para tr\u00e1s de PG (z 2.05, correla\u00e7\u00e3o 0.78)"
+    },
+    {
+      "symbol": "HD",
+      "side": "buy",
+      "notional": "937",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "pares, entrada: HD ficou para tr\u00e1s de LOW (z -1.78, correla\u00e7\u00e3o 0.93)"
     }
   ]
 }
