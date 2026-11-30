@@ -4,11 +4,11 @@
   "results": [
     {
       "index": 1,
-      "symbol": "XOM",
+      "symbol": "C",
       "side": "sell",
-      "amount": "1.820128869 shares",
-      "value_usd": 297.41,
-      "fingerprint": "3dac62e5ced3bb88",
+      "amount": "8.18530605 shares",
+      "value_usd": 950.89,
+      "fingerprint": "4308ac7d264262b5",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 1580.33,
-  "prices_as_of": "2026-11-30T14:35:14Z",
-  "checked_at": "2026-11-30T14:35:16",
+  "cash_after": 2530.0,
+  "prices_as_of": "2026-11-30T15:35:05Z",
+  "checked_at": "2026-11-30T15:35:07",
   "orders_file": "trader/pares/orders.json"
 }

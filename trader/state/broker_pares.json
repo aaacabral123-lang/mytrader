@@ -159,6 +159,16 @@
       "id": "ce3bc517-d52d-4c1c-87bc-040149e86a9a",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+    },
+    {
+      "date": "2026-11-30",
+      "at": "2026-11-30T15:35:05Z",
+      "status": "placed",
+      "symbol": "C",
+      "side": "sell",
+      "id": "c282575e-c96e-4d57-a9ba-cebcb928082b",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de C/WFC voltou ao normal (z -0.00)"
     }
   ]
 }

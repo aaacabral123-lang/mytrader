@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "XOM",
+      "symbol": "C",
       "side": "sell",
-      "qty": "1.820128869",
+      "qty": "8.18530605",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de C/WFC voltou ao normal (z -0.00)"
     }
   ]
 }

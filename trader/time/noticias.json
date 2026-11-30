@@ -1,53 +1,34 @@
 {
-  "as_of": "2026-11-30T15:05:00Z",
+  "as_of": "2026-11-30T15:35:00Z",
   "items": [
     {
-      "id": "rss:ddff877d-4285-3bf0-8822-1efc6198969f",
+      "id": "rss:d7b76b3e-17e7-35c5-8016-fdc0a7eba762",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "FDX",
-      "title": "RouteSmart and Founders Honored With Prestigious 2026 INFORMS Impact Prize",
-      "summary": "COLUMBIA, Md., November 30, 2026--RouteSmart \u2013 a FedEx Company \u2013 a global leader in route planning and optimization solutions, announced today that it has been awarded the prestigious 2026 INFORMS Impact Prize. Bestowed by the Institute for Operations Research and the Management Sciences (INFORMS), the accolade honors contributions that have delivered sustained, widespread, and transformative impact on the practical application of operations research.",
-      "link": "https://finance.yahoo.com/small-business/articles/routesmart-founders-honored-prestigious-2026-150000399.html?.tsrc=rss",
-      "time": "2026-11-30T15:00:00+00:00",
+      "ticker": "C",
+      "title": "S&P 500 technical outlook: 7,600 and the 50 SMA are the next test",
+      "summary": "Investing.com -- Stabilization could unlock the next leg higher, with the S&P 500 potentially setting its sights on 7,600.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-technical-outlook-7-150328418.html?.tsrc=rss",
+      "time": "2026-11-30T15:03:28+00:00",
       "touches": [
-        "FDX"
+        "C"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:864cddc4-3600-3881-a755-99a61c20b2a4",
+      "id": "rss:019a6357-854e-3a18-9c80-24cce160dd58",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "VZ",
-      "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
-      "summary": "The firm sees SpaceX launching as a fourth U.S. carrier in late 2028",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/arete-downgrades-t-verizon-spacex-144957204.html?.tsrc=rss",
-      "time": "2026-11-30T14:49:57+00:00",
+      "ticker": "JPM",
+      "title": "HSBC's India Restructuring Gains Pace Amid Cost-Cutting Push",
+      "summary": "HSBC is consolidating its finance support functions in India to boost efficiency and accelerate AI adoption as part of its broader $2-billion cost-saving push.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hsbcs-india-restructuring-gains-pace-142100528.html?.tsrc=rss",
+      "time": "2026-11-30T14:21:00+00:00",
       "touches": [
-        "VZ"
+        "JPM"
       ],
-      "tags": [
-        "analyst"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:1ee4294c-0b55-3113-a7b2-9184ad71622e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
-      "summary": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html?.tsrc=rss",
-      "time": "2026-11-30T14:41:39+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [
-        "analyst"
-      ],
+      "tags": [],
       "new": true
     }
   ],
