@@ -1,19 +1,51 @@
 {
-  "as_of": "2026-11-30T18:05:00Z",
+  "as_of": "2026-11-30T18:35:00Z",
   "items": [
     {
-      "id": "rss:383bb3b0-95cb-3e33-9b4e-21fc659ac43f",
+      "id": "rss:0ff8683f-56a3-3014-bd70-0d84ae5c0483",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "JPM",
-      "title": "JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still Undervalued?",
-      "summary": "JPMorgan Chase (JPM) has been active in the bond market, recently issuing a series of fixed income securities with coupons between 5.65% and 6.55%, while investors consider the implications for the stock. Those bond issues arrive as JPMorgan Chase\u2019s recent 7 day share price return of 1.99% has started to claw back some of the pressure from a 30 day share price decline of 4.18% and a 90 day share price drop of 9.01%. At the same time, a 1 year total shareholder return of 6.56% and a 5 year...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-issues-fresh-171224607.html?.tsrc=rss",
-      "time": "2026-11-30T17:12:24+00:00",
+      "title": "JPMorgan Names ASML Its Top European Chip Stock",
+      "summary": "ASML Stock Has Taken a Beating. JPMorgan Says Chip Demand Could Fuel Its Comeback",
+      "link": "https://finance.yahoo.com/technology/articles/jpmorgan-names-asml-top-european-182723099.html?.tsrc=rss",
+      "time": "2026-11-30T18:27:23+00:00",
       "touches": [
         "JPM"
       ],
       "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:19ef53ad-8d69-35be-8357-f40e84896e2a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement",
+      "summary": "JPMorgan Chase (NYSE:JPM) and several other Wall Street banks agreed to pay more than US$400 million to settle allegations of rigging interest rates on municipal bonds. The settlement resolves long running claims that major dealers colluded to manipulate bidding processes affecting costs for US municipalities and public agencies. The agreement brings an end to a significant legal dispute over municipal bond interest rate practices that had been ongoing for years. This large municipal bond...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-joins-400-180842426.html?.tsrc=rss",
+      "time": "2026-11-30T18:08:42+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6a237b3d-ef9b-3716-89b3-1b9fac875981",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "VOO",
+      "title": "Which ETFs Give You NVIDIA Without Tying You To Just One Stock?",
+      "summary": "You can own NVIDIA outright or hold it inside a fund. Buying a single stock ties your results closely to that one business. That includes company specific issues such as a very jumpy share price over recent months compared with the wider US market, or Simply Wall St\u2019s flag about a high level of non cash earnings. An ETF that owns NVIDIA alongside many other holdings softens how much those single company swings shape your portfolio, and softens the upside too. Fresh news gives you a concrete...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-nvidia-without-tying-just-180749473.html?.tsrc=rss",
+      "time": "2026-11-30T18:07:49+00:00",
+      "touches": [
+        "VOO"
+      ],
+      "tags": [
+        "earnings"
+      ],
       "new": true
     }
   ],
