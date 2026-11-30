@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-11-30T13:35:00Z",
-  "items": [
-    {
-      "id": "rss:e04d04e7-f56d-38d4-8bd2-78a99080a607",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "J.P. Morgan cuts Logitech to underweight on growth, cost worries; shares down 3%",
-      "summary": "Investing.com -- Swiss peripherals maker Logitech International\u2019s shares were down over 3% on Monday after J.P. Morgan cut its rating to \"underweight\" from \"neutral,\u201d saying it expects slower revenue growth and rising costs to squeeze profit.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-cuts-logitech-130222791.html?.tsrc=rss",
-      "time": "2026-11-30T13:02:22+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-11-30T14:05:00Z",
+  "items": [],
   "atencao": []
 }
