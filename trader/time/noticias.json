@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-11-30T08:05:00Z",
-  "items": [],
+  "as_of": "2026-11-30T08:35:00Z",
+  "items": [
+    {
+      "id": "rss:be64708d-63d7-333b-8d83-25306b97da82",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "JPMorgan's Batra Sees AI Rally Extending Into 2027",
+      "summary": "Rajiv Batra says demand continues to outpace supply and the AI cycle shows few signs of peaking. He remains overweight Korea and Taiwan, where earnings growth is expected to outpace India.",
+      "link": "https://finance.yahoo.com/video/jpmorgans-batra-sees-ai-rally-074559250.html?.tsrc=rss",
+      "time": "2026-11-30T07:45:59+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
