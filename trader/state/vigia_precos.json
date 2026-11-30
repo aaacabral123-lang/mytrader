@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T16:05:09Z",
+  "as_of": "2026-11-30T16:35:02Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
@@ -24,12 +24,12 @@
     "XLB": 49.81,
     "XLY": 119.25,
     "DIA": 494.92,
-    "FDX": 312.168,
+    "FDX": 312.68,
     "XLV": 180.44,
     "MRK": 141.715,
     "C": 116.18,
-    "JPM": 323.3,
-    "VZ": 46.769
+    "JPM": 323.52,
+    "VZ": 47.1
   },
   "detail": {
     "ADBE": {
@@ -139,7 +139,7 @@
     },
     "FDX": {
       "prev_close": 311.6,
-      "time": "2026-11-30T16:04:32Z",
+      "time": "2026-11-30T16:34:35Z",
       "source": "yahoo"
     },
     "XLV": {
@@ -159,12 +159,12 @@
     },
     "JPM": {
       "prev_close": 322.96,
-      "time": "2026-11-30T16:05:09Z",
+      "time": "2026-11-30T16:34:57Z",
       "source": "yahoo"
     },
     "VZ": {
       "prev_close": 47.54,
-      "time": "2026-11-30T16:05:08Z",
+      "time": "2026-11-30T16:35:02Z",
       "source": "yahoo"
     }
   }
