@@ -1,5 +1,39 @@
 {
-  "as_of": "2026-11-30T14:05:00Z",
-  "items": [],
+  "as_of": "2026-11-30T14:35:00Z",
+  "items": [
+    {
+      "id": "rss:7deff839-15f1-30fa-80a6-26d9986152a3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "What Winter Gas Demand Means For Funds With Oil And Gas Exposure",
+      "summary": "Oil and gas ETFs can look identical at a glance. You see similar names, similar tickers, and it feels safe to pick one and move on. Then you discover one fund was mostly a bet on producers tied to liquefied natural gas shipments, while another leaned on miners, pipelines or refiners. That mismatch matters now because disrupted LNG flows from the Persian Gulf and rising winter demand change how much gas buyers need and where they source it. With Qatar\u2019s exports curtailed and global data...",
+      "link": "https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html?.tsrc=rss",
+      "time": "2026-11-30T14:11:37+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:70a159b1-4d1c-3ef4-aa80-5dff8b0e0541",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "C",
+      "title": "JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
+      "summary": "JPM's superior profitability, diversified revenues and capital strength support its premium valuation, but rising costs and slowing earnings growth weigh.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-shares-trade-premium-valuation-125600169.html?.tsrc=rss",
+      "time": "2026-11-30T12:56:00+00:00",
+      "touches": [
+        "C",
+        "JPM"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }

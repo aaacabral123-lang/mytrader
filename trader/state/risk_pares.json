@@ -1,46 +1,24 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "VZ",
-      "side": "buy",
-      "amount": "$928",
-      "value_usd": 928.0,
-      "fingerprint": "835a2032506f94b2",
-      "verdict": "PASS",
-      "reasons": [],
-      "warnings": []
-    },
-    {
-      "index": 2,
-      "symbol": "JPM",
-      "side": "buy",
-      "amount": "$928",
-      "value_usd": 928.0,
-      "fingerprint": "50b55694ab81b325",
-      "verdict": "PASS",
-      "reasons": [],
-      "warnings": []
-    },
-    {
-      "index": 3,
-      "symbol": "C",
-      "side": "buy",
-      "amount": "$928",
-      "value_usd": 928.0,
-      "fingerprint": "88f2fc8af79451e9",
+      "symbol": "XOM",
+      "side": "sell",
+      "amount": "1.820128869 shares",
+      "value_usd": 297.41,
+      "fingerprint": "3dac62e5ced3bb88",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
     }
   ],
-  "pass": 3,
+  "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 1282.89,
-  "prices_as_of": "2026-11-25T20:05:03Z",
-  "checked_at": "2026-11-25T20:05:04",
+  "cash_after": 1580.33,
+  "prices_as_of": "2026-11-30T14:35:14Z",
+  "checked_at": "2026-11-30T14:35:16",
   "orders_file": "trader/pares/orders.json"
 }
