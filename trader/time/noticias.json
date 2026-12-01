@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-01T16:05:00Z",
-  "items": [
-    {
-      "id": "rss:71ef0f54-d4d5-3d6e-bbaa-ee107f2be0be",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Can Kimberly-Clark's Powering Care Model Revive Growth at Kenvue?",
-      "summary": "Kimberly-Clark's Powering Care strategy aims to revive Kenvue's growth through science-backed innovation, wider brand reach and disciplined commercial execution.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clarks-powering-care-model-143900062.html?.tsrc=rss",
-      "time": "2026-12-01T14:39:00+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T16:35:00Z",
+  "items": [],
   "atencao": []
 }
