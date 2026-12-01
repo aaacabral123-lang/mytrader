@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-01T12:35:00Z",
-  "items": [
-    {
-      "id": "rss:86b2988f-432f-3c80-b4cc-4e7c484ceb6f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "J.P. Morgan names top European software picks as \u2019SaaSpocalypse\u2019 theme fades",
-      "summary": "Investing.com -- J.P. Morgan named four European software companies as its top picks for 2027, saying the AI-driven selloff that hit the sector in 2026 has not shown up in company financials and that it expects earnings per share to grow more than 10% at many of them.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html?.tsrc=rss",
-      "time": "2026-12-01T11:47:35+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:85187dae-f023-3c54-aecf-ca429173a456",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "JPMorgan Tops FSB's G-SIB List: What Does It Mean for Investors?",
-      "summary": "JPM retains its top spot on the FSB's G-SIB list, highlighting its global reach as rising capital requirements could weigh on growth and shareholder returns.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-tops-fsbs-g-sib-110100454.html?.tsrc=rss",
-      "time": "2026-12-01T11:01:00+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T13:05:00Z",
+  "items": [],
   "atencao": []
 }
