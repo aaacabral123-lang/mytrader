@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-01T08:35:00Z",
-  "items": [],
+  "as_of": "2026-12-01T09:05:00Z",
+  "items": [
+    {
+      "id": "rss:78a2ce65-f1a6-30cd-81d7-f53d90d4be50",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook",
+      "summary": "Investing.com -- JPMorgan downgraded Lufthansa to Underweight and named Maersk as the stock most at risk in its 2027 outlook for European transport, citing rising supply across the sector.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-lufthansa-sees-maersk-085620720.html?.tsrc=rss",
+      "time": "2026-12-01T08:56:20+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
