@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-01T19:05:00Z",
-  "items": [
-    {
-      "id": "rss:f29cd3d5-455c-31f7-91dd-765848aadbeb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan",
-      "summary": "A new Wall Street quantitative screen shows major mega-cap names diverging sharply across momentum, stability, and defense.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-drops-blunt-verdict-eli-183056907.html?.tsrc=rss",
-      "time": "2026-12-01T18:30:56+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T19:34:45Z",
+  "items": [],
   "atencao": []
 }
