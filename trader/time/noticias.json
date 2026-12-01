@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-01T17:05:00Z",
-  "items": [
-    {
-      "id": "rss:ad3b4b12-ad38-3024-8efc-18f38e6b486b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "FDX",
-      "title": "Time Critical Healthcare Express Logistics - Global Strategic Business Report 2026: Capitalize on 14.1% CAGR and a $24.3 Billion Market by 2032; Outmaneuver DHL Express, FedEx, CEVA Logistics and DSV",
-      "summary": "IoT cold chains, AI routing, drones, micro-mobility and blockchain tracking are transforming urgent healthcare delivery as biologics and precision diagnostics drive demand.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Time Critical Healthcare Express Logistics - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global time-critical healthcare express logistics market was valued at US$9.7 billion in 2025 and is projected to reach US$24.3 billion by 2032,",
-      "link": "https://finance.yahoo.com/healthcare/articles/time-critical-healthcare-express-logistics-164300027.html?.tsrc=rss",
-      "time": "2026-12-01T16:43:00+00:00",
-      "touches": [
-        "FDX"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:a5fe237e-2e51-3591-aed0-cec42c436b6b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "FDX",
-      "title": "FedEx orders 16 Boeing cargo jets to replace aging MD-11 fleet by 2032",
-      "summary": "Investing.com -- FedEx Corporation (NYSE:FDX) has agreed to purchase 16 freighters from Boeing Co (NYSE:BA) as the logistics giant accelerates its transition away from its aging MD-11 aircraft by early next decade. Announced Tuesday, the order splits evenly between eight of Boeing\u2019s established 777F models and eight of the aerospace manufacturer\u2019s next-generation 777-8F jets.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-orders-16-boeing-cargo-162821459.html?.tsrc=rss",
-      "time": "2026-12-01T16:28:21+00:00",
-      "touches": [
-        "FDX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T17:35:00Z",
+  "items": [],
   "atencao": []
 }
