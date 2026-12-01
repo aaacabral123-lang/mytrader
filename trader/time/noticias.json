@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-01T07:05:00Z",
-  "items": [
-    {
-      "id": "rss:95cb4d37-1c52-3e46-8d29-e01e3da57afc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "JP Morgan picks top 7 EU telecom stocks for 2027",
-      "summary": "Investing.com-- JPMorgan outlined seven stocks as its top picks in the European telecoms sector for 2027, stating that the year would be a tale of two halves amid potential competition from SpaceX and the spread of agentic AI tools.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jp-morgan-picks-top-7-064358972.html?.tsrc=rss",
-      "time": "2026-12-01T06:43:58+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T07:35:00Z",
+  "items": [],
   "atencao": []
 }
