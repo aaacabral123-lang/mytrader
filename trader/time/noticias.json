@@ -1,5 +1,38 @@
 {
-  "as_of": "2026-12-01T14:05:00Z",
-  "items": [],
+  "as_of": "2026-12-01T14:35:00Z",
+  "items": [
+    {
+      "id": "rss:5b58464d-8a5f-3bad-b767-a13f18eac612",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts",
+      "summary": "Investing.com -- Jefferies cut its earnings per share estimates by about 1% for Bank of America, Citigroup, JPMorgan Chase and Wells Fargo, telling investors its base case is that the AI buildout slows, leading to weaker fee and loan growth for banks.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-losing-steam-jefferies-141400690.html?.tsrc=rss",
+      "time": "2026-12-01T14:14:00+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:4161dc28-aa7d-31b2-88ab-4c6270c6a776",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "J.P. Morgan Asset Management Debuts Insights IQ, an AI-Powered Tool for Financial Advisors",
+      "summary": "J.P. Morgan Asset Management today announced the launch of Insights IQ, an AI-powered tool from its Market Insights team that brings the flagship Guide to the Markets to life on demand. Insights IQ helps advisors curate trusted insights, review supporting slides, and build presentations, all in one place.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-asset-management-140000630.html?.tsrc=rss",
+      "time": "2026-12-01T14:00:00+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
