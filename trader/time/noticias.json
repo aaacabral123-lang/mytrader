@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-01T13:35:00Z",
-  "items": [
-    {
-      "id": "rss:8aa16d5d-bbda-3ef8-a34f-415a432ded3e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Verizon to Speak at Upcoming UBS Investor Conference",
-      "summary": "NEW YORK, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Verizon (NYSE, Nasdaq: VZ) CEO Dan Schulman is scheduled to speak at the UBS Telecom and Media Conference on December 7 at 9:00 a.m. ET. The session will be webcast, with access instructions available on Verizon\u2019s Investor Relations website, www.verizon.com/about/investors. This announcement was originally published by Verizon. Read the original press release. Verizon Communications Inc. (NYSE, Nasdaq: VZ) powers and empowers how its millions of custom",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-speak-upcoming-ubs-investor-133000494.html?.tsrc=rss",
-      "time": "2026-12-01T13:30:00+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T14:05:00Z",
+  "items": [],
   "atencao": []
 }
