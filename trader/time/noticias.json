@@ -1,57 +1,5 @@
 {
-  "as_of": "2026-12-01T15:05:00Z",
-  "items": [
-    {
-      "id": "rss:018fb5e3-734e-3606-ab32-35d53d6e979e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Global Veterinary Gastrointestinal Diets Market Report 2026: Size, Trends, and Forecast to 2030 | Capitalize on 7.6% CAGR with Nestl\u00e9, Mars, Colgate-Palmolive, and Royal Canin",
-      "summary": "ROI strategies: launch premium prescription GI diets, innovate low-fat and natural formulas, acquire vet-endorsed brands, and expand into fresh pet food and high-growth regions.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Veterinary Gastrointestinal Diets Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global veterinary gastrointestinal diets market is recording strong growth as pet ownership rises and demand increases for specialized nutrition that supports digestive",
-      "link": "https://finance.yahoo.com/healthcare/articles/global-veterinary-gastrointestinal-diets-market-143600902.html?.tsrc=rss",
-      "time": "2026-12-01T14:36:00+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [
-        "earnings",
-        "deal",
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:7e6d19dd-393a-388c-b629-5dbc17f1a8d3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "FDX",
-      "title": "European parcel delivery companies under pressure to consolidate",
-      "summary": "Merger and acquisition activity is heating up in Europe\u2019s parcel delivery sector, highlighted by the recent GLS-Geopost deal in Germany and a postal service auction in Estonia. The post European parcel delivery companies under pressure to consolidate appeared first on FreightWaves.",
-      "link": "https://finance.yahoo.com/small-business/articles/european-parcel-delivery-companies-under-140822739.html?.tsrc=rss",
-      "time": "2026-12-01T14:08:22+00:00",
-      "touches": [
-        "FDX"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:a9b88b74-32af-3db7-9f31-77c58cfddd3d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Can AT&T's Tie-Up With AWS Boost Its AI-Ready Connectivity Business?",
-      "summary": "T launches AWS Interconnect - last mile, expanding secure, high-speed cloud connectivity to meet rising enterprise AI and cloud demand.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ts-tie-aws-boost-ai-133300101.html?.tsrc=rss",
-      "time": "2026-12-01T13:33:00+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T15:35:00Z",
+  "items": [],
   "atencao": []
 }
