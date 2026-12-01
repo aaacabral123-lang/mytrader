@@ -1,53 +1,5 @@
 {
-  "as_of": "2026-12-01T20:35:00Z",
-  "items": [
-    {
-      "id": "rss:fbbd94cf-0e4a-3fae-991f-9ee9686d6e0e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "A 32% rebound in this beaten-down cable stock is a trade no one is taking about",
-      "summary": "Investing.com -- Charter Communications (CHTR) has risen about 32% in four weeks with little coverage. The Investing.com screener ranked it among US large caps by 4-week gain, and the move came after a poor quarter. The stock is still down roughly 30% year to date, so this reads as a sharp bounce inside a long downtrend.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/32-rebound-beaten-down-cable-201116662.html?.tsrc=rss",
-      "time": "2026-12-01T20:11:16+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:2a43604b-d55f-3456-9f3c-9142870fe41c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "JPMorgan\u2019s top European payments stocks for 2027",
-      "summary": "Investing.com -- European Payments stocks underperformed again in 2026, with valuation multiples under continued pressure across the sector. JPMorgan identifies three main risks weighing on the sector: slowing structural growth, regulatory risk, and competition. While these pressures have made valuations look attractive on the surface, JPMorgan does not expect these risks to reverse in 2027. Instead, the bank favors stocks with idiosyncratic growth drivers and earnings upside. Here is JPMorgan\u2019s",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-european-payments-stocks-200103012.html?.tsrc=rss",
-      "time": "2026-12-01T20:01:03+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:5afa4fab-02fb-3d65-8f73-1e4e1990b15c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "FDX",
-      "title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
-      "summary": "FedEx said it will invest in 16 new Boeing 777 cargo jets, becoming the first express delivery company to order one of the new-model freighters now under final development and testing. The post FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s appeared first on FreightWaves.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-orders-16-boeing-777-192649164.html?.tsrc=rss",
-      "time": "2026-12-01T19:26:49+00:00",
-      "touches": [
-        "FDX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-01T21:05:00Z",
+  "items": [],
   "atencao": []
 }
