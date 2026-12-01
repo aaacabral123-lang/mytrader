@@ -1,5 +1,42 @@
 {
-  "as_of": "2026-12-01T10:35:00Z",
-  "items": [],
+  "as_of": "2026-12-01T11:05:00Z",
+  "items": [
+    {
+      "id": "rss:066056c7-8c8f-4c19-962a-50ec1f572b73",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "Rejected by banks, she built the fund that she\u2019d been looking for",
+      "summary": "Fearless Fund CEO and Founding Partner Arian Simone shares the early experiences that led her to build the first venture capital firm by women of color, for women of color, while chatting with host Elizabeth Gore about how doing good and doing business can uplift society, and how the pair originally met while they were each navigating landmark lawsuits around funding Black-owned businesses.",
+      "link": "https://finance.yahoo.com/video/rejected-banks-she-built-fund-110000555.html?.tsrc=rss",
+      "time": "2026-12-01T11:00:00+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:247a450d-1dc6-3555-ac45-efa11aaa1872",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "JPM",
+      "title": "J.P. Morgan starts bullish Savills coverage on Eastdil earnings potential",
+      "summary": "Investing.com -- J.P. Morgan started coverage of Savills (LON:SVS) with an \"overweight\" rating and a 1,375 pence price target, 32% above Monday\u2019s close, betting the property adviser\u2019s Eastdil acquisition will lift earnings by about 28% a year over the next three years.",
+      "link": "https://finance.yahoo.com/real-estate/articles/j-p-morgan-starts-bullish-103809010.html?.tsrc=rss",
+      "time": "2026-12-01T10:38:09+00:00",
+      "touches": [
+        "JPM"
+      ],
+      "tags": [
+        "earnings",
+        "analyst",
+        "deal"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
