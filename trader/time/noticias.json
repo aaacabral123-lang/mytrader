@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-02T03:35:00Z",
-  "items": [
-    {
-      "id": "rss:317afe98-fc87-3212-9da1-ad695afc1e74",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Oil steadies after 5% rally as tanker attacks threaten Gulf crude exports",
-      "summary": "Investing.com -- Oil prices steadied on Wednesday after surging nearly 5% in the previous session, as fresh attacks on tankers in the Strait of Hormuz and declining crude exports from the United Arab Emirates revived concerns over Middle Eastern supply disruptions, offsetting expectations of a global oil surplus.",
-      "link": "https://finance.yahoo.com/energy/articles/oil-steadies-5-rally-tanker-022428036.html?.tsrc=rss",
-      "time": "2026-12-02T02:24:28+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-02T04:05:00Z",
+  "items": [],
   "atencao": []
 }
