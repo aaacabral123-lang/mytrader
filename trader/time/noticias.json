@@ -1,141 +1,34 @@
 {
-  "as_of": "2026-12-02T21:05:00Z",
+  "as_of": "2026-12-02T21:35:00Z",
   "items": [
     {
-      "id": "rss:8e6d50b2-cd3e-3c43-a997-1fde9405f921",
+      "id": "rss:15965536-b7b7-3a54-9055-d25781066fe0",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "MS",
-      "title": "Morgan Stanley Reports New 4.69% Stake in FatPipe (NASDAQ:FATN), as Institutional Shareholdings Increase 137%",
-      "summary": "SALT LAKE CITY, UT / ACCESS Newswire / December 2, 2026 / FatPipe, Inc. (NASDAQ:FATN) (\"FatPipe\" or the \"Company\"), a leading provider of enterprise-class SD-WAN, cybersecurity and network management solutions, today highlighted a significant expansion of its institutional shareholder base, led by Morgan Stanley's newly reported stake of approximately 4.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-reports-4-69-140000201.html?.tsrc=rss",
-      "time": "2026-12-02T14:00:00+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:599b379d-35a1-342e-ad68-7cd8d1f561ba",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley Picks Two Best Ideas in muted European Construction for 2027",
-      "summary": "Investing.com -- Morgan Stanley\u2019s analysts are steering investors toward earnings resilience rather than a broad recovery in European building and construction.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-picks-two-best-134338402.html?.tsrc=rss",
-      "time": "2026-12-02T13:43:38+00:00",
+      "title": "Morgan Stanley\u2019s top European alternative asset manager picks for 2027",
+      "summary": "Investing.com -- Morgan Stanley has taken a more selective stance on European alternative asset managers heading into 2027, retaining overweight ratings on CVC Capital Partners and ICG plc while downgrading peers amid rising headwinds from higher interest rates and weaker deal activity.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-top-european-alternative-210201544.html?.tsrc=rss",
+      "time": "2026-12-02T21:02:01+00:00",
       "touches": [
         "MS"
       ],
       "tags": [
-        "earnings"
+        "deal"
       ],
       "new": true
     },
     {
-      "id": "rss:3503ce6a-3dcb-374d-b6c6-e4b2d0535b03",
+      "id": "rss:59803b87-9d2a-3493-9099-f481165953d3",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MS",
-      "title": "Buffett Legacy Will Last 'Hundreds of Years': Mike Wilson of Morgan Stanley",
-      "summary": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. He died on Tuesday, according to his company, Berkshire Hathaway Inc., which didn't give further details. For a look at his life and legacy, Bloomberg's Nathan Hager speaks with Mike Wilson of Morgan Stanley.",
-      "link": "https://finance.yahoo.com/video/buffett-legacy-last-hundreds-years-124516155.html?.tsrc=rss",
-      "time": "2026-12-02T12:45:16+00:00",
+      "ticker": "VOO",
+      "title": "The World\u2019s Greatest Stock Picker\u2019s Lasting Lesson: Don\u2019t Pick Stocks",
+      "summary": "Warren Buffett recommended index funds for investors who wanted to own American industry long term.",
+      "link": "https://finance.yahoo.com/m/59803b87-9d2a-3493-9099-f481165953d3/the-world%E2%80%99s-greatest-stock.html?.tsrc=rss",
+      "time": "2026-12-02T19:50:00+00:00",
       "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:25e8f10a-f2fd-38c0-8c7e-30e7e60a6d99",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley Stock And 2 Big US Banks Facing A New Stress Test",
-      "summary": "Warren Buffett\u2019s death has removed one of the market\u2019s quiet shock absorbers, and that changes how investors think about the biggest U.S. banks when trouble hits. With Berkshire Hathaway\u2019s future role in rescue deals now uncertain, the gap between stronger and weaker banking franchises could widen. This article walks through 3 large money-center and diversified bank stocks exposed to this news and explains why some investors may see an opening while others step back. The three banks...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-2-big-042740545.html?.tsrc=rss",
-      "time": "2026-12-02T04:27:40+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:bbc40e5b-7899-3ecb-818b-7af3ef7361e9",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley\u2019s 5 Best Data Center and Memory Stocks To Buy for 2027",
-      "summary": "Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the largest operators would spend more than $700 billion on capital expenditure in 2026, mostly on new facilities. The agency identified limited grid [\u2026]",
-      "link": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-5-best-data-003116033.html?.tsrc=rss",
-      "time": "2026-12-02T00:31:16+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7bde3a05-0d93-36f8-b0dd-aba8e0e8b6d5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Is Carrier Global Corporation Among the Morgan Stanley\u2019s Best Data Center and Memory Stocks To Buy for 2027?",
-      "summary": "Our article, Morgan Stanley\u2019s 13 Best Data Center and Memory Stocks To Buy for 2027, which placed Carrier Global Corporation (NYSE:CARR) thirteenth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/carrier-global-corporation-among-morgan-002246397.html?.tsrc=rss",
-      "time": "2026-12-02T00:22:46+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:156c7379-4e85-397d-b888-5b0d524e7c6b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley (MS) Drew A Michael Burry Short Position",
-      "summary": "Morgan Stanley (NYSE:MS) has been targeted by Michael Burry, who has opened a short position against the firm alongside other large financial stocks. UBS has hired a financial advisor managing about US$1.2b in client assets who previously worked at Morgan Stanley, intensifying competition in wealth management. Michael Burry's short on Morgan Stanley and UBS's US$1.2b advisor hire sit against broader shifts our research has identified. Ask Charlie which the 4 other big wins matter most for...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-drew-michael-221415683.html?.tsrc=rss",
-      "time": "2026-12-01T22:14:15+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:248ae57f-8a62-3813-875a-91a1b512b91b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "E*TRADE from Morgan Stanley Releases Monthly Sector Rotation Study",
-      "summary": "NEW YORK, December 01, 2026--E*TRADE from Morgan Stanley today released the data from its monthly sector rotation study, which indicates whether clients were net buyers or sellers in each of the 11 core stock market sectors defined by the Global Industry Classification Standard (GICS). These figures, which encompass activity in all US-traded stocks (including OTC) and ADRs, reflect purchases and sales of the individual stocks in each sector, as well as dividend investments and options exercises",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/e-trade-morgan-stanley-releases-210000683.html?.tsrc=rss",
-      "time": "2026-12-01T21:00:00+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:40edf6a8-9399-3fb8-9d39-f330c62b9a49",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "UBS Hires $1.2 Billion Financial Advisor From Morgan Stanley",
-      "summary": "The company\u2019s stepped-up recruiting efforts come after a period of attrition.",
-      "link": "https://finance.yahoo.com/m/40edf6a8-9399-3fb8-9d39-f330c62b9a49/ubs-hires-%241.2-billion.html?.tsrc=rss",
-      "time": "2026-12-01T18:05:00+00:00",
-      "touches": [
-        "MS"
+        "VOO"
       ],
       "tags": [],
       "new": true

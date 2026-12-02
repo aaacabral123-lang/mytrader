@@ -1,14 +1,14 @@
 {
   "noticias": {
-    "result": "9 novas de fontes confi\u00e1veis (8 descartadas), 0 comunicados graves, 0 manchetes de aten\u00e7\u00e3o",
+    "result": "2 novas de fontes confi\u00e1veis (2 descartadas), 0 comunicados graves, 0 manchetes de aten\u00e7\u00e3o",
     "ok": true,
-    "last_run": "2026-12-02T21:05:00Z",
+    "last_run": "2026-12-02T21:35:00Z",
     "last_day": "2026-12-02"
   },
   "politicos": {
     "result": "0 declara\u00e7\u00f5es novas, 0 nas suas a\u00e7\u00f5es",
     "ok": true,
-    "last_run": "2026-12-02T19:35:00Z",
+    "last_run": "2026-12-02T21:35:00Z",
     "last_day": "2026-12-02"
   },
   "vigia": {
@@ -61,7 +61,7 @@
   "contador": {
     "result": "0 lotes, resultado n\u00e3o realizado $0.00",
     "ok": true,
-    "last_run": "2026-12-01T21:35:00Z",
-    "last_day": "2026-12-01"
+    "last_run": "2026-12-02T21:35:00Z",
+    "last_day": "2026-12-02"
   }
 }
