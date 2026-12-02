@@ -1,71 +1,38 @@
 {
-  "as_of": "2026-12-02T14:05:00Z",
+  "as_of": "2026-12-02T14:35:00Z",
   "items": [
     {
-      "id": "rss:d4f25f2f-1b1e-3918-bfd3-24fd98ad4331",
+      "id": "rss:cd09267c-9f1c-3d3d-94ee-ef56f02f7753",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "VZ",
-      "title": "Verizon and Boldyn Networks expand 5G connectivity across critical New York City Subway tunnels",
-      "summary": "Boldyn Networks (Boldyn), the world's leader in shared network infrastructure, today announced that Verizon is now live on its advanced 5G DAS network across sections of the Metropolitan Transportation Authority's (MTA) New York City Subway. The activation includes the 4/5 lines between Borough Hall and Fulton Street stations and the G line between Court Square and Hoyt-Schermerhorn Streets stations, delivering reliable wireless connectivity across multiple boroughs for thousands of Verizon ride",
-      "link": "https://finance.yahoo.com/technology/articles/verizon-boldyn-networks-expand-5g-140000681.html?.tsrc=rss",
-      "time": "2026-12-02T14:00:00+00:00",
+      "ticker": "CL",
+      "title": "Limited Ingredient Veterinary Diets Market Report 2026 | Capitalize on $3.97B by 2030 as Nestl\u00e9, Mars, Hill's and Royal Canin Accelerate AI and Novel Proteins",
+      "summary": "Nestl\u00e9, Colgate-Palmolive, Mars, General Mills and Dechra are profiled as major providers of limited-ingredient veterinary diets for allergy and digestive health.Dublin, Dec. 02, 2026 (GLOBE NEWSWIRE) -- \"Limited Ingredient Veterinary Diets Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global limited ingredient veterinary diets market is experiencing strong growth as pet owners and veterinary professionals place greater emphasis on specialized nutrition for animals",
+      "link": "https://finance.yahoo.com/healthcare/articles/limited-ingredient-veterinary-diets-market-141800235.html?.tsrc=rss",
+      "time": "2026-12-02T14:18:00+00:00",
       "touches": [
-        "VZ"
+        "CL"
       ],
       "tags": [
-        "legal"
+        "capital"
       ],
       "new": true
     },
     {
-      "id": "rss:2ab508ea-52f4-3528-bb0b-591332e0453f",
+      "id": "rss:0d473e89-81ac-316d-9526-78fd8e0a7538",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "JPM",
-      "title": "AeroSafe Global Secures $80 Million Committed Credit Facility to Support Next Phase of Growth",
-      "summary": "AeroSafe Global, a global leader in pharmaceutical cold chain services operating across more than 85 countries, today announced the closing of an $80 million committed credit facility with J.P. Morgan and Western Alliance Bank as Joint Lead Arrangers.",
-      "link": "https://finance.yahoo.com/healthcare/articles/aerosafe-global-secures-80-million-135300911.html?.tsrc=rss",
-      "time": "2026-12-02T13:53:00+00:00",
+      "title": "Will Bond Rigging Settlement Change JPMorgan Stock Narrative",
+      "summary": "JPMorgan Chase and several other Wall Street banks agreed to pay more than US$400 million to settle past allegations of colluding to rig interest rates on municipal bonds, resolving long running claims tied to bidding processes for U.S. public borrowers. The settlement highlights ongoing legal and compliance costs as a real business pressure for JPMorgan Chase, and it adds to regulatory scrutiny that can influence capital allocation and operational priorities across its broad banking and...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bond-rigging-settlement-change-jpmorgan-141210512.html?.tsrc=rss",
+      "time": "2026-12-02T14:12:10+00:00",
       "touches": [
         "JPM"
       ],
       "tags": [],
       "new": true
-    },
-    {
-      "id": "rss:3c31e83e-5518-39ca-9a86-f3e9daf2432e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Gulf oil exports inch down in November amid tanker attacks - Reuters",
-      "summary": "Investing.com - Oil exports out of the Persian Gulf were slightly above 80% of pre-war levels in November, dipping slightly compared to the prior month, according to preliminary data cited by Reuters on Wednesday.",
-      "link": "https://finance.yahoo.com/energy/articles/gulf-oil-exports-inch-down-135236478.html?.tsrc=rss",
-      "time": "2026-12-02T13:52:36+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
     }
   ],
-  "atencao": [
-    {
-      "id": "rss:d4f25f2f-1b1e-3918-bfd3-24fd98ad4331",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Verizon and Boldyn Networks expand 5G connectivity across critical New York City Subway tunnels",
-      "summary": "Boldyn Networks (Boldyn), the world's leader in shared network infrastructure, today announced that Verizon is now live on its advanced 5G DAS network across sections of the Metropolitan Transportation Authority's (MTA) New York City Subway. The activation includes the 4/5 lines between Borough Hall and Fulton Street stations and the G line between Court Square and Hoyt-Schermerhorn Streets stations, delivering reliable wireless connectivity across multiple boroughs for thousands of Verizon ride",
-      "link": "https://finance.yahoo.com/technology/articles/verizon-boldyn-networks-expand-5g-140000681.html?.tsrc=rss",
-      "time": "2026-12-02T14:00:00+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [
-        "legal"
-      ],
-      "new": true
-    }
-  ]
+  "atencao": []
 }
