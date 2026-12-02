@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:05:17Z",
+  "as_of": "2026-12-02T18:16:24Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
@@ -16,7 +16,7 @@
     "XLE": 60.805,
     "REGN": 908.95,
     "VOO": 642.38,
-    "HD": 356.85,
+    "HD": 356.085,
     "V": 414.56,
     "XOM": 163.245,
     "YUM": 158.46,
@@ -24,13 +24,13 @@
     "XLB": 49.81,
     "XLY": 119.25,
     "DIA": 494.92,
-    "FDX": 325.665,
+    "FDX": 326.39,
     "XLV": 180.44,
     "MRK": 141.715,
     "C": 116.18,
-    "JPM": 326.935,
-    "VZ": 47.515,
-    "CL": 98.17
+    "JPM": 327.065,
+    "VZ": 47.52,
+    "CL": 98.11
   },
   "detail": {
     "ADBE": {
@@ -100,7 +100,7 @@
     },
     "HD": {
       "prev_close": 355.28,
-      "time": "2026-12-02T18:05:13Z",
+      "time": "2026-12-02T18:16:20Z",
       "source": "yahoo"
     },
     "V": {
@@ -140,7 +140,7 @@
     },
     "FDX": {
       "prev_close": 322.5,
-      "time": "2026-12-02T18:04:53Z",
+      "time": "2026-12-02T18:15:39Z",
       "source": "yahoo"
     },
     "XLV": {
@@ -160,17 +160,17 @@
     },
     "JPM": {
       "prev_close": 324.11,
-      "time": "2026-12-02T18:05:14Z",
+      "time": "2026-12-02T18:16:16Z",
       "source": "yahoo"
     },
     "VZ": {
       "prev_close": 46.8,
-      "time": "2026-12-02T18:05:17Z",
+      "time": "2026-12-02T18:16:01Z",
       "source": "yahoo"
     },
     "CL": {
       "prev_close": 97.12,
-      "time": "2026-12-02T18:05:09Z",
+      "time": "2026-12-02T18:16:09Z",
       "source": "yahoo"
     }
   }
