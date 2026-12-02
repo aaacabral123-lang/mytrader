@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-02T22:35:00Z",
-  "items": [
-    {
-      "id": "rss:c04f2e17-e88a-33dc-ae7f-ef99a318d679",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VOO",
-      "title": "\u2018Big Short\u2019 Investor Steve Eisman\u2019s Housing Advice Could Change How Gen Z Builds Wealth With S&P 500, Nasdaq ETFs",
-      "summary": "Quick Read \"Big Short\" investor Steve Eisman says young Americans priced out of homeownership could build wealth by renting and investing the money saved in the stock market. Eisman recommends splitting investments between the S&P 500 and Nasdaq 100, but...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-213006841.html?.tsrc=rss",
-      "time": "2026-12-02T21:30:06+00:00",
-      "touches": [
-        "VOO"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-02T23:05:00Z",
+  "items": [],
   "atencao": []
 }
