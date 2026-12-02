@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-02T16:05:00Z",
-  "items": [
-    {
-      "id": "rss:0a0486d6-d7c4-3299-951d-efee0cab05b3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "HD",
-      "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
-      "summary": "HD is ramping up supply-chain investments, expanding fast delivery and enhancing inventory management. Can these efforts unlock greater efficiency?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html?.tsrc=rss",
-      "time": "2026-12-02T14:24:00+00:00",
-      "touches": [
-        "HD"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-02T16:35:00Z",
+  "items": [],
   "atencao": []
 }
