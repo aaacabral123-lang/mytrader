@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-02T19:35:00Z",
-  "items": [
-    {
-      "id": "rss:605d1054-7c0d-36f7-8520-8af8f5e4b2b0",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "JPM",
-      "title": "Beware Financials. Even Goldman Stock, the Best in Class, Requires Caution.",
-      "summary": "The broader banking sector faces a structural squeeze as hyperscalers tap the bond markets and encroach on bank\u2019s traditional turf.",
-      "link": "https://finance.yahoo.com/m/605d1054-7c0d-36f7-8520-8af8f5e4b2b0/beware-financials.-even.html?.tsrc=rss",
-      "time": "2026-12-02T18:12:00+00:00",
-      "touches": [
-        "JPM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-02T20:05:00Z",
+  "items": [],
   "atencao": []
 }
