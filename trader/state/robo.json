@@ -895,6 +895,26 @@
       "amount": 936.99,
       "why": "pares, entrada: HD ficou para tr\u00e1s de LOW (z -1.78, correla\u00e7\u00e3o 0.93)",
       "sleeve": "pares"
+    },
+    {
+      "at": "2026-12-02T20:35:33Z",
+      "symbol": "JPM",
+      "side": "sell",
+      "qty": 2.92483,
+      "price": 325.38,
+      "amount": 951.68,
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de JPM/BAC voltou ao normal (z 0.05)",
+      "sleeve": "pares"
+    },
+    {
+      "at": "2026-12-02T20:35:36Z",
+      "symbol": "MS",
+      "side": "buy",
+      "qty": 3.741945,
+      "price": 175.04,
+      "amount": 654.99,
+      "why": "pares, entrada: MS ficou para tr\u00e1s de GS (z 1.92, correla\u00e7\u00e3o 0.91)",
+      "sleeve": "pares"
     }
   ],
   "curto": {
@@ -1016,7 +1036,7 @@
   },
   "rescreen_done": "2026-11-05T12:05:00Z",
   "pares": {
-    "cash": 655.53,
+    "cash": 952.22,
     "start": 4627.69,
     "positions": {
       "FDX": {
@@ -1027,10 +1047,6 @@
         "date": "2026-11-25",
         "pair": "T/VZ"
       },
-      "JPM": {
-        "date": "2026-11-25",
-        "pair": "JPM/BAC"
-      },
       "CL": {
         "date": "2026-11-30",
         "pair": "PG/CL"
@@ -1038,6 +1054,10 @@
       "HD": {
         "date": "2026-11-30",
         "pair": "HD/LOW"
+      },
+      "MS": {
+        "date": "2026-12-02",
+        "pair": "GS/MS"
       }
     },
     "exited": {
@@ -1047,83 +1067,84 @@
       "WMT": "2026-11-25",
       "HD": "2026-11-25",
       "XOM": "2026-11-30",
-      "C": "2026-11-30"
+      "C": "2026-11-30",
+      "JPM": "2026-12-02"
     },
     "signals": {
       "KO/PEP": {
-        "z": -0.98,
+        "z": -1.23,
         "corr": 0.68
       },
       "V/MA": {
-        "z": -1.65,
+        "z": -1.32,
         "corr": 0.92
       },
       "HD/LOW": {
-        "z": -1.43,
+        "z": -1.48,
         "corr": 0.93
       },
       "XOM/CVX": {
-        "z": -1.22,
+        "z": -1.3,
         "corr": 0.89
       },
       "JPM/BAC": {
-        "z": -0.09,
+        "z": 0.05,
         "corr": 0.78
       },
       "GS/MS": {
-        "z": 1.83,
+        "z": 1.92,
         "corr": 0.91
       },
       "UPS/FDX": {
-        "z": 1.95,
+        "z": 1.99,
         "corr": 0.65
       },
       "MCD/YUM": {
-        "z": -0.66,
+        "z": -0.67,
         "corr": 0.59
       },
       "WMT/TGT": {
-        "z": -2.42,
+        "z": -2.46,
         "corr": 0.38
       },
       "PG/CL": {
-        "z": 1.92,
+        "z": 1.89,
         "corr": 0.79
       },
       "CAT/DE": {
-        "z": 2.19,
+        "z": 2.12,
         "corr": 0.31
       },
       "T/VZ": {
-        "z": 0.29,
+        "z": 0.3,
         "corr": 0.85
       },
       "UNP/CSX": {
-        "z": -1.31,
+        "z": -1.61,
         "corr": 0.88
       },
       "LMT/NOC": {
-        "z": -0.67,
+        "z": -0.69,
         "corr": 0.73
       },
       "PFE/MRK": {
-        "z": -0.14,
+        "z": -0.24,
         "corr": 0.6
       },
       "COST/WMT": {
-        "z": 1.72,
+        "z": 1.7,
         "corr": 0.69
       },
       "MSFT/AAPL": {
-        "z": -1.44,
+        "z": -1.4,
         "corr": 0.22
       },
       "C/WFC": {
-        "z": 1.31,
-        "corr": 0.73
+        "z": 1.25,
+        "corr": 0.72
       },
       "COP/XOM": {
-        "z": 1.32,
+        "z": 1.3,
         "corr": 0.87
       }
     }

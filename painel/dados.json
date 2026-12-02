@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-02T20:05:38Z",
+  "as_of": "2026-12-02T20:35:31Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4711.42,
+  "total": 4710.63,
   "invested": 0,
   "cash": 0.0,
-  "change": -288.58,
-  "change_pct": -5.77,
+  "change": -289.37,
+  "change_pct": -5.79,
   "positions": [],
   "targets": [
     {
@@ -25,19 +25,19 @@
   "curto": null,
   "pares": {
     "start": 4627.69,
-    "cash": 655.53,
-    "value": 4711.42,
-    "change": 83.73,
-    "change_pct": 1.81,
+    "cash": 952.22,
+    "value": 4710.63,
+    "change": 82.94,
+    "change_pct": 1.79,
     "positions": [
       {
         "symbol": "CL",
         "qty": 9.49523713,
         "avg": 98.68,
-        "price": 98.655,
-        "value": 936.75,
-        "pl": -0.24,
-        "pl_pct": -0.03,
+        "price": 98.725,
+        "value": 937.42,
+        "pl": 0.43,
+        "pl_pct": 0.05,
         "since": "2026-11-30",
         "pair": "PG/CL"
       },
@@ -45,10 +45,10 @@
         "symbol": "FDX",
         "qty": 0.921045186,
         "avg": 318.106,
-        "price": 324.13,
-        "value": 298.54,
-        "pl": 5.55,
-        "pl_pct": 1.89,
+        "price": 323.21,
+        "value": 297.69,
+        "pl": 4.7,
+        "pl_pct": 1.6,
         "since": "2026-11-18",
         "pair": "UPS/FDX"
       },
@@ -56,32 +56,32 @@
         "symbol": "HD",
         "qty": 2.614953114,
         "avg": 358.32,
-        "price": 357.5,
-        "value": 934.85,
-        "pl": -2.14,
-        "pl_pct": -0.23,
+        "price": 357.575,
+        "value": 935.04,
+        "pl": -1.95,
+        "pl_pct": -0.21,
         "since": "2026-11-30",
         "pair": "HD/LOW"
       },
       {
-        "symbol": "JPM",
-        "qty": 2.924829803,
-        "avg": 317.28,
-        "price": 325.785,
-        "value": 952.87,
-        "pl": 24.88,
-        "pl_pct": 2.68,
-        "since": "2026-11-25",
-        "pair": "JPM/BAC"
+        "symbol": "MS",
+        "qty": 3.741944698,
+        "avg": 175.04,
+        "price": 175.04,
+        "value": 654.99,
+        "pl": 0.0,
+        "pl_pct": 0.0,
+        "since": "2026-12-02",
+        "pair": "GS/MS"
       },
       {
         "symbol": "VZ",
         "qty": 19.544860994,
         "avg": 47.48,
-        "price": 47.73,
-        "value": 932.88,
-        "pl": 4.89,
-        "pl_pct": 0.53,
+        "price": 47.75,
+        "value": 933.27,
+        "pl": 5.28,
+        "pl_pct": 0.57,
         "since": "2026-11-25",
         "pair": "T/VZ"
       }
@@ -90,8 +90,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4800.6,
-    "change_pct": -3.99
+    "value": 4798.04,
+    "change_pct": -4.04
   },
   "long_term": false,
   "regime": {
@@ -106,6 +106,26 @@
   "long_value": 0.0,
   "pending": 0,
   "fills": [
+    {
+      "at": "2026-12-02T20:35:36Z",
+      "symbol": "MS",
+      "side": "buy",
+      "qty": 3.741945,
+      "price": 175.04,
+      "amount": 654.99,
+      "why": "pares, entrada: MS ficou para tr\u00e1s de GS (z 1.92, correla\u00e7\u00e3o 0.91)",
+      "sleeve": "pares"
+    },
+    {
+      "at": "2026-12-02T20:35:33Z",
+      "symbol": "JPM",
+      "side": "sell",
+      "qty": 2.92483,
+      "price": 325.38,
+      "amount": 951.68,
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de JPM/BAC voltou ao normal (z 0.05)",
+      "sleeve": "pares"
+    },
     {
       "at": "2026-11-30T20:05:06Z",
       "symbol": "HD",
@@ -384,26 +404,6 @@
       "price": 125.16,
       "amount": 299.99,
       "why": "pares, entrada: WMT ficou para tr\u00e1s de COST (z 2.28, correla\u00e7\u00e3o 0.68)",
-      "sleeve": "pares"
-    },
-    {
-      "at": "2026-11-10T20:05:05Z",
-      "symbol": "XOM",
-      "side": "buy",
-      "qty": 1.820129,
-      "price": 164.818,
-      "amount": 299.99,
-      "why": "pares, entrada: XOM ficou para tr\u00e1s de CVX (z -1.53, correla\u00e7\u00e3o 0.89)",
-      "sleeve": "pares"
-    },
-    {
-      "at": "2026-11-10T20:05:05Z",
-      "symbol": "V",
-      "side": "buy",
-      "qty": 0.708095,
-      "price": 423.658,
-      "amount": 299.99,
-      "why": "pares, entrada: V ficou para tr\u00e1s de MA (z -1.57, correla\u00e7\u00e3o 0.90)",
       "sleeve": "pares"
     }
   ],
@@ -1943,6 +1943,11 @@
       "t": "2026-12-02T20:05:38Z",
       "v": 4711.42,
       "b": 4800.6
+    },
+    {
+      "t": "2026-12-02T20:35:31Z",
+      "v": 4710.63,
+      "b": 4798.04
     }
   ],
   "report": "trader/relatorios/2026-12-02.md",

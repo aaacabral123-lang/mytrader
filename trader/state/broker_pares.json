@@ -189,6 +189,26 @@
       "id": "f6eca22d-3f57-4896-89ab-ac2f5a4f3d94",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, entrada: HD ficou para tr\u00e1s de LOW (z -1.78, correla\u00e7\u00e3o 0.93)"
+    },
+    {
+      "date": "2026-12-02",
+      "at": "2026-12-02T20:35:31Z",
+      "status": "placed",
+      "symbol": "JPM",
+      "side": "sell",
+      "id": "f56cb298-9028-4f0a-a0ca-5cff30b40d6d",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de JPM/BAC voltou ao normal (z 0.05)"
+    },
+    {
+      "date": "2026-12-02",
+      "at": "2026-12-02T20:35:31Z",
+      "status": "placed",
+      "symbol": "MS",
+      "side": "buy",
+      "id": "426bcc06-2479-4151-95f5-1e61043fc877",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: MS ficou para tr\u00e1s de GS (z 1.92, correla\u00e7\u00e3o 0.91)"
     }
   ]
 }

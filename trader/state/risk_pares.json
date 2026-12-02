@@ -1,25 +1,25 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "CL",
-      "side": "buy",
-      "amount": "$937",
-      "value_usd": 937.0,
-      "fingerprint": "8316e07c17b4faff",
+      "symbol": "JPM",
+      "side": "sell",
+      "amount": "2.924829803 shares",
+      "value_usd": 951.74,
+      "fingerprint": "ea1b9973e8a786b2",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
     },
     {
       "index": 2,
-      "symbol": "HD",
+      "symbol": "MS",
       "side": "buy",
-      "amount": "$937",
-      "value_usd": 937.0,
-      "fingerprint": "eb3544a497e5e6d2",
+      "amount": "$655",
+      "value_usd": 655.0,
+      "fingerprint": "f063073069d6750d",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -28,8 +28,8 @@
   "pass": 2,
   "block": 0,
   "warnings": [],
-  "cash_after": 655.51,
-  "prices_as_of": "2026-11-30T20:05:03Z",
-  "checked_at": "2026-11-30T20:05:05",
+  "cash_after": 952.27,
+  "prices_as_of": "2026-12-02T20:35:31Z",
+  "checked_at": "2026-12-02T20:35:32",
   "orders_file": "trader/pares/orders.json"
 }
