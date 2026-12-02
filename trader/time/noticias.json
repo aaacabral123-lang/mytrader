@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-02T21:35:00Z",
-  "items": [
-    {
-      "id": "rss:15965536-b7b7-3a54-9055-d25781066fe0",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley\u2019s top European alternative asset manager picks for 2027",
-      "summary": "Investing.com -- Morgan Stanley has taken a more selective stance on European alternative asset managers heading into 2027, retaining overweight ratings on CVC Capital Partners and ICG plc while downgrading peers amid rising headwinds from higher interest rates and weaker deal activity.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-top-european-alternative-210201544.html?.tsrc=rss",
-      "time": "2026-12-02T21:02:01+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:59803b87-9d2a-3493-9099-f481165953d3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VOO",
-      "title": "The World\u2019s Greatest Stock Picker\u2019s Lasting Lesson: Don\u2019t Pick Stocks",
-      "summary": "Warren Buffett recommended index funds for investors who wanted to own American industry long term.",
-      "link": "https://finance.yahoo.com/m/59803b87-9d2a-3493-9099-f481165953d3/the-world%E2%80%99s-greatest-stock.html?.tsrc=rss",
-      "time": "2026-12-02T19:50:00+00:00",
-      "touches": [
-        "VOO"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-02T22:05:00Z",
+  "items": [],
   "atencao": []
 }
