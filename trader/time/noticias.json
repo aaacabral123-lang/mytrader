@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-02T12:35:00Z",
+  "as_of": "2026-12-02T13:05:00Z",
   "items": [
     {
-      "id": "rss:9d6aa3e2-f7e3-3915-b37b-0e927000ea4f",
+      "id": "rss:b9c2f866-65b5-314c-90aa-adf58104ee4d",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "JPM",
-      "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
-      "summary": "The US economy is set to lose a little steam in 2027 as it moves past peak growth in AI-related business investment, according to end-of-year forecasts published by top Wall Street firms.",
-      "link": "https://finance.yahoo.com/economy/articles/wall-street-sees-us-growth-110000031.html?.tsrc=rss",
-      "time": "2026-12-02T11:00:00+00:00",
+      "ticker": "VZ",
+      "title": "Elon Musk's ambitious Starlink expansion hits a new roadblock",
+      "summary": "The regulatory challenge could complicate Starlink's expansion into the U.S. telecommunications market.",
+      "link": "https://finance.yahoo.com/technology/articles/elon-musks-ambitious-starlink-expansion-122343941.html?.tsrc=rss",
+      "time": "2026-12-02T12:23:43+00:00",
       "touches": [
-        "JPM"
+        "VZ"
       ],
       "tags": [],
       "new": true
