@@ -1,34 +1,64 @@
 {
-  "as_of": "2026-12-03T15:35:00Z",
+  "as_of": "2026-12-03T16:05:00Z",
   "items": [
     {
-      "id": "rss:e83cdcc8-a09c-3049-b317-43798e38e664",
+      "id": "rss:eb507cb8-9c1f-302b-8685-aaf1ccace57c",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "FDX",
-      "title": "Direct-to-Patient Healthcare Logistics - Global Strategic Business Report 2026-2032: Capitalize on $10.6 Billion Market Expansion with DHL, FedEx, Marken, and SkyCell",
-      "summary": "Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Direct-to-Patient Healthcare Logistics - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. The global direct-to-patient healthcare logistics market was valued at US$19.1 billion in 2025 and is projected to reach US$29.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 6.6%. Market growth is being supported by decentralized clinical trials, personalized treatment models, chronic disease management",
-      "link": "https://finance.yahoo.com/healthcare/articles/direct-patient-healthcare-logistics-global-150400012.html?.tsrc=rss",
-      "time": "2026-12-03T15:04:00+00:00",
+      "ticker": "HD",
+      "title": "Is Lowe's Worth Buying as Sales Improve but Margin Pressure Builds?",
+      "summary": "Lowe's offers a relative valuation discount and promising digital and professional growth opportunities, but margin pressure and acquisition risks warrant patience.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-worth-buying-sales-improve-145100868.html?.tsrc=rss",
+      "time": "2026-12-03T14:51:00+00:00",
       "touches": [
-        "FDX"
+        "HD"
       ],
       "tags": [
-        "capital"
+        "deal"
       ],
       "new": true
     },
     {
-      "id": "rss:1890b6d5-8899-3c71-811b-c9ef0dfb9052",
+      "id": "rss:6241a81e-e3be-329f-8fd9-3f9939ef4d0b",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "HD",
-      "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
-      "summary": "Lowe's Q3 earnings benefited from tariff refunds, but planned reinvestments, elevated freight costs and margin pressures cloud its fourth-quarter profit outlook.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-tariff-refund-lift-masks-135900506.html?.tsrc=rss",
-      "time": "2026-12-03T13:59:00+00:00",
+      "title": "Can Lowe's Extend Its 19.1% Gain in 3 Months Despite Margin Pressure?",
+      "summary": "Lowe's shares have rallied 19.1% in the past three months, backed by digital growth and resilient sales, but margin pressures and weak discretionary demand remain concerns.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-extend-19-1-gain-144700867.html?.tsrc=rss",
+      "time": "2026-12-03T14:47:00+00:00",
       "touches": [
         "HD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d13ef307-2f49-3d12-9f72-9fedb103e708",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "VOO",
+      "title": "Warren Buffett Favored Vanguard\u2019s S&P 500 Strategy: How Investors Can Replicate It With VOO",
+      "summary": "Quick Read Warren Buffett recommended putting 90% of his wife\u2019s trust in a low-cost S&P 500 index fund and the remaining 10% in short-term U.S. government bonds. Vanguard\u2019s VOO offers a way to replicate the stock portion, with a 0.03%...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-favored-vanguard-p-143007728.html?.tsrc=rss",
+      "time": "2026-12-03T14:30:07+00:00",
+      "touches": [
+        "VOO"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:525f0faf-e865-30fb-98f2-00f092938283",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "VZ",
+      "title": "Should You Bet on T Stock Amid Rising Earnings Estimate Revisions?",
+      "summary": "AT&T's rising earnings estimates, fiber expansion and improving cash flow signal growth potential, but mounting debt and pricing pressures pose challenges.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bet-t-stock-amid-rising-142700987.html?.tsrc=rss",
+      "time": "2026-12-03T14:27:00+00:00",
+      "touches": [
+        "VZ"
       ],
       "tags": [
         "earnings"
