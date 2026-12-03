@@ -1,38 +1,34 @@
 {
-  "as_of": "2026-12-03T00:35:00Z",
+  "as_of": "2026-12-03T01:05:00Z",
   "items": [
     {
-      "id": "rss:942c0fb7-25ee-3b2f-a71c-9c9f7b249884",
+      "id": "rss:c0e1147f-2089-3d57-81cd-4e16f15d0b15",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "FDX",
-      "title": "Does Boeing Freighter Order Change The Bull Case For FedEx (FDX)?",
-      "summary": "FedEx has agreed to buy 16 Boeing 777 freighters, split between eight current 777Fs and eight 777-8Fs, to retire its MD-11 cargo jets by 2032 and reshape its long haul air network. The aircraft deal aligns with FedEx's focus on capital discipline. Management plans to keep annual aircraft spending below US$1b through 2029 while updating the fleet for higher volume and more fuel efficient operations. The focus now turns to how FedEx's large 777 and 777-8 fleet renewal could influence the...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/does-boeing-freighter-order-change-232325884.html?.tsrc=rss",
-      "time": "2026-12-02T23:23:25+00:00",
+      "ticker": "MS",
+      "title": "Smaller Stores and Afternoon Tea: How Starbucks Plans to Keep Its Stock Rally Going",
+      "summary": "Starbucks has achieved about half of its $2 billion cost-savings target, with more savings expected from its supply chain and procurement.",
+      "link": "https://finance.yahoo.com/m/c0e1147f-2089-3d57-81cd-4e16f15d0b15/smaller-stores-and-afternoon.html?.tsrc=rss",
+      "time": "2026-12-03T00:27:00+00:00",
       "touches": [
-        "FDX"
+        "MS"
       ],
-      "tags": [
-        "deal"
-      ],
+      "tags": [],
       "new": true
     },
     {
-      "id": "rss:961cf15c-5ff9-35dc-bf71-014303a43a64",
+      "id": "rss:31013fd6-834a-34cf-833e-56e886380c6c",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "VZ",
-      "title": "Verizon (VZ) Extended 5G Coverage Across Key New York City Subway Tunnels",
-      "summary": "Verizon Communications (NYSE:VZ) and Boldyn Networks extended 5G coverage across key New York City Subway tunnels in late 2026. The rollout targets high traffic transit corridors, bringing upgraded mobile service to tens of thousands of daily riders underground. The buildout covers technically complex tunnel sections that historically had limited or inconsistent wireless connectivity for commuters. This 5G subway tunnel expansion with Boldyn Networks deserves to be weighed alongside the rest...",
-      "link": "https://finance.yahoo.com/technology/articles/verizon-vz-extended-5g-coverage-232256420.html?.tsrc=rss",
-      "time": "2026-12-02T23:22:56+00:00",
+      "ticker": "FDX",
+      "title": "FedEx (FDX) Orders New Boeing Freighters, Is The Stock Still Cheap?",
+      "summary": "Why FedEx is ordering new Boeing jets now FedEx (FDX) has agreed to buy 16 Boeing 777 freighters to replace its MD-11 cargo aircraft by 2032, tying fleet renewal to a plan to keep annual aircraft spending below US$1b through 2029. This fresh order positions the delivery group within Boeing\u2019s current 777 program and its 777-8 variant. FedEx also features in research on time-critical healthcare logistics that highlights rising demand for fast, temperature-controlled shipping. FedEx shares have...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-orders-boeing-freighters-002221132.html?.tsrc=rss",
+      "time": "2026-12-03T00:22:21+00:00",
       "touches": [
-        "VZ"
+        "FDX"
       ],
-      "tags": [
-        "analyst"
-      ],
+      "tags": [],
       "new": true
     }
   ],
