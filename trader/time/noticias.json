@@ -1,40 +1,5 @@
 {
-  "as_of": "2026-12-03T14:05:00Z",
-  "items": [
-    {
-      "id": "rss:8999d4a0-52f0-3249-a9ff-36a346167139",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Unity Software and Ethan Allen have been highlighted as Zacks Bull and Bear of the Day",
-      "summary": "U's AI-powered advertising platform is fueling a major turnaround, while ETD struggles with falling sales, tariff pressures and declining earnings estimates.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/unity-software-ethan-allen-highlighted-124900865.html?.tsrc=rss",
-      "time": "2026-12-03T12:49:00+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:088624b6-e294-3b01-ac7b-37acdfb7ba11",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Should Investors Buy VZ Stock as Earnings Estimates Improve?",
-      "summary": "Verizon's rising earnings estimates, strong subscriber growth and improving cash flow bolster its outlook, but high debt and competition warrant caution.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-vz-stock-earnings-115800745.html?.tsrc=rss",
-      "time": "2026-12-03T11:58:00+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-03T14:35:00Z",
+  "items": [],
   "atencao": []
 }
