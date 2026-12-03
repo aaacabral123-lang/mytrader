@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-03T08:35:00Z",
-  "items": [
-    {
-      "id": "rss:af5fc15d-4bef-31b0-8eb6-46fccb97b57d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "FDX",
-      "title": "FedEx (FDX) Stock May Be 29% Below Fair Value Following Fleet Renewal",
-      "summary": "FedEx has rewarded long term shareholders with a strong run in recent years, which puts fresh focus on whether today's US$323.99 share price lines up with the cash the business can generate. With the stock now reflecting a lot of history and some big new commitments, the question is how much of FedEx's future cash flows are already embedded in that price. Over the past 5 years the stock has delivered a total return of 81.7%, which raises the stakes on whether those gains are supported by the...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-stock-may-29-081029501.html?.tsrc=rss",
-      "time": "2026-12-03T08:10:29+00:00",
-      "touches": [
-        "FDX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-03T09:05:00Z",
+  "items": [],
   "atencao": []
 }
