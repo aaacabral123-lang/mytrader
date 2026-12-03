@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "companies": [
     {
       "ticker": "CL",
@@ -50,19 +50,19 @@
       "source": "SEC XBRL company facts"
     },
     {
-      "ticker": "JPM",
-      "name": "JPMORGAN CHASE & CO",
-      "cik": "0000019617",
+      "ticker": "MS",
+      "name": "MORGAN STANLEY",
+      "cik": "0000895421",
       "period_end": "2026-09-30",
-      "revenue_ttm": 203153000000,
-      "net_income_ttm": 65979000000,
-      "eps_ttm": 23.85,
-      "revenue_growth_yoy": 8.1,
-      "eps_growth_yoy": 9.9,
-      "net_income_growth_yoy": 6.3,
+      "revenue_ttm": 80156000000,
+      "net_income_ttm": 20454000000,
+      "eps_ttm": 12.6,
+      "revenue_growth_yoy": 11.6,
+      "eps_growth_yoy": 8.2,
+      "net_income_growth_yoy": 6.5,
       "gross_margin": null,
       "operating_margin": null,
-      "net_margin": 30.5,
+      "net_margin": 24.1,
       "source": "SEC XBRL company facts"
     },
     {
