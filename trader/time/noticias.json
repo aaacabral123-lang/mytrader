@@ -1,5 +1,40 @@
 {
-  "as_of": "2026-12-03T14:35:00Z",
-  "items": [],
+  "as_of": "2026-12-03T15:35:00Z",
+  "items": [
+    {
+      "id": "rss:e83cdcc8-a09c-3049-b317-43798e38e664",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "FDX",
+      "title": "Direct-to-Patient Healthcare Logistics - Global Strategic Business Report 2026-2032: Capitalize on $10.6 Billion Market Expansion with DHL, FedEx, Marken, and SkyCell",
+      "summary": "Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Direct-to-Patient Healthcare Logistics - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. The global direct-to-patient healthcare logistics market was valued at US$19.1 billion in 2025 and is projected to reach US$29.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 6.6%. Market growth is being supported by decentralized clinical trials, personalized treatment models, chronic disease management",
+      "link": "https://finance.yahoo.com/healthcare/articles/direct-patient-healthcare-logistics-global-150400012.html?.tsrc=rss",
+      "time": "2026-12-03T15:04:00+00:00",
+      "touches": [
+        "FDX"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:1890b6d5-8899-3c71-811b-c9ef0dfb9052",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "HD",
+      "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
+      "summary": "Lowe's Q3 earnings benefited from tariff refunds, but planned reinvestments, elevated freight costs and margin pressures cloud its fourth-quarter profit outlook.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-tariff-refund-lift-masks-135900506.html?.tsrc=rss",
+      "time": "2026-12-03T13:59:00+00:00",
+      "touches": [
+        "HD"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
