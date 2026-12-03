@@ -1,22 +1,19 @@
 {
-  "as_of": "2026-12-03T23:05:00Z",
+  "as_of": "2026-12-03T23:35:00Z",
   "items": [
     {
-      "id": "rss:b0acdfca-833b-3722-af6f-4f1b4aa4220d",
+      "id": "rss:6c907bbd-fd97-3ed1-a7ed-dac46a52d2cb",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "HD",
-      "title": "Home Depot (HD) As Conference Focus Tests Whether Its Pro Story Justifies The Valuation",
-      "summary": "Conference appearance puts Home Depot in focus Home Depot (HD) heads into its December appearance at the Morgan Stanley Global Consumer & Retail Conference with investors weighing softer margins, steady market share gains, and ongoing investment in logistics and professional customers. Over the past few months, Home Depot has pushed higher on a 90 day share price return of 12.03%, supported by news of supply chain upgrades, AI driven tools for professional customers, and a recent CEO...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-conference-focus-221035789.html?.tsrc=rss",
-      "time": "2026-12-03T22:10:35+00:00",
+      "ticker": "MS",
+      "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
+      "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
+      "link": "https://finance.yahoo.com/m/6c907bbd-fd97-3ed1-a7ed-dac46a52d2cb/merrill-has-gone-on-a-hiring.html?.tsrc=rss",
+      "time": "2026-12-03T21:57:00+00:00",
       "touches": [
-        "HD"
+        "MS"
       ],
-      "tags": [
-        "analyst",
-        "people"
-      ],
+      "tags": [],
       "new": true
     }
   ],
