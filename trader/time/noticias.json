@@ -1,20 +1,50 @@
 {
-  "as_of": "2026-12-03T16:35:00Z",
+  "as_of": "2026-12-03T18:05:00Z",
   "items": [
     {
-      "id": "rss:972bfef6-0c1b-349a-9a6a-8259a12d884a",
+      "id": "rss:31ccdbfa-df34-3510-aaef-199017dbb31e",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "VZ",
-      "title": "Sell T-Mobile Stock, Says Wells Fargo. Yes, It\u2019s SpaceX\u2019s Starlink.",
-      "summary": "Wells Fargo analyst Steven Cahall downgraded T-Mobile stock to Sell. He expects Starlink to have 10 million mobile wireless subscribers by 2030.",
-      "link": "https://finance.yahoo.com/m/972bfef6-0c1b-349a-9a6a-8259a12d884a/sell-t-mobile-stock%2C-says.html?.tsrc=rss",
-      "time": "2026-12-03T14:50:00+00:00",
+      "ticker": "MS",
+      "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
+      "summary": "Morgan Stanley expects AI spending growth to accelerate in 2027.",
+      "link": "https://finance.yahoo.com/m/31ccdbfa-df34-3510-aaef-199017dbb31e/morgan-stanley-%27bullish%27-on.html?.tsrc=rss",
+      "time": "2026-12-03T17:41:09+00:00",
       "touches": [
-        "VZ"
+        "MS"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:f16014ef-e1bd-3a1e-b7cf-2fd54b90c3d9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Morgan Stanley to Deepen MUFG Alliance: Can It Gain Market Share?",
+      "summary": "MS is reportedly deepening its MUFG alliance in Japanese equities to enhance trading capabilities, expand client reach and capture market share.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-deepen-mufg-alliance-153600489.html?.tsrc=rss",
+      "time": "2026-12-03T15:36:00+00:00",
+      "touches": [
+        "MS"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:89918ca1-e535-39bd-8fcb-090f6f920980",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?",
+      "summary": "GS's NEOS acquisition expands its options-based income ETF lineup, but can the deal drive sustained asset inflows and higher recurring management fees?",
+      "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html?.tsrc=rss",
+      "time": "2026-12-03T15:25:00+00:00",
+      "touches": [
+        "MS"
       ],
       "tags": [
-        "analyst"
+        "deal"
       ],
       "new": true
     }
