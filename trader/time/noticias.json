@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-03T02:05:00Z",
-  "items": [
-    {
-      "id": "rss:a87a2e96-27be-3524-904c-57087e8216d5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
-      "summary": "Investing.com -- Oil prices advanced for a third consecutive session on Thursday as intensifying clashes between the United States and Iran around the Strait of Hormuz raised concerns over renewed disruptions to Middle Eastern energy shipments, offsetting expectations of a growing global supply surplus.",
-      "link": "https://finance.yahoo.com/energy/articles/oil-extends-three-day-rally-014027565.html?.tsrc=rss",
-      "time": "2026-12-03T01:40:27+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-03T02:35:00Z",
+  "items": [],
   "atencao": []
 }
