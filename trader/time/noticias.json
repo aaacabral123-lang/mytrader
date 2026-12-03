@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-03T18:35:00Z",
+  "as_of": "2026-12-03T19:05:00Z",
   "items": [
     {
-      "id": "rss:6f733540-98ef-32b2-8042-616df02787a4",
+      "id": "rss:76063e5b-2fd1-3414-8d5c-1884ae7a4df4",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MS",
-      "title": "Fed Tightening Cycle Could Continue Through March if Inflation Remains Hot, Morgan Stanley Says",
-      "summary": "The Federal Reserve is expected to tighten monetary policy at least once in 2027, but could lift rat",
-      "link": "https://finance.yahoo.com/economy/policy/articles/fed-tightening-cycle-could-continue-175644460.html?.tsrc=rss",
-      "time": "2026-12-03T17:56:44+00:00",
+      "ticker": "HD",
+      "title": "Datavations releases Black Friday 2026 analysis of power tool sales at Home Depot",
+      "summary": "Datavations today released \"Black Friday 2026: Power Tools at Home Depot,\" an analysis of how nine power tool categories sold at Home Depot from Black Friday through Cyber Monday compared with 2025. The report draws on Datavations point-of-sale data from Home Depot stores, with 2026 figures current as of December 2.",
+      "link": "https://finance.yahoo.com/small-business/articles/datavations-releases-black-friday-2026-185400996.html?.tsrc=rss",
+      "time": "2026-12-03T18:54:00+00:00",
       "touches": [
-        "MS"
+        "HD"
       ],
       "tags": [],
       "new": true
