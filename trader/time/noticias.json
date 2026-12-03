@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-03T20:05:00Z",
-  "items": [
-    {
-      "id": "rss:beb23ea7-a53a-3e4b-8b79-fb7dd7405748",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Verizon declares quarterly dividend on December 3, 2026",
-      "summary": "NEW YORK, Dec. 03, 2026 (GLOBE NEWSWIRE) -- The Board of Directors at Verizon Communications Inc. (NYSE, Nasdaq: VZ) today declared a quarterly dividend of 70.75 cents per outstanding share, consistent with the prior quarter's dividend rate. The quarterly dividend is payable on February 1, 2027 to Verizon shareholders of record at the close of business on January 8, 2027. \u201cAs we continue to drive our transformation, our customer-first focus and financial discipline have delivered strong margins",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-declares-quarterly-dividend-december-195300776.html?.tsrc=rss",
-      "time": "2026-12-03T19:53:00+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-03T20:35:00Z",
+  "items": [],
   "atencao": []
 }
