@@ -1,5 +1,40 @@
 {
-  "as_of": "2026-12-02T23:35:00Z",
-  "items": [],
+  "as_of": "2026-12-03T00:35:00Z",
+  "items": [
+    {
+      "id": "rss:942c0fb7-25ee-3b2f-a71c-9c9f7b249884",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "FDX",
+      "title": "Does Boeing Freighter Order Change The Bull Case For FedEx (FDX)?",
+      "summary": "FedEx has agreed to buy 16 Boeing 777 freighters, split between eight current 777Fs and eight 777-8Fs, to retire its MD-11 cargo jets by 2032 and reshape its long haul air network. The aircraft deal aligns with FedEx's focus on capital discipline. Management plans to keep annual aircraft spending below US$1b through 2029 while updating the fleet for higher volume and more fuel efficient operations. The focus now turns to how FedEx's large 777 and 777-8 fleet renewal could influence the...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-boeing-freighter-order-change-232325884.html?.tsrc=rss",
+      "time": "2026-12-02T23:23:25+00:00",
+      "touches": [
+        "FDX"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:961cf15c-5ff9-35dc-bf71-014303a43a64",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "VZ",
+      "title": "Verizon (VZ) Extended 5G Coverage Across Key New York City Subway Tunnels",
+      "summary": "Verizon Communications (NYSE:VZ) and Boldyn Networks extended 5G coverage across key New York City Subway tunnels in late 2026. The rollout targets high traffic transit corridors, bringing upgraded mobile service to tens of thousands of daily riders underground. The buildout covers technically complex tunnel sections that historically had limited or inconsistent wireless connectivity for commuters. This 5G subway tunnel expansion with Boldyn Networks deserves to be weighed alongside the rest...",
+      "link": "https://finance.yahoo.com/technology/articles/verizon-vz-extended-5g-coverage-232256420.html?.tsrc=rss",
+      "time": "2026-12-02T23:22:56+00:00",
+      "touches": [
+        "VZ"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
