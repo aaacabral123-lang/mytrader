@@ -1,36 +1,5 @@
 {
-  "as_of": "2026-12-03T01:05:00Z",
-  "items": [
-    {
-      "id": "rss:c0e1147f-2089-3d57-81cd-4e16f15d0b15",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Smaller Stores and Afternoon Tea: How Starbucks Plans to Keep Its Stock Rally Going",
-      "summary": "Starbucks has achieved about half of its $2 billion cost-savings target, with more savings expected from its supply chain and procurement.",
-      "link": "https://finance.yahoo.com/m/c0e1147f-2089-3d57-81cd-4e16f15d0b15/smaller-stores-and-afternoon.html?.tsrc=rss",
-      "time": "2026-12-03T00:27:00+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:31013fd6-834a-34cf-833e-56e886380c6c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "FDX",
-      "title": "FedEx (FDX) Orders New Boeing Freighters, Is The Stock Still Cheap?",
-      "summary": "Why FedEx is ordering new Boeing jets now FedEx (FDX) has agreed to buy 16 Boeing 777 freighters to replace its MD-11 cargo aircraft by 2032, tying fleet renewal to a plan to keep annual aircraft spending below US$1b through 2029. This fresh order positions the delivery group within Boeing\u2019s current 777 program and its 777-8 variant. FedEx also features in research on time-critical healthcare logistics that highlights rising demand for fast, temperature-controlled shipping. FedEx shares have...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-orders-boeing-freighters-002221132.html?.tsrc=rss",
-      "time": "2026-12-03T00:22:21+00:00",
-      "touches": [
-        "FDX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-03T01:35:00Z",
+  "items": [],
   "atencao": []
 }
