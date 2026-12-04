@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-03T23:35:00Z",
-  "items": [
-    {
-      "id": "rss:6c907bbd-fd97-3ed1-a7ed-dac46a52d2cb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
-      "summary": "The new additions hail from UBS, Morgan Stanley, JPMorgan, Edward Jones, and Janney Montgomery Scott.",
-      "link": "https://finance.yahoo.com/m/6c907bbd-fd97-3ed1-a7ed-dac46a52d2cb/merrill-has-gone-on-a-hiring.html?.tsrc=rss",
-      "time": "2026-12-03T21:57:00+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-04T00:05:00Z",
+  "items": [],
   "atencao": []
 }
