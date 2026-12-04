@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-04T03:05:00Z",
-  "items": [],
+  "as_of": "2026-12-04T03:35:00Z",
+  "items": [
+    {
+      "id": "rss:54baf3bf-4785-35ba-916c-d67c93774576",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Oil set for strongest weekly gain since October as Hormuz tensions persist",
+      "summary": "Investing.com -- Oil prices were little changed on Friday but remained on track for their strongest weekly advance since October, as escalating attacks on commercial shipping around the Strait of Hormuz and tensions between Washington and Tehran sustained supply concerns.",
+      "link": "https://finance.yahoo.com/energy/articles/oil-set-strongest-weekly-gain-032547806.html?.tsrc=rss",
+      "time": "2026-12-04T03:25:47+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
