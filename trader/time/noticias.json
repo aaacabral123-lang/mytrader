@@ -1,24 +1,5 @@
 {
-  "as_of": "2026-12-04T17:35:00Z",
-  "items": [
-    {
-      "id": "rss:2c234c63-f159-3e48-8136-9070d5fbc44b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "HD",
-      "title": "TD Cowen\u2019s best ideas 2027",
-      "summary": "Investing.com -- TD Cowen has released its Best Ideas 2027 list, naming Home Depot (NYSE: HD) as a top pick heading into the new year. The firm maintains a Buy rating on the stock and raised its price target to $420 from $410, based on 27 times its fiscal year 2027 earnings per share estimate.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-best-ideas-2027-171816707.html?.tsrc=rss",
-      "time": "2026-12-04T17:18:16+00:00",
-      "touches": [
-        "HD"
-      ],
-      "tags": [
-        "earnings",
-        "analyst"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-04T18:05:00Z",
+  "items": [],
   "atencao": []
 }
