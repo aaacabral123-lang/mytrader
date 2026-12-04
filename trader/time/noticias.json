@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-04T13:35:00Z",
+  "as_of": "2026-12-04T14:05:00Z",
   "items": [
     {
-      "id": "rss:e82de6fd-9b83-3ffa-a15e-cc98b4c3f7a6",
+      "id": "rss:39cfbb34-5fde-330e-bd8e-e6761dbdc845",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MS",
-      "title": "Bank of Canada to Stay Restrictive Through 2028 on Stronger Growth, Sticky Inflation, Morgan Stanley Says",
-      "summary": "The Bank of Canada is expected to keep policy restrictive through 2028, delivering 25-basis-point hi",
-      "link": "https://finance.yahoo.com/economy/policy/articles/bank-canada-stay-restrictive-2028-131551678.html?.tsrc=rss",
-      "time": "2026-12-04T13:15:51+00:00",
+      "ticker": "VZ",
+      "title": "Tradewinds Universal (TRWD) to Enter Cybersecurity and Energy Infrastructure Protection Sector",
+      "summary": "NEW YORK, December 04, 2026--Tradewinds Universal to enter cybersecurity sector, targeting off-grid power, solar systems and energy infrastructure.",
+      "link": "https://finance.yahoo.com/energy/articles/tradewinds-universal-trwd-enter-cybersecurity-133000981.html?.tsrc=rss",
+      "time": "2026-12-04T13:30:00+00:00",
       "touches": [
-        "MS"
+        "VZ"
       ],
       "tags": [],
       "new": true
