@@ -1,5 +1,66 @@
 {
-  "as_of": "2026-12-04T13:35:00Z",
-  "new": [],
+  "as_of": "2026-12-04T15:35:00Z",
+  "new": [
+    {
+      "doc_id": "20037958",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Liccardo",
+      "first": "Sam T.",
+      "name": "Hon. Sam T. Liccardo",
+      "district": "CA16",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf"
+    },
+    {
+      "doc_id": "20037956",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Suozzi",
+      "first": "Thomas",
+      "name": "Hon. Thomas Suozzi",
+      "district": "NY03",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf"
+    },
+    {
+      "doc_id": "20037954",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Miller",
+      "first": "Max",
+      "name": "Hon. Max Miller",
+      "district": "OH07",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf"
+    },
+    {
+      "doc_id": "20037952",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Hageman",
+      "first": "Harriet",
+      "name": "Hon. Harriet Hageman",
+      "district": "WY00",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+    },
+    {
+      "doc_id": "20036879",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Biggs",
+      "first": "Sheri",
+      "name": "Hon. Sheri Biggs",
+      "district": "SC03",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
+    }
+  ],
   "hits": []
 }
