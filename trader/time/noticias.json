@@ -1,22 +1,17 @@
 {
-  "as_of": "2026-12-04T21:35:00Z",
+  "as_of": "2026-12-04T22:05:00Z",
   "items": [
     {
-      "id": "sec:0001104659-26-134827",
-      "source": "SEC EDGAR",
-      "kind": "filing",
-      "form": "8-K",
-      "ticker": "FDX",
-      "title": "FEDEX CORP filed a 8-K: other events",
-      "summary": "Current report",
-      "items": [
-        "8.01"
-      ],
-      "important": false,
-      "link": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926134827/0001104659-26-134827-index.htm",
-      "time": "2026-12-04T21:32:47+00:00",
+      "id": "rss:f4beae88-0186-31f1-9056-4e724fcd27e3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
+      "summary": "The Berkshire succession plan was logical, linear and defensible. It\u2019s a different story at Nvidia.",
+      "link": "https://finance.yahoo.com/m/f4beae88-0186-31f1-9056-4e724fcd27e3/buffett-created-a-succession.html?.tsrc=rss",
+      "time": "2026-12-04T21:02:00+00:00",
       "touches": [
-        "FDX"
+        "WMT"
       ],
       "tags": [],
       "new": true
