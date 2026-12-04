@@ -3,20 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "JPM",
+      "symbol": "VZ",
       "side": "sell",
-      "qty": "2.924829803",
+      "qty": "19.544860994",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: a dist\u00e2ncia de JPM/BAC voltou ao normal (z 0.05)"
-    },
-    {
-      "symbol": "MS",
-      "side": "buy",
-      "notional": "655",
-      "type": "market",
-      "time_in_force": "day",
-      "why": "pares, entrada: MS ficou para tr\u00e1s de GS (z 1.92, correla\u00e7\u00e3o 0.91)"
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de T/VZ voltou ao normal (z -0.02)"
     }
   ]
 }

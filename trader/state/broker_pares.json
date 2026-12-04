@@ -209,6 +209,16 @@
       "id": "426bcc06-2479-4151-95f5-1e61043fc877",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, entrada: MS ficou para tr\u00e1s de GS (z 1.92, correla\u00e7\u00e3o 0.91)"
+    },
+    {
+      "date": "2026-12-04",
+      "at": "2026-12-04T14:35:34Z",
+      "status": "placed",
+      "symbol": "VZ",
+      "side": "sell",
+      "id": "d9628d21-bafc-4751-b007-3fb95d503962",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de T/VZ voltou ao normal (z -0.02)"
     }
   ]
 }

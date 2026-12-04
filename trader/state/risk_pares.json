@@ -1,35 +1,24 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "JPM",
+      "symbol": "VZ",
       "side": "sell",
-      "amount": "2.924829803 shares",
-      "value_usd": 951.74,
-      "fingerprint": "ea1b9973e8a786b2",
-      "verdict": "PASS",
-      "reasons": [],
-      "warnings": []
-    },
-    {
-      "index": 2,
-      "symbol": "MS",
-      "side": "buy",
-      "amount": "$655",
-      "value_usd": 655.0,
-      "fingerprint": "f063073069d6750d",
+      "amount": "19.544860994 shares",
+      "value_usd": 943.82,
+      "fingerprint": "d932eb8d207f59ab",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
     }
   ],
-  "pass": 2,
+  "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 952.27,
-  "prices_as_of": "2026-12-02T20:35:31Z",
-  "checked_at": "2026-12-02T20:35:32",
+  "cash_after": 1896.04,
+  "prices_as_of": "2026-12-04T14:35:34Z",
+  "checked_at": "2026-12-04T14:35:36",
   "orders_file": "trader/pares/orders.json"
 }
