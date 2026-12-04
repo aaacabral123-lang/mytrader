@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-04T08:35:00Z",
-  "items": [],
+  "as_of": "2026-12-04T09:05:00Z",
+  "items": [
+    {
+      "id": "rss:1adfcc29-3111-3437-a72f-d58802f13016",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Morgan Stanley starts Nexi at Underweight, warns bank ties are curbing growth",
+      "summary": "Investing.com -- Morgan Stanley initiated coverage of Nexi with an \"underweight rating\", warning that the Italian payments group's reliance on bank partnerships is increasingly limiting its ability to compete on pricing, develop products and sustain growth as the payments industry moves beyond transaction processing.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-starts-nexi-underweight-085434838.html?.tsrc=rss",
+      "time": "2026-12-04T08:54:34+00:00",
+      "touches": [
+        "MS"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
