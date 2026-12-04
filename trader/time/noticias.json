@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-04T12:35:00Z",
-  "items": [],
+  "as_of": "2026-12-04T13:05:00Z",
+  "items": [
+    {
+      "id": "rss:e62ec75f-9597-3c48-ad7e-881aa625c22e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Stronger Business Investment Could Raise Canada's Potential Growth in 2027-28, Morgan Stanley Says",
+      "summary": "Stronger business investment is set to support a more sustained growth recovery in Canada in 2027-28",
+      "link": "https://finance.yahoo.com/economy/policy/articles/stronger-business-investment-could-raise-123555246.html?.tsrc=rss",
+      "time": "2026-12-04T12:35:55+00:00",
+      "touches": [
+        "MS"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
