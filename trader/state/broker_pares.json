@@ -219,6 +219,16 @@
       "id": "d9628d21-bafc-4751-b007-3fb95d503962",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: a dist\u00e2ncia de T/VZ voltou ao normal (z -0.02)"
+    },
+    {
+      "date": "2026-12-04",
+      "at": "2026-12-04T20:05:04Z",
+      "status": "placed",
+      "symbol": "WMT",
+      "side": "buy",
+      "id": "35c09e6a-030a-4657-9a33-f5849fe848c4",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: WMT ficou para tr\u00e1s de COST (z 2.18, correla\u00e7\u00e3o 0.69)"
     }
   ]
 }

@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "VZ",
-      "side": "sell",
-      "qty": "19.544860994",
+      "symbol": "WMT",
+      "side": "buy",
+      "notional": "940",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: a dist\u00e2ncia de T/VZ voltou ao normal (z -0.02)"
+      "why": "pares, entrada: WMT ficou para tr\u00e1s de COST (z 2.18, correla\u00e7\u00e3o 0.69)"
     }
   ]
 }

@@ -4,11 +4,11 @@
   "results": [
     {
       "index": 1,
-      "symbol": "VZ",
-      "side": "sell",
-      "amount": "19.544860994 shares",
-      "value_usd": 943.82,
-      "fingerprint": "d932eb8d207f59ab",
+      "symbol": "WMT",
+      "side": "buy",
+      "amount": "$940",
+      "value_usd": 940.0,
+      "fingerprint": "6a7e905f9b3e3a80",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 1896.04,
-  "prices_as_of": "2026-12-04T14:35:34Z",
-  "checked_at": "2026-12-04T14:35:36",
+  "cash_after": 956.09,
+  "prices_as_of": "2026-12-04T20:05:04Z",
+  "checked_at": "2026-12-04T20:05:04",
   "orders_file": "trader/pares/orders.json"
 }
