@@ -1,17 +1,22 @@
 {
-  "as_of": "2026-12-04T21:05:00Z",
+  "as_of": "2026-12-04T21:35:00Z",
   "items": [
     {
-      "id": "rss:c3ca4990-c675-3985-aea6-0d5a7f409595",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
-      "summary": "Consumer stocks were mixed late Friday afternoon with the State Street Consumer Staples Select Secto",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-203910061.html?.tsrc=rss",
-      "time": "2026-12-04T20:39:10+00:00",
+      "id": "sec:0001104659-26-134827",
+      "source": "SEC EDGAR",
+      "kind": "filing",
+      "form": "8-K",
+      "ticker": "FDX",
+      "title": "FEDEX CORP filed a 8-K: other events",
+      "summary": "Current report",
+      "items": [
+        "8.01"
+      ],
+      "important": false,
+      "link": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926134827/0001104659-26-134827-index.htm",
+      "time": "2026-12-04T21:32:47+00:00",
       "touches": [
-        "WMT"
+        "FDX"
       ],
       "tags": [],
       "new": true
