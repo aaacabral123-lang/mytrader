@@ -23,6 +23,12 @@
       "symbol": "MS",
       "type": "pct_move",
       "pct": 5
+    },
+    {
+      "id": "vigia-WMT",
+      "symbol": "WMT",
+      "type": "pct_move",
+      "pct": 5
     }
   ]
 }
