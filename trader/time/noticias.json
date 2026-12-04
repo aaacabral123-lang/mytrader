@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-04T11:35:00Z",
-  "items": [
-    {
-      "id": "rss:8dc0353f-5b96-3fb7-b256-1badfeeb886f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VZ",
-      "title": "Is Verizon Communications (VZ) Undervalued On Its New York Subway 5G Expansion?",
-      "summary": "Verizon Communications (VZ) just switched on 5G service across key New York City Subway tunnels through a partnership with Boldyn Networks, targeting long problematic dead zones for underground riders. For context, Verizon Communications shares have gained 17.05% year to date, with a 4.84% 1 month share price return but a 90 day period where the share price declined 5.40%, while the 1 year total shareholder return of 22.60% and 3 year total shareholder return of 49.20% point to stronger...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-communications-vz-undervalued-york-111301671.html?.tsrc=rss",
-      "time": "2026-12-04T11:13:01+00:00",
-      "touches": [
-        "VZ"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-04T12:05:00Z",
+  "items": [],
   "atencao": []
 }
