@@ -1,109 +1,15 @@
 {
-  "as_of": "2026-12-04T20:35:00Z",
+  "as_of": "2026-12-04T21:05:00Z",
   "items": [
     {
-      "id": "rss:ea12ee5d-7bbd-3d68-bb9b-345f982e9c0a",
+      "id": "rss:c3ca4990-c675-3985-aea6-0d5a7f409595",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "WMT",
-      "title": "Walmart Makes Surprising Stock Buyback Move",
-      "summary": "A long-awaited financial milestone is becoming increasingly complicated.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-surprising-stock-buyback-201523858.html?.tsrc=rss",
-      "time": "2026-12-04T20:15:23+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:c074fe81-2f4d-378f-8a74-7cb19150c018",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Can Dollar General Return to a 6-7% Operating Margin Over Time?",
-      "summary": "Dollar General advances toward its 6-7% operating margin target through inventory efficiencies and retail media growth, but cost pressures remain a hurdle.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-return-6-7-152000944.html?.tsrc=rss",
-      "time": "2026-12-04T15:20:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f98f7459-4cfe-3cd3-a460-85df75a19f83",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "COHR or SYM: Which Technology Services Stock Is a Better Buy Now?",
-      "summary": "COHR and SYM ride AI-driven demand, but optical networking growth and a valuation advantage give one stock the edge. Which is the better buy?",
-      "link": "https://finance.yahoo.com/technology/articles/cohr-sym-technology-services-stock-142600707.html?.tsrc=rss",
-      "time": "2026-12-04T14:26:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:2dfe7c23-4f9e-32ef-a57a-a89b418f6652",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "AAF Announces the Advertising Hall of Fame Class of 2027",
-      "summary": "The American Advertising Federation (AAF) today announced the Class of 2027 of the AAF Advertising Hall of Fame (AHOF). The Council of Judges, led by Chair Rita Ferro, President, Global Advertising, The Walt Disney Company, has selected seven industry leaders for induction, along with Walmart as this year's corporate inductee. The honorees will be celebrated at the annual Induction Gala on Thursday, April 29, 2027, at Cipriani Wall Street in New York City. The AAF will mark the announcement this",
-      "link": "https://finance.yahoo.com/media-advertising/articles/aaf-announces-advertising-hall-fame-131500906.html?.tsrc=rss",
-      "time": "2026-12-04T13:15:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ff58808b-afba-329a-a1ce-3e5936f473f7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
-      "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
-      "time": "2026-12-04T09:47:48+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:92609f2f-7c9f-3c35-bbb2-0a8222e6db0b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
-      "summary": "Customs has certified $128.4 billion in refunds for tariffs the Supreme Court struck down. Shippers are returning money to customers; most retailers are deciding for themselves.",
-      "link": "https://finance.yahoo.com/economy/policy/articles/walmart-cut-prices-tjx-funded-093500723.html?.tsrc=rss",
-      "time": "2026-12-04T09:35:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "legal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:86735f86-d089-37c6-aef3-de20e46f0c27",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
-      "summary": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
-      "time": "2026-12-04T06:51:00+00:00",
+      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+      "summary": "Consumer stocks were mixed late Friday afternoon with the State Street Consumer Staples Select Secto",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-203910061.html?.tsrc=rss",
+      "time": "2026-12-04T20:39:10+00:00",
       "touches": [
         "WMT"
       ],
@@ -111,23 +17,5 @@
       "new": true
     }
   ],
-  "atencao": [
-    {
-      "id": "rss:92609f2f-7c9f-3c35-bbb2-0a8222e6db0b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
-      "summary": "Customs has certified $128.4 billion in refunds for tariffs the Supreme Court struck down. Shippers are returning money to customers; most retailers are deciding for themselves.",
-      "link": "https://finance.yahoo.com/economy/policy/articles/walmart-cut-prices-tjx-funded-093500723.html?.tsrc=rss",
-      "time": "2026-12-04T09:35:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "legal"
-      ],
-      "new": true
-    }
-  ]
+  "atencao": []
 }
