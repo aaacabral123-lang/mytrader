@@ -23,12 +23,6 @@
       "symbol": "MS",
       "type": "pct_move",
       "pct": 5
-    },
-    {
-      "id": "vigia-VZ",
-      "symbol": "VZ",
-      "type": "pct_move",
-      "pct": 5
     }
   ]
 }

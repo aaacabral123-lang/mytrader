@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-04T14:05:00Z",
+  "as_of": "2026-12-04T15:05:00Z",
   "items": [
     {
-      "id": "rss:39cfbb34-5fde-330e-bd8e-e6761dbdc845",
+      "id": "rss:6b57fda6-0d61-34e2-9261-9f3efb387ed6",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "VZ",
-      "title": "Tradewinds Universal (TRWD) to Enter Cybersecurity and Energy Infrastructure Protection Sector",
-      "summary": "NEW YORK, December 04, 2026--Tradewinds Universal to enter cybersecurity sector, targeting off-grid power, solar systems and energy infrastructure.",
-      "link": "https://finance.yahoo.com/energy/articles/tradewinds-universal-trwd-enter-cybersecurity-133000981.html?.tsrc=rss",
-      "time": "2026-12-04T13:30:00+00:00",
+      "ticker": "MS",
+      "title": "Morgan Stanley (MS) Is a Trending Stock: Facts to Know Before Betting on It",
+      "summary": "Morgan Stanley (MS) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-trending-stock-130002742.html?.tsrc=rss",
+      "time": "2026-12-04T13:00:02+00:00",
       "touches": [
-        "VZ"
+        "MS"
       ],
       "tags": [],
       "new": true
