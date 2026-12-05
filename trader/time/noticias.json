@@ -1,36 +1,19 @@
 {
-  "as_of": "2026-12-04T23:05:00Z",
+  "as_of": "2026-12-05T00:05:00Z",
   "items": [
     {
-      "id": "rss:98a3971c-d3e9-328c-9199-a43bd141bccb",
+      "id": "rss:da0364c3-49fe-3d5f-8fe0-864b775c9dfb",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "FDX",
-      "title": "FedEx to cut nearly 700 Southern California jobs, close locations",
-      "summary": "Five Los Angeles County facilities will close in early 2027 under the company's effort to streamline operations.",
-      "link": "https://finance.yahoo.com/small-business/articles/fedex-cut-nearly-700-southern-223501019.html?.tsrc=rss",
-      "time": "2026-12-04T22:35:01+00:00",
+      "ticker": "MS",
+      "title": "Morgan Stanley (MS) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "summary": "Morgan Stanley (MS) concluded the recent trading session at $169.9, signifying a -2.2% move from its prior day's close.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-falls-more-215002179.html?.tsrc=rss",
+      "time": "2026-12-04T21:50:02+00:00",
       "touches": [
-        "FDX"
+        "MS"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:0c26df8a-fe4b-3b7a-9d0a-50fe558d67fc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Gary Vaynerchuck on His Latest Investment",
-      "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg's Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.",
-      "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html?.tsrc=rss",
-      "time": "2026-12-04T21:44:24+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "people"
-      ],
       "new": true
     }
   ],
