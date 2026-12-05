@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-05T13:05:00Z",
-  "items": [
-    {
-      "id": "rss:4c40e3b3-f97b-331d-8b42-d5462a699270",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "What General Mills (GIS)'s Protein Shake Launch Means For Shareholders",
-      "summary": "General Mills has launched Cheerios Protein Shakes, a ready to drink line offering 15 grams of protein, 3 grams of fiber, 5 grams of sugar and added vitamins in Honey Nut, Chocolate and Strawberry flavors, with Walmart cereal aisles set to carry them nationwide in early 2027. This move extends General Mills\u2019 nearly US$200 million protein cereal platform into convenient, shelf stable drinks that target all day usage occasions, from breakfast to lunchboxes, aligning with its focus on natural,...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/general-mills-gis-protein-shake-121734896.html?.tsrc=rss",
-      "time": "2026-12-05T12:17:34+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-05T13:35:00Z",
+  "items": [],
   "atencao": []
 }
