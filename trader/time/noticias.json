@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-05T01:35:00Z",
-  "items": [
-    {
-      "id": "rss:add9ca51-b523-306b-b0f6-9a43a54cc3cc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "The Gift of Retail Stocks",
-      "summary": "Big picks for fans of consumer stocks.",
-      "link": "https://finance.yahoo.com/m/add9ca51-b523-306b-b0f6-9a43a54cc3cc/the-gift-of-retail-stocks.html?.tsrc=rss",
-      "time": "2026-12-05T00:32:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-05T02:05:00Z",
+  "items": [],
   "atencao": []
 }
