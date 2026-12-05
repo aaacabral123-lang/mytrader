@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-05T15:35:00Z",
-  "items": [],
+  "as_of": "2026-12-05T16:05:00Z",
+  "items": [
+    {
+      "id": "rss:60bc159a-70b8-3a37-8258-9f3b1163a092",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Morgan Stanley senior economist: are millennials wealthier than you think?",
+      "summary": "According to the math, millennials are actually richer \u2014 and poorer \u2014 than you think.",
+      "link": "https://finance.yahoo.com/economy/articles/morgan-stanley-senior-economist-millennials-123000426.html?.tsrc=rss",
+      "time": "2026-12-05T12:30:00+00:00",
+      "touches": [
+        "MS"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
