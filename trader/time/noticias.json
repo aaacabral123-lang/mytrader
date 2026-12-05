@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-05T02:35:00Z",
-  "items": [
-    {
-      "id": "rss:9518c1ab-6f5c-382d-9759-700cac7a3b4e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-      "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019 market exposure had fallen approximately 9% since June, while more than 40% of those funds were flat [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-recession-proof-020135686.html?.tsrc=rss",
-      "time": "2026-12-05T02:01:35+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-05T03:35:00Z",
+  "items": [],
   "atencao": []
 }
