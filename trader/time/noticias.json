@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-05T15:05:00Z",
-  "items": [
-    {
-      "id": "rss:4b032bd9-6650-3631-aa7f-ac235399fdf1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley\u2019s bull signal: Why European stocks could be set for a rebound",
-      "summary": "Investing.com -- Morgan Stanley strategists said European stocks have risen about 71-80% of the time over one, three and six months in the past 20 years after the broker\u2019s market stress gauge flashed repeated buy signals from depressed levels, backing a rebound call.",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/morgan-stanley-bull-signal-why-143745857.html?.tsrc=rss",
-      "time": "2026-12-05T14:37:45+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-05T15:35:00Z",
+  "items": [],
   "atencao": []
 }
