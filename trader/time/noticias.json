@@ -1,19 +1,21 @@
 {
-  "as_of": "2026-12-05T00:05:00Z",
+  "as_of": "2026-12-05T01:05:00Z",
   "items": [
     {
-      "id": "rss:da0364c3-49fe-3d5f-8fe0-864b775c9dfb",
+      "id": "rss:1e8203e1-e1ad-3f10-9e2a-d9bb7214a039",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "MS",
-      "title": "Morgan Stanley (MS) Falls More Steeply Than Broader Market: What Investors Need to Know",
-      "summary": "Morgan Stanley (MS) concluded the recent trading session at $169.9, signifying a -2.2% move from its prior day's close.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-falls-more-215002179.html?.tsrc=rss",
-      "time": "2026-12-04T21:50:02+00:00",
+      "title": "What Could Morgan Stanley (MS) Tokenized Stock Trading Mean For Clients?",
+      "summary": "Morgan Stanley (NYSE:MS) has begun early work on offering tokenized stock trading to clients, moving toward blockchain based equity access. The bank is preparing infrastructure that would let customers trade digital representations of traditional shares alongside existing brokerage accounts. Initial efforts focus on testing token issuance, custody and settlement to align with existing regulatory and compliance requirements. Morgan Stanley's first steps into tokenized stock trading matter,...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/could-morgan-stanley-ms-tokenized-002018705.html?.tsrc=rss",
+      "time": "2026-12-05T00:20:18+00:00",
       "touches": [
         "MS"
       ],
-      "tags": [],
+      "tags": [
+        "capital"
+      ],
       "new": true
     }
   ],
