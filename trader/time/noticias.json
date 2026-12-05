@@ -1,21 +1,19 @@
 {
-  "as_of": "2026-12-05T01:05:00Z",
+  "as_of": "2026-12-05T01:35:00Z",
   "items": [
     {
-      "id": "rss:1e8203e1-e1ad-3f10-9e2a-d9bb7214a039",
+      "id": "rss:add9ca51-b523-306b-b0f6-9a43a54cc3cc",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MS",
-      "title": "What Could Morgan Stanley (MS) Tokenized Stock Trading Mean For Clients?",
-      "summary": "Morgan Stanley (NYSE:MS) has begun early work on offering tokenized stock trading to clients, moving toward blockchain based equity access. The bank is preparing infrastructure that would let customers trade digital representations of traditional shares alongside existing brokerage accounts. Initial efforts focus on testing token issuance, custody and settlement to align with existing regulatory and compliance requirements. Morgan Stanley's first steps into tokenized stock trading matter,...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/could-morgan-stanley-ms-tokenized-002018705.html?.tsrc=rss",
-      "time": "2026-12-05T00:20:18+00:00",
+      "ticker": "WMT",
+      "title": "The Gift of Retail Stocks",
+      "summary": "Big picks for fans of consumer stocks.",
+      "link": "https://finance.yahoo.com/m/add9ca51-b523-306b-b0f6-9a43a54cc3cc/the-gift-of-retail-stocks.html?.tsrc=rss",
+      "time": "2026-12-05T00:32:00+00:00",
       "touches": [
-        "MS"
+        "WMT"
       ],
-      "tags": [
-        "capital"
-      ],
+      "tags": [],
       "new": true
     }
   ],
