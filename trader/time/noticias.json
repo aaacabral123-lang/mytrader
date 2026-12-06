@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-06T20:35:00Z",
-  "items": [
-    {
-      "id": "rss:96e7037f-e437-35a1-b2d9-2d3f85b91967",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Top 3 Dividend Stocks To Watch In December 2026",
-      "summary": "With the Federal Reserve expected to raise interest rates again to fight stubborn inflation, dependable dividend income suddenly looks a lot more interesting than hype driven growth stories. Big, established businesses that keep raising their payouts can help offset the bite from higher borrowing costs. This article walks through three long running dividend growers from a screen of large caps with consistently rising payouts and compares their yields, dividend growth and payout ratios. The...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-200728727.html?.tsrc=rss",
-      "time": "2026-12-06T20:07:28+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-06T21:05:00Z",
+  "items": [],
   "atencao": []
 }
