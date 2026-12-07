@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-07T16:35:00Z",
+  "as_of": "2026-12-07T17:05:00Z",
   "items": [
     {
-      "id": "rss:e06df328-3274-3b06-b56f-835a44ad6a70",
+      "id": "rss:63991cb9-73a7-3e04-9053-a793970de1f9",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "WMT",
-      "title": "Costco's Q1 Comparable Sales Improve 11% as Demand Gains Strength",
-      "summary": "Costco's Q1 comparable sales jump 11%, fueled by broad-based geographic growth and surging digital demand, but its premium valuation warrants caution.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-q1-comparable-sales-improve-151800984.html?.tsrc=rss",
-      "time": "2026-12-07T15:18:00+00:00",
+      "title": "Dollar General's Value Valley Comps Rise Over 12% as Value Resonates",
+      "summary": "Dollar General's Value Valley comps surge more than 12% as shoppers embrace $1 products, prompting the retailer to expand its affordable seasonal assortment.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-generals-value-valley-comps-152500537.html?.tsrc=rss",
+      "time": "2026-12-07T15:25:00+00:00",
       "touches": [
         "WMT"
       ],
