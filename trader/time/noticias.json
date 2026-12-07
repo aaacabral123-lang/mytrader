@@ -1,39 +1,5 @@
 {
-  "as_of": "2026-12-07T01:35:00Z",
-  "items": [
-    {
-      "id": "rss:c0bfe3ca-9083-3a42-a59b-89e0d077af57",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
-      "summary": "Walmart has delivered strong multi year gains for shareholders, which puts a sharper spotlight on whether the current share price around US$126 is still in line with what its earnings can justify. Over the past 5 years the stock has returned 185.9%, which raises the question of how much of that performance is already pricing in the retailer's profit engine. Fresh investments in automation, e commerce fulfillment and new store formats may support future earnings power, while price cuts and...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html?.tsrc=rss",
-      "time": "2026-12-07T01:07:17+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "earnings",
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:f0c711a7-2ce3-31c0-8728-4232b2ce8293",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Oil prices steady after two-day decline as Gulf tensions persist",
-      "summary": "Investing.com-- Oil prices were little changed in Asian trading on Monday after falling for two consecutive sessions, as renewed hostilities in the Middle East kept concerns about potential supply disruptions in focus, offsetting pressure from expectations of ample global supply.",
-      "link": "https://finance.yahoo.com/energy/articles/oil-prices-steady-two-day-010509427.html?.tsrc=rss",
-      "time": "2026-12-07T01:05:09+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-07T02:05:00Z",
+  "items": [],
   "atencao": []
 }
