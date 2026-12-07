@@ -1,21 +1,43 @@
 {
-  "as_of": "2026-12-07T19:05:00Z",
+  "as_of": "2026-12-07T19:35:00Z",
   "items": [
     {
-      "id": "rss:993a28c9-c5ed-3c00-bd76-385e4590e7d0",
+      "id": "rss:97f967c4-a5b7-346a-91f4-b4e0ceb0532e",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "WMT",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again \u2014 this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/wing-doordash-ramp-drone-delivery-183909400.html?.tsrc=rss",
-      "time": "2026-12-07T18:39:09+00:00",
+      "title": "DoorDash\u2019s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock.",
+      "summary": "Four senators have urged the Justice Department to scrutinize DoorDash\u2019s proposed acquisition of Instacart parent Maplebear. But there might be positives for shareholders.",
+      "link": "https://finance.yahoo.com/m/97f967c4-a5b7-346a-91f4-b4e0ceb0532e/doordash%E2%80%99s-instacart-deal.html?.tsrc=rss",
+      "time": "2026-12-07T19:09:00+00:00",
       "touches": [
         "WMT"
       ],
-      "tags": [],
+      "tags": [
+        "legal",
+        "deal"
+      ],
       "new": true
     }
   ],
-  "atencao": []
+  "atencao": [
+    {
+      "id": "rss:97f967c4-a5b7-346a-91f4-b4e0ceb0532e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "DoorDash\u2019s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock.",
+      "summary": "Four senators have urged the Justice Department to scrutinize DoorDash\u2019s proposed acquisition of Instacart parent Maplebear. But there might be positives for shareholders.",
+      "link": "https://finance.yahoo.com/m/97f967c4-a5b7-346a-91f4-b4e0ceb0532e/doordash%E2%80%99s-instacart-deal.html?.tsrc=rss",
+      "time": "2026-12-07T19:09:00+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [
+        "legal",
+        "deal"
+      ],
+      "new": true
+    }
+  ]
 }
