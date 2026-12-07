@@ -1,5 +1,36 @@
 {
-  "as_of": "2026-12-07T20:35:00Z",
-  "items": [],
+  "as_of": "2026-12-07T21:05:00Z",
+  "items": [
+    {
+      "id": "rss:69e0a001-8d48-3153-8ef3-213b0a4174c1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Squishies, Pok\u00e9mon Cards Top Christmas Lists. These Retailers Benefit.",
+      "summary": "Walmart and Amazon were the top places consumers purchased trading cards over the past year.",
+      "link": "https://finance.yahoo.com/m/69e0a001-8d48-3153-8ef3-213b0a4174c1/squishies%2C-pok%C3%A9mon-cards-top.html?.tsrc=rss",
+      "time": "2026-12-07T20:34:00+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:b215d337-a985-3445-adf8-edc297192bdc",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "VOO",
+      "title": "How to Invest Like Warren Buffett: 5 Timeless Lessons",
+      "summary": "The Oracle of Omaha's investing wisdom offers valuable lessons for every investor.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/invest-warren-buffett-5-timeless-194300164.html?.tsrc=rss",
+      "time": "2026-12-07T19:43:00+00:00",
+      "touches": [
+        "VOO"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
