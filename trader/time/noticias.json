@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-07T16:05:00Z",
-  "items": [],
+  "as_of": "2026-12-07T16:35:00Z",
+  "items": [
+    {
+      "id": "rss:e06df328-3274-3b06-b56f-835a44ad6a70",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Costco's Q1 Comparable Sales Improve 11% as Demand Gains Strength",
+      "summary": "Costco's Q1 comparable sales jump 11%, fueled by broad-based geographic growth and surging digital demand, but its premium valuation warrants caution.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-q1-comparable-sales-improve-151800984.html?.tsrc=rss",
+      "time": "2026-12-07T15:18:00+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
