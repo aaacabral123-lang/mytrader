@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-07T15:35:00Z",
-  "items": [
-    {
-      "id": "rss:2e32e940-f6a6-346a-b21f-fda5002f6790",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "HD",
-      "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)",
-      "summary": "Home Depot recently outlined that full-year comparable sales are expected to grow about 1.4%, with operating margin guidance trimmed to roughly 12.4% as higher interest rates pressure customers and keep performance below the 3% comp threshold that supports stronger profitability. The retailer is tightening its return policies and openly linking softer comparable sales to margin compression, underscoring how a subdued housing market, elevated mortgage costs, and more cautious project spending...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cautious-guidance-might-change-case-150840824.html?.tsrc=rss",
-      "time": "2026-12-07T15:08:40+00:00",
-      "touches": [
-        "HD"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-07T16:05:00Z",
+  "items": [],
   "atencao": []
 }
