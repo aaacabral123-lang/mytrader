@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-07T18:35:00Z",
-  "items": [],
+  "as_of": "2026-12-07T19:05:00Z",
+  "items": [
+    {
+      "id": "rss:993a28c9-c5ed-3c00-bd76-385e4590e7d0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again \u2014 this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/wing-doordash-ramp-drone-delivery-183909400.html?.tsrc=rss",
+      "time": "2026-12-07T18:39:09+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
