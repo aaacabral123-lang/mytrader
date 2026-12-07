@@ -1,5 +1,24 @@
 {
-  "as_of": "2026-12-07T02:05:00Z",
-  "items": [],
+  "as_of": "2026-12-07T02:35:00Z",
+  "items": [
+    {
+      "id": "rss:0be35f5c-ea0b-3d54-912e-e9a97e7d0006",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
+      "summary": "Walmart (NasdaqGS:WMT) is offering Flipkart employees a chance to sell vested shares back to the company as IPO timing remains uncertain. The retailer is reshaping Flipkart staff pay packages, shifting more value into cash and performance-linked elements alongside the share buyback option. Rohit Bhagat has been appointed Flipkart CEO as part of a broader management reshuffle within Walmart's India e-commerce operations. The Flipkart share buyback program and Rohit Bhagat's move into the CEO...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html?.tsrc=rss",
+      "time": "2026-12-07T02:07:35+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [
+        "capital",
+        "people"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
