@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-07T18:05:00Z",
-  "items": [
-    {
-      "id": "rss:4e640881-f3be-3d4d-9dc0-d63d3b5db786",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MS",
-      "title": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over \u2018Wildcard\u2019 Apple Stock",
-      "summary": "TD Synnex stock has 55% upside, according to Morgan Stanley. Apple is next year\u2019s \u201cwild-card.\u201d",
-      "link": "https://finance.yahoo.com/m/4e640881-f3be-3d4d-9dc0-d63d3b5db786/why-morgan-stanley-prefers-a.html?.tsrc=rss",
-      "time": "2026-12-07T17:03:00+00:00",
-      "touches": [
-        "MS"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-07T18:35:00Z",
+  "items": [],
   "atencao": []
 }
