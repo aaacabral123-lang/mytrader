@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-07T13:35:00Z",
+  "as_of": "2026-12-07T14:05:00Z",
   "items": [
     {
-      "id": "rss:85c32bda-a0b5-32e1-8b12-f7d6a8ef1922",
+      "id": "rss:1a1ff5d3-ec2b-3612-9a32-e3e4f28cb143",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "FDX",
-      "title": "Longtime Austin, Texas Location Transitions to New Ownership After 25 Years of Service",
-      "summary": "Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is pleased to announce the successful transfer of ownership of a Pak Mail location in Austin, Texas to new owners Stephen and Hollis Hult. This transition to new ownership ensures that the community will benefit from the essential Shipping and Office Services provided by this Pak Mail location for the past 25 years.",
-      "link": "https://finance.yahoo.com/small-business/articles/longtime-austin-texas-location-transitions-133100234.html?.tsrc=rss",
-      "time": "2026-12-07T13:31:00+00:00",
+      "title": "Longtime Colorado Springs Location Transitions to New Ownership After 20 Years of Service",
+      "summary": "Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is pleased to announce the successful transfer of ownership of a PostalAnnex location in Colorado Springs, CO to new owners Chris and Jami Skinner. This transition to new ownership ensures that the community will benefit from the essential Shipping and Office Services provided by this PostalAnnex location for the past 20 years.",
+      "link": "https://finance.yahoo.com/small-business/articles/longtime-colorado-springs-location-transitions-133800499.html?.tsrc=rss",
+      "time": "2026-12-07T13:38:00+00:00",
       "touches": [
         "FDX"
       ],
@@ -17,16 +17,16 @@
       "new": true
     },
     {
-      "id": "rss:9b732234-6073-3ae1-a736-26ecaae98e18",
+      "id": "rss:864d505c-da94-36f3-9f24-130971a9c75d",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CL",
-      "title": "TSX futures  rise on oil rebound; BoC rate call looms",
-      "summary": "Investing.com - Futures tracking Canada\u2019s main stock index edged higher on Monday as a brisk rebound in crude oil prices offset softer bullion, setting Bay Street up for a cautious advance at the start of a heavyweight week anchored by the Bank of Canada\u2019s interest rate verdict.",
-      "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-rise-oil-rebound-132704984.html?.tsrc=rss",
-      "time": "2026-12-07T13:27:04+00:00",
+      "ticker": "FDX",
+      "title": "Longtime Los Alamitos, CA Location Transitions to New Ownership After 29 Years of Service",
+      "summary": "Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is pleased to announce the successful transfer of ownership of an AIM Mail Center location in Los Alamitos, CA to new owner Ali Bazrafshan. This transition to new ownership ensures that the community will benefit from the essential Shipping and Office Services provided by this AIM Mail Center location for the past 29 years.",
+      "link": "https://finance.yahoo.com/small-business/articles/longtime-los-alamitos-ca-location-133700173.html?.tsrc=rss",
+      "time": "2026-12-07T13:37:00+00:00",
       "touches": [
-        "CL"
+        "FDX"
       ],
       "tags": [],
       "new": true
