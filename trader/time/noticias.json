@@ -1,32 +1,47 @@
 {
-  "as_of": "2026-12-07T14:05:00Z",
+  "as_of": "2026-12-07T14:35:00Z",
   "items": [
     {
-      "id": "rss:1a1ff5d3-ec2b-3612-9a32-e3e4f28cb143",
+      "id": "rss:44a36f2c-77b7-3897-9236-d5bf5982aefd",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "FDX",
-      "title": "Longtime Colorado Springs Location Transitions to New Ownership After 20 Years of Service",
-      "summary": "Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is pleased to announce the successful transfer of ownership of a PostalAnnex location in Colorado Springs, CO to new owners Chris and Jami Skinner. This transition to new ownership ensures that the community will benefit from the essential Shipping and Office Services provided by this PostalAnnex location for the past 20 years.",
-      "link": "https://finance.yahoo.com/small-business/articles/longtime-colorado-springs-location-transitions-133800499.html?.tsrc=rss",
-      "time": "2026-12-07T13:38:00+00:00",
+      "ticker": "WMT",
+      "title": "U.S. Shoppers Spent a Record $15.6 Billion Online on Cyber Monday",
+      "summary": "American News Group News Commentary - American shoppers just delivered the biggest online shopping day on record. U.S. consumers spent $15.6 billion online on Cyber Monday, according to Adobe Analytics, up 9.5% from a year earlier, and the five days from Thanksgiving through Cyber Monday brought in $48.6 billion, up 9.9%. With the first week of December behind them, the retailers, platforms and payment companies that carried that volume head into the new week with fresh numbers of their own. Com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-shoppers-spent-record-15-140500845.html?.tsrc=rss",
+      "time": "2026-12-07T14:05:00+00:00",
       "touches": [
-        "FDX"
+        "WMT"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:864d505c-da94-36f3-9f24-130971a9c75d",
+      "id": "rss:a356fcce-00ed-3a3a-96af-100374a791b7",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "FDX",
-      "title": "Longtime Los Alamitos, CA Location Transitions to New Ownership After 29 Years of Service",
-      "summary": "Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is pleased to announce the successful transfer of ownership of an AIM Mail Center location in Los Alamitos, CA to new owner Ali Bazrafshan. This transition to new ownership ensures that the community will benefit from the essential Shipping and Office Services provided by this AIM Mail Center location for the past 29 years.",
-      "link": "https://finance.yahoo.com/small-business/articles/longtime-los-alamitos-ca-location-133700173.html?.tsrc=rss",
-      "time": "2026-12-07T13:37:00+00:00",
+      "ticker": "WMT",
+      "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
+      "summary": "Walmart (WMT) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-inc-wmt-attracting-investor-130005575.html?.tsrc=rss",
+      "time": "2026-12-07T13:00:05+00:00",
       "touches": [
-        "FDX"
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:dad32175-a709-3f24-9ac6-0ddbc79cab62",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "HD",
+      "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
+      "summary": "Home Depot (HD) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-home-depot-inc-130004042.html?.tsrc=rss",
+      "time": "2026-12-07T13:00:04+00:00",
+      "touches": [
+        "HD"
       ],
       "tags": [],
       "new": true
