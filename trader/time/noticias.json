@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-07T11:35:00Z",
-  "items": [
-    {
-      "id": "rss:94ee6513-942e-3e63-8d6d-ca379a500dbf",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Costco stock faces a major Wall Street test ahead of earnings",
-      "summary": "Strong sales growth faces a valuation test ahead of quarterly earnings.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-faces-major-wall-112504791.html?.tsrc=rss",
-      "time": "2026-12-07T11:25:04+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-07T12:05:00Z",
+  "items": [],
   "atencao": []
 }
