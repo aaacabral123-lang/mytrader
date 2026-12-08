@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "WMT",
-      "side": "buy",
-      "notional": "940",
+      "symbol": "FDX",
+      "side": "sell",
+      "qty": "0.921045186",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, entrada: WMT ficou para tr\u00e1s de COST (z 2.18, correla\u00e7\u00e3o 0.69)"
+      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
     }
   ]
 }

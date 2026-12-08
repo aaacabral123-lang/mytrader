@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-07T20:35:17Z",
+  "as_of": "2026-12-08T14:35:17Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4655.87,
+  "total": 4644.12,
   "invested": 0,
   "cash": 0.0,
-  "change": -344.13,
-  "change_pct": -6.88,
+  "change": -355.88,
+  "change_pct": -7.12,
   "positions": [],
   "targets": [
     {
@@ -25,41 +25,30 @@
   "curto": null,
   "pares": {
     "start": 4627.69,
-    "cash": 956.1,
-    "value": 4655.87,
-    "change": 28.18,
-    "change_pct": 0.61,
+    "cash": 1242.21,
+    "value": 4644.12,
+    "change": 16.43,
+    "change_pct": 0.36,
     "positions": [
       {
         "symbol": "CL",
         "qty": 9.49523713,
         "avg": 98.68,
-        "price": 98.6,
-        "value": 936.23,
-        "pl": -0.76,
-        "pl_pct": -0.08,
+        "price": 98.22,
+        "value": 932.62,
+        "pl": -4.37,
+        "pl_pct": -0.47,
         "since": "2026-11-30",
         "pair": "PG/CL"
-      },
-      {
-        "symbol": "FDX",
-        "qty": 0.921045186,
-        "avg": 318.106,
-        "price": 309.95,
-        "value": 285.48,
-        "pl": -7.51,
-        "pl_pct": -2.56,
-        "since": "2026-11-18",
-        "pair": "UPS/FDX"
       },
       {
         "symbol": "HD",
         "qty": 2.614953114,
         "avg": 358.32,
-        "price": 351.45,
-        "value": 919.03,
-        "pl": -17.96,
-        "pl_pct": -1.92,
+        "price": 349.055,
+        "value": 912.76,
+        "pl": -24.23,
+        "pl_pct": -2.59,
         "since": "2026-11-30",
         "pair": "HD/LOW"
       },
@@ -67,10 +56,10 @@
         "symbol": "MS",
         "qty": 3.741944698,
         "avg": 175.04,
-        "price": 167.21,
-        "value": 625.69,
-        "pl": -29.3,
-        "pl_pct": -4.47,
+        "price": 167.305,
+        "value": 626.05,
+        "pl": -28.94,
+        "pl_pct": -4.42,
         "since": "2026-12-02",
         "pair": "GS/MS"
       },
@@ -78,10 +67,10 @@
         "symbol": "WMT",
         "qty": 7.426054668,
         "avg": 126.58,
-        "price": 125.685,
-        "value": 933.34,
-        "pl": -6.65,
-        "pl_pct": -0.71,
+        "price": 125.3,
+        "value": 930.48,
+        "pl": -9.51,
+        "pl_pct": -1.01,
         "since": "2026-12-04",
         "pair": "COST/WMT"
       }
@@ -90,8 +79,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4664.67,
-    "change_pct": -6.71
+    "value": 4692.09,
+    "change_pct": -6.16
   },
   "long_term": false,
   "regime": {
@@ -106,6 +95,16 @@
   "long_value": 0.0,
   "pending": 0,
   "fills": [
+    {
+      "at": "2026-12-08T14:35:20Z",
+      "symbol": "FDX",
+      "side": "sell",
+      "qty": 0.921045,
+      "price": 310.64,
+      "amount": 286.11,
+      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias",
+      "sleeve": "pares"
+    },
     {
       "at": "2026-12-04T20:05:07Z",
       "symbol": "WMT",
@@ -394,16 +393,6 @@
       "price": 738.974,
       "amount": 247.99,
       "why": "curto prazo, entrada: RSI(2) 9.5, acima da m\u00e9dia de 200 dias ($729.55)",
-      "sleeve": "curto"
-    },
-    {
-      "at": "2026-11-16T20:05:37Z",
-      "symbol": "XLB",
-      "side": "buy",
-      "qty": 4.833819,
-      "price": 51.51,
-      "amount": 248.99,
-      "why": "curto prazo, entrada: RSI(2) 5.8, acima da m\u00e9dia de 200 dias ($50.94)",
       "sleeve": "curto"
     }
   ],
@@ -2153,8 +2142,13 @@
       "t": "2026-12-07T20:35:17Z",
       "v": 4655.87,
       "b": 4664.67
+    },
+    {
+      "t": "2026-12-08T14:35:17Z",
+      "v": 4644.12,
+      "b": 4692.09
     }
   ],
-  "report": "trader/relatorios/2026-12-07.md",
+  "report": "trader/relatorios/2026-12-08.md",
   "repo": "aaacabral123-lang/mytrader"
 }

@@ -1,36 +1,19 @@
 {
-  "as_of": "2026-12-08T14:05:00Z",
+  "as_of": "2026-12-08T14:35:00Z",
   "items": [
     {
-      "id": "rss:6d58ea36-4529-303d-b878-d4d0d6e10392",
+      "id": "rss:9b336251-1748-3f77-9492-8f6d2487d9aa",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "WMT",
-      "title": "Fiserv Launches Real-Time Pay by Bank for Walmart Customers",
-      "summary": "Fiserv leverages NOW Network capabilities to enable real-time flow of funds for Pay by Bank, expanding payment choice, improving payment efficiency, and creating revenue opportunities for participating financial institutionsMILWAUKEE, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fiserv, Inc. (NASDAQ: FISV), a global leader in payments and financial technology solutions, today announced the launch of a first-of-its-kind real-time Pay by Bank capability with Walmart, enabling customers to instantly make purc",
-      "link": "https://finance.yahoo.com/technology/articles/fiserv-launches-real-time-pay-133000946.html?.tsrc=rss",
-      "time": "2026-12-08T13:30:00+00:00",
+      "title": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
+      "summary": "Quick Read Walmart\u2019s physical stores are becoming more productive even as fewer purchases are made at checkout. The retailer is expanding into restaurant delivery, a move that could improve the profitability of its existing delivery network. Sponsored: Want to Own...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html?.tsrc=rss",
+      "time": "2026-12-08T13:00:13+00:00",
       "touches": [
         "WMT"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ce304375-f40b-3599-a4fc-9178835eae03",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Edible Garden Reports 51.0% Increase in Preliminary Unit Sales Results During Key 2026 Thanksgiving Period",
-      "summary": "Cut Herb Unit Sales Surge 66%, While Potted Herb Unit Sales Increase 14% Compared to the 2025 Thanksgiving Period Strong Holiday Performance Follows New and Expanded Retail Programs with Leading National and Regional Grocery Retailers BELVIDERE, NJ, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Edible Garden AG Incorporated (\u201cEdible Garden\u201d or the \u201cCompany\u201d) (Nasdaq: EDBL, EDBLW), a leader in controlled environment agriculture (CEA), organic and sustainable produce, and developer of the Zero-Waste Inspired\u00ae",
-      "link": "https://finance.yahoo.com/small-business/articles/edible-garden-reports-51-0-133000467.html?.tsrc=rss",
-      "time": "2026-12-08T13:30:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [
-        "earnings"
-      ],
       "new": true
     }
   ],

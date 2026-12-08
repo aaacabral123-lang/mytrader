@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "WMT",
-      "side": "buy",
-      "amount": "$940",
-      "value_usd": 940.0,
-      "fingerprint": "6a7e905f9b3e3a80",
+      "symbol": "FDX",
+      "side": "sell",
+      "amount": "0.921045186 shares",
+      "value_usd": 287.19,
+      "fingerprint": "5865ac6d0404e6ac",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 956.09,
-  "prices_as_of": "2026-12-04T20:05:04Z",
-  "checked_at": "2026-12-04T20:05:04",
+  "cash_after": 1243.29,
+  "prices_as_of": "2026-12-08T14:35:17Z",
+  "checked_at": "2026-12-08T14:35:19",
   "orders_file": "trader/pares/orders.json"
 }

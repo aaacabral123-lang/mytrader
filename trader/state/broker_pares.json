@@ -229,6 +229,16 @@
       "id": "35c09e6a-030a-4657-9a33-f5849fe848c4",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, entrada: WMT ficou para tr\u00e1s de COST (z 2.18, correla\u00e7\u00e3o 0.69)"
+    },
+    {
+      "date": "2026-12-08",
+      "at": "2026-12-08T14:35:17Z",
+      "status": "placed",
+      "symbol": "FDX",
+      "side": "sell",
+      "id": "2166ef40-26bb-4806-bc8d-bc789b2dc1c3",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
     }
   ]
 }
