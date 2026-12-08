@@ -1,21 +1,36 @@
 {
-  "as_of": "2026-12-08T12:05:00Z",
+  "as_of": "2026-12-08T12:35:00Z",
   "items": [
     {
-      "id": "rss:998616b4-81c2-3c3b-bdbb-4a513f619eb1",
+      "id": "rss:dee44907-a151-4d2b-bed7-370d9b794dea",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MS",
-      "title": "Morgan Stanley Sees a Buying Opportunity Ahead of Fed Decision",
-      "summary": "The Stock Market's Worst Fears May Be Overdone. Morgan Stanley Sees 14% Earnings Growth Ahead",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-buying-opportunity-112242497.html?.tsrc=rss",
-      "time": "2026-12-08T11:22:42+00:00",
+      "ticker": "WMT",
+      "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
+      "summary": "Meta shares continue to outperform.",
+      "link": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html?.tsrc=rss",
+      "time": "2026-12-08T12:26:08+00:00",
       "touches": [
-        "MS"
+        "WMT"
       ],
       "tags": [
-        "earnings"
+        "analyst"
       ],
+      "new": true
+    },
+    {
+      "id": "rss:ef7ad237-7857-313d-aece-7c6e0c3c7019",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "20 Global Corporations Extend Investment in Closed Loop Partners' Catalytic Capital & Private Credit Strategy and Unlock Additional Capital Focused on Building the Circular Economy",
+      "summary": "Closed Loop Partners today announced that the corporate limited partners (LPs) in the firm's Catalytic Capital & Private Credit strategy have extended their investments in the strategy. Closed Loop Catalytic Capital & Private Credit is one of three strategies managed by Closed Loop Partners, including venture and private equity, that scale technologies and infrastructure focused on domestic supply chains, manufacturing and responsible management of critical materials, packaging and commodities.",
+      "link": "https://finance.yahoo.com/economy/policy/articles/20-global-corporations-extend-investment-120000161.html?.tsrc=rss",
+      "time": "2026-12-08T12:00:00+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
       "new": true
     }
   ],
