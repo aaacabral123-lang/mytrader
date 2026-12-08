@@ -259,6 +259,26 @@
       "id": "5cba871c-2c66-46d4-9d44-7eebfdd8a4cc",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: a dist\u00e2ncia de GS/MS voltou ao normal (z -0.04)"
+    },
+    {
+      "date": "2026-12-08",
+      "at": "2026-12-08T20:05:19Z",
+      "status": "placed",
+      "symbol": "T",
+      "side": "buy",
+      "id": "a650e530-b753-4b97-8193-c6af6b1c74a2",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: T ficou para tr\u00e1s de VZ (z -2.56, correla\u00e7\u00e3o 0.84)"
+    },
+    {
+      "date": "2026-12-08",
+      "at": "2026-12-08T20:05:19Z",
+      "status": "placed",
+      "symbol": "PEP",
+      "side": "buy",
+      "id": "cce75ee7-6698-453c-b06b-91671c198be1",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: PEP ficou para tr\u00e1s de KO (z 2.11, correla\u00e7\u00e3o 0.70)"
     }
   ]
 }

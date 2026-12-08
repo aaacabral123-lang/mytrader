@@ -4,22 +4,22 @@
   "results": [
     {
       "index": 1,
-      "symbol": "HD",
-      "side": "sell",
-      "amount": "2.614953114 shares",
-      "value_usd": 913.38,
-      "fingerprint": "3b11a15c97d7472d",
+      "symbol": "T",
+      "side": "buy",
+      "amount": "$931",
+      "value_usd": 931.0,
+      "fingerprint": "894913cb789861ab",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
     },
     {
       "index": 2,
-      "symbol": "MS",
-      "side": "sell",
-      "amount": "3.741944698 shares",
-      "value_usd": 625.97,
-      "fingerprint": "db9fd7b10249d04f",
+      "symbol": "PEP",
+      "side": "buy",
+      "amount": "$931",
+      "value_usd": 931.0,
+      "fingerprint": "29c695af148817ff",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -28,8 +28,8 @@
   "pass": 2,
   "block": 0,
   "warnings": [],
-  "cash_after": 2781.56,
-  "prices_as_of": "2026-12-08T15:05:05Z",
-  "checked_at": "2026-12-08T15:05:07",
+  "cash_after": 918.72,
+  "prices_as_of": "2026-12-08T20:05:19Z",
+  "checked_at": "2026-12-08T20:05:19",
   "orders_file": "trader/pares/orders.json"
 }
