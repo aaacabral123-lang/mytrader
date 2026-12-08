@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-08T09:35:00Z",
-  "items": [],
+  "as_of": "2026-12-08T10:05:00Z",
+  "items": [
+    {
+      "id": "rss:377d6b7b-fe04-35e4-a75d-ca4be1f41880",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Nvidia filing uncertainty, Fed decision and oil prices - What\u2019s moving markets",
+      "summary": "Investing.com - U.S. stock futures edged higher on Tuesday, although gains remained limited ahead of a closely watched Federal Reserve policy decision on Wednesday.",
+      "link": "https://finance.yahoo.com/markets/articles/nvidia-filing-uncertainty-fed-decision-093218912.html?.tsrc=rss",
+      "time": "2026-12-08T09:32:18+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
