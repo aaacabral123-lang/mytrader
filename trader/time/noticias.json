@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-08T11:05:00Z",
-  "items": [
-    {
-      "id": "rss:63faca81-da7a-3be3-9eba-0f87742b1da8",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles",
-      "summary": "Police say Walmart staff were fooled by a counterfeit delivery app, and experts warn that AI is making convincing fakes easier for criminals to build.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/mi-woman-accused-using-fake-110000376.html?.tsrc=rss",
-      "time": "2026-12-08T11:00:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-08T11:35:00Z",
+  "items": [],
   "atencao": []
 }
