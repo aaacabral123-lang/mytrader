@@ -1,5 +1,208 @@
 {
-  "as_of": "2026-12-08T20:05:00Z",
-  "items": [],
+  "as_of": "2026-12-08T20:35:00Z",
+  "items": [
+    {
+      "id": "rss:f68ff2c8-d0f0-3b66-82af-0ea5d4f0a6ff",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AT&T Stock Is Down, Charter Is Up. Cable Isn\u2019t as \u2018Broken\u2019 as Feared.",
+      "summary": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
+      "link": "https://finance.yahoo.com/m/f68ff2c8-d0f0-3b66-82af-0ea5d4f0a6ff/at%26t-stock-is-down%2C-charter.html?.tsrc=rss",
+      "time": "2026-12-08T19:03:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:2b9f979b-2bbc-3ec9-944e-cd154def57f5",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
+      "summary": "Nvidia falls after the U.S. charges a Chinese executive in an alleged scheme to divert its technology to China.",
+      "link": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
+      "time": "2026-12-08T17:04:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7bda9d91-ba02-37c2-a45c-a29127aa4f1c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "LiteLLM Raises $24.7M Led by Kleiner Perkins to Become the Control Layer for Enterprise AI",
+      "summary": "LiteLLM, the world's most popular open-source AI gateway that sits between an organization's applications and every AI model, today announced $24.7M in funding led by Kleiner Perkins. Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund. LiteLLM will use the funds to expand its engineering and leadership teams and scale the infrastructure behind its platform.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/litellm-raises-24-7m-led-170000844.html?.tsrc=rss",
+      "time": "2026-12-08T17:00:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:32dfdab2-3433-3de8-afba-c3008856367a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AT&T Chief Executive Stankey Predicts Industry M&A. Could Comcast Be In Play?",
+      "summary": "Investors in telecom stocks should keep an eye out for more industry consolidation, says AT&T Chief Executive John Stankey.",
+      "link": "https://finance.yahoo.com/m/32dfdab2-3433-3de8-afba-c3008856367a/at%26t-chief-executive-stankey.html?.tsrc=rss",
+      "time": "2026-12-08T16:22:17+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:f7c6b7eb-bfd5-31c9-a6cc-51fa089d89b5",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AT&T Slips on Q4 Subscriber Numbers; Toll Brothers Falls on Home Demand | Stock Movers",
+      "summary": "On this episode of Stock Movers: - Toll Brothers (TOL) is falling in overnight trading after the US homebuilder forecast fewer deliveries in fiscal 2027 than analysts expected, reflecting weaker demand for new homes. - AT&T (T) is slipping after the company reported fourth-quarter wireless postpaid subscriber additions slightly below the average analyst estimate, while fiber additions also disappointed. - Cogent Biosciences (COGT) shares plunged after the US Food and Drug Administration required additional safety controls on its experimental rare blood disorder drug, citing the potential risk of severe liver injury to patients.",
+      "link": "https://finance.yahoo.com/video/t-slips-q4-subscriber-numbers-161421461.html?.tsrc=rss",
+      "time": "2026-12-08T16:14:21+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:66da63cc-3e70-3278-9d2c-7a6cc1828563",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AT&T Stock Falls as Fiber Slowdown Overshadows Higher Profit Outlook",
+      "summary": "AT&T expects fourth-quarter fiber additions of more than 250,000, down from 442,000 last quarter",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/t-stock-falls-fiber-slowdown-145001683.html?.tsrc=rss",
+      "time": "2026-12-08T14:50:01+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:db602ae8-b3b6-3695-9285-d86f1cd8c142",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Verizon Makes Major Move Affecting Millions of Americans",
+      "summary": "America's telecommunications battle is entering a new chapter.",
+      "link": "https://finance.yahoo.com/technology/articles/verizon-makes-major-move-affecting-143008082.html?.tsrc=rss",
+      "time": "2026-12-08T14:30:08+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:a5d92142-53ce-3e5b-91ee-b7b183db2cfa",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "SpaceX vs. AT&T: Which Connectivity Stock Is the Better Buy Today?",
+      "summary": "SPCX's satellite and AI ambitions meet T's fiber and 5G expansion. See how growth, valuation and stock performance shape this connectivity face-off.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-vs-t-connectivity-stock-141300130.html?.tsrc=rss",
+      "time": "2026-12-08T14:13:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:5233bd7f-4c26-31de-95b9-7c24dd21a97e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Tutor Perini Corporation (TPC) is Attracting Investor Attention: Here is What You Should Know",
+      "summary": "Tutor Perini (TPC) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tutor-perini-corporation-tpc-attracting-130002142.html?.tsrc=rss",
+      "time": "2026-12-08T13:00:02+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:92622f43-0cc3-3ba4-b0f0-46c21b05a10f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Can Verizon's Latest Acquisitions Accelerate Its Connectivity Growth?",
+      "summary": "VZ is investing $8 billion in fiber broadband and mid-band spectrum acquisitions to expand its network reach, boost capacity and strengthen connectivity across the United States.",
+      "link": "https://finance.yahoo.com/technology/articles/verizons-latest-acquisitions-accelerate-connectivity-121600511.html?.tsrc=rss",
+      "time": "2026-12-08T12:16:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:565becea-fbfe-34e9-b614-c10817d238fd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "PepsiCo (PEP) Stock May Look Reasonable On Its Lost Cinema Deal",
+      "summary": "PepsiCo has seen its share price drift lower in recent years, which now puts a spotlight on whether the current valuation still lines up with what the business earns. With new competitive pressure emerging in key channels, the question is how much of the stock price is backed by its earnings power versus brand loyalty and market position. The share price has declined 8.0% over the past 3 years, which raises the question of whether the market is reassessing what PepsiCo's earnings are...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-stock-may-look-201216877.html?.tsrc=rss",
+      "time": "2026-12-07T20:12:16+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [
+        "earnings",
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:6f8f35ed-30f5-31b0-a429-7360da3a6c52",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "Can Coca-Cola's Premiumization Strategy Support Better Margins?",
+      "summary": "KO is betting on premium brands, innovative packaging and disciplined pricing to improve its sales mix and drive margin expansion despite rising costs.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-colas-premiumization-strategy-support-142500434.html?.tsrc=rss",
+      "time": "2026-12-07T14:25:00+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:a2fcd474-4fd3-35ef-8d0e-32c98781a439",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "PepsiCo Announces Timing and Availability of Fourth-Quarter and Full-Year 2026 Financial Results",
+      "summary": "PepsiCo, Inc. (NASDAQ: PEP) today announced that it will issue its fourth-quarter and full-year 2026 (ending December 26) financial results and other related information on Wednesday, February 10, 2027 by posting the following materials and links on the company's website at: www.pepsico.com/investors.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-announces-timing-availability-fourth-130000345.html?.tsrc=rss",
+      "time": "2026-12-07T13:00:00+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }

@@ -7,6 +7,18 @@
       "pct": 5
     },
     {
+      "id": "vigia-PEP",
+      "symbol": "PEP",
+      "type": "pct_move",
+      "pct": 5
+    },
+    {
+      "id": "vigia-T",
+      "symbol": "T",
+      "type": "pct_move",
+      "pct": 5
+    },
+    {
       "id": "vigia-WMT",
       "symbol": "WMT",
       "type": "pct_move",
