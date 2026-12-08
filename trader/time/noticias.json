@@ -1,55 +1,5 @@
 {
-  "as_of": "2026-12-08T19:05:00Z",
-  "items": [
-    {
-      "id": "rss:23f66595-3e77-3c59-b261-bb94c4351e1e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "EIA cuts 2027 U.S. gasoline price forecast to $3.52 a gallon",
-      "summary": "Investing.com -- The U.S. Energy Information Administration has lowered its forecast for retail gasoline prices in 2027 to an average of $3.52 per gallon, down from the $3.73 per gallon it projected in November. The agency pointed to falling crude oil prices, with global benchmark Brent crude expected to average $85 a barrel in 2027.",
-      "link": "https://finance.yahoo.com/energy/articles/eia-cuts-2027-u-gasoline-184037070.html?.tsrc=rss",
-      "time": "2026-12-08T18:40:37+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:0b655287-8317-3ed0-8709-78f88274e66f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "US crude output set for record fourth straight year in 2026",
-      "summary": "Investing.com -- U.S. crude oil production will hit a record high for the fourth consecutive year in 2026, averaging 13.9 million barrels per day (bpd), up from a record 13.7 million bpd in 2025, the U.S. Energy Information Administration (EIA) said Tuesday in its Short-Term Energy Outlook (STEO). Output is forecast to rise further to 14.3 million bpd in 2027.",
-      "link": "https://finance.yahoo.com/energy/articles/us-crude-output-set-record-183104407.html?.tsrc=rss",
-      "time": "2026-12-08T18:31:04+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:cd03c138-72c1-360f-b580-42970815cf90",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Can Innovation Help Procter & Gamble Navigate Slower Category Growth?",
-      "summary": "PG is banking on innovation, premium launches and consumer engagement to gain market share amid slower category growth and rising costs.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/innovation-help-procter-gamble-navigate-174700864.html?.tsrc=rss",
-      "time": "2026-12-08T17:47:00+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-08T19:35:00Z",
+  "items": [],
   "atencao": []
 }

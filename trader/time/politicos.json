@@ -1,30 +1,5 @@
 {
-  "as_of": "2026-12-08T17:35:00Z",
-  "new": [
-    {
-      "doc_id": "20037987",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Miller",
-      "first": "Carol Devine",
-      "name": "Hon. Carol Devine Miller",
-      "district": "WV01",
-      "year": 2026,
-      "filed": "2026-12-07",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
-    },
-    {
-      "doc_id": "20037942",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Goldman",
-      "first": "Daniel",
-      "name": "Hon. Daniel Goldman",
-      "district": "NY10",
-      "year": 2026,
-      "filed": "2026-12-07",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
-    }
-  ],
+  "as_of": "2026-12-08T19:35:00Z",
+  "new": [],
   "hits": []
 }
