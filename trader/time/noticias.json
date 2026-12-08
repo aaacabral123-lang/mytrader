@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-08T15:35:00Z",
-  "items": [],
+  "as_of": "2026-12-08T16:05:00Z",
+  "items": [
+    {
+      "id": "rss:228ea913-8d62-3066-bdca-19e7fa0b96b9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Kimberly-Clark Eyes Double-Digit EPS Growth in 2028: Can It Deliver?",
+      "summary": "Kimberly-Clark targets double-digit adjusted EPS growth in 2028, backed by Kenvue integration, cost and revenue synergies, and underlying business strength.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-eyes-double-digit-143300361.html?.tsrc=rss",
+      "time": "2026-12-08T14:33:00+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
