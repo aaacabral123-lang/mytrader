@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-08T08:35:00Z",
-  "items": [],
+  "as_of": "2026-12-08T09:05:00Z",
+  "items": [
+    {
+      "id": "rss:8148fbe0-ee57-3f02-9977-e1fe5dc49e82",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "European shares rise on falling oil ahead of high-stakes Fed meeting",
+      "summary": "Investing.com - European equities broke out of their early-week torpor on Tuesday, climbing as retreating crude oil prices offered a welcome breather, even as lingering turmoil in the artificial intelligence sector and a pivotal slate of global central bank meetings kept underlying risk appetite on edge.",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-falling-oil-084248994.html?.tsrc=rss",
+      "time": "2026-12-08T08:42:48+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
