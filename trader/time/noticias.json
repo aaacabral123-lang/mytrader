@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-08T10:05:00Z",
+  "as_of": "2026-12-08T11:05:00Z",
   "items": [
     {
-      "id": "rss:377d6b7b-fe04-35e4-a75d-ca4be1f41880",
+      "id": "rss:63faca81-da7a-3be3-9eba-0f87742b1da8",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CL",
-      "title": "Nvidia filing uncertainty, Fed decision and oil prices - What\u2019s moving markets",
-      "summary": "Investing.com - U.S. stock futures edged higher on Tuesday, although gains remained limited ahead of a closely watched Federal Reserve policy decision on Wednesday.",
-      "link": "https://finance.yahoo.com/markets/articles/nvidia-filing-uncertainty-fed-decision-093218912.html?.tsrc=rss",
-      "time": "2026-12-08T09:32:18+00:00",
+      "ticker": "WMT",
+      "title": "MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles",
+      "summary": "Police say Walmart staff were fooled by a counterfeit delivery app, and experts warn that AI is making convincing fakes easier for criminals to build.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/mi-woman-accused-using-fake-110000376.html?.tsrc=rss",
+      "time": "2026-12-08T11:00:00+00:00",
       "touches": [
-        "CL"
+        "WMT"
       ],
       "tags": [],
       "new": true
