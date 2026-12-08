@@ -7,18 +7,6 @@
       "pct": 5
     },
     {
-      "id": "vigia-HD",
-      "symbol": "HD",
-      "type": "pct_move",
-      "pct": 5
-    },
-    {
-      "id": "vigia-MS",
-      "symbol": "MS",
-      "type": "pct_move",
-      "pct": 5
-    },
-    {
       "id": "vigia-WMT",
       "symbol": "WMT",
       "type": "pct_move",
