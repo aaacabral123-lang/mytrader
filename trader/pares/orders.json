@@ -3,12 +3,20 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "FDX",
+      "symbol": "HD",
       "side": "sell",
-      "qty": "0.921045186",
+      "qty": "2.614953114",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de HD/LOW voltou ao normal (z 0.34)"
+    },
+    {
+      "symbol": "MS",
+      "side": "sell",
+      "qty": "3.741944698",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de GS/MS voltou ao normal (z -0.04)"
     }
   ]
 }

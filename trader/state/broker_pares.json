@@ -239,6 +239,26 @@
       "id": "2166ef40-26bb-4806-bc8d-bc789b2dc1c3",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+    },
+    {
+      "date": "2026-12-08",
+      "at": "2026-12-08T15:05:05Z",
+      "status": "placed",
+      "symbol": "HD",
+      "side": "sell",
+      "id": "f6e6a0f7-f562-4f72-81da-e8cb198dff1e",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de HD/LOW voltou ao normal (z 0.34)"
+    },
+    {
+      "date": "2026-12-08",
+      "at": "2026-12-08T15:05:05Z",
+      "status": "placed",
+      "symbol": "MS",
+      "side": "sell",
+      "id": "5cba871c-2c66-46d4-9d44-7eebfdd8a4cc",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de GS/MS voltou ao normal (z -0.04)"
     }
   ]
 }

@@ -4,21 +4,32 @@
   "results": [
     {
       "index": 1,
-      "symbol": "FDX",
+      "symbol": "HD",
       "side": "sell",
-      "amount": "0.921045186 shares",
-      "value_usd": 287.19,
-      "fingerprint": "5865ac6d0404e6ac",
+      "amount": "2.614953114 shares",
+      "value_usd": 913.38,
+      "fingerprint": "3b11a15c97d7472d",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 2,
+      "symbol": "MS",
+      "side": "sell",
+      "amount": "3.741944698 shares",
+      "value_usd": 625.97,
+      "fingerprint": "db9fd7b10249d04f",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
     }
   ],
-  "pass": 1,
+  "pass": 2,
   "block": 0,
   "warnings": [],
-  "cash_after": 1243.29,
-  "prices_as_of": "2026-12-08T14:35:17Z",
-  "checked_at": "2026-12-08T14:35:19",
+  "cash_after": 2781.56,
+  "prices_as_of": "2026-12-08T15:05:05Z",
+  "checked_at": "2026-12-08T15:05:07",
   "orders_file": "trader/pares/orders.json"
 }

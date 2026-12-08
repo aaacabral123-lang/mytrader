@@ -1,17 +1,32 @@
 {
-  "as_of": "2026-12-08T14:35:00Z",
+  "as_of": "2026-12-08T15:05:00Z",
   "items": [
     {
-      "id": "rss:9b336251-1748-3f77-9492-8f6d2487d9aa",
+      "id": "rss:53a45b71-2596-4a9e-8372-f28f3b32f3c8",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
-      "summary": "Quick Read Walmart\u2019s physical stores are becoming more productive even as fewer purchases are made at checkout. The retailer is expanding into restaurant delivery, a move that could improve the profitability of its existing delivery network. Sponsored: Want to Own...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html?.tsrc=rss",
-      "time": "2026-12-08T13:00:13+00:00",
+      "ticker": "HD",
+      "title": "Renters are outspending homeowners?! What to make of BofA's new data",
+      "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",
+      "link": "https://finance.yahoo.com/video/renters-are-outspending-homeowners-what-to-make-of-bofas-new-data-145503752.html?.tsrc=rss",
+      "time": "2026-12-08T14:55:03+00:00",
       "touches": [
-        "WMT"
+        "HD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:c89b3708-974c-3142-9b87-b4ab783a1f78",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
+      "summary": "Investing.com -- The Canadian dollar was little changed against its U.S. counterpart on Tuesday as investors weighed pressure from falling oil prices against expectations of another interest rate increase by the Bank of Canada, with monetary policy decisions from both the BoC and the Federal Reserve looming on Wednesday.",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/canadian-dollar-steadies-oil-weighs-143408240.html?.tsrc=rss",
+      "time": "2026-12-08T14:34:08+00:00",
+      "touches": [
+        "CL"
       ],
       "tags": [],
       "new": true
