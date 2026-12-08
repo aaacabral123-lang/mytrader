@@ -1,36 +1,5 @@
 {
-  "as_of": "2026-12-08T16:35:00Z",
-  "items": [
-    {
-      "id": "rss:c73381a4-6161-3521-9f6c-53050c18f548",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
-      "summary": "Target is tapping AI-powered platforms and its proprietary shopping assistant to gain an early foothold in agentic commerce as consumer shopping habits evolve.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/target-gain-early-ground-rise-151100216.html?.tsrc=rss",
-      "time": "2026-12-08T15:11:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:15ba9e49-143c-34ad-8e19-c9a5526eb39a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Amazon Rises 10.6% Year to Date: Should You Hold the Stock Now?",
-      "summary": "AMZN rises 10.6% year to date as accelerating AWS growth and record margins fuel optimism, but heavy AI spending and a premium valuation cloud its upside.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-rises-10-6-date-150100226.html?.tsrc=rss",
-      "time": "2026-12-08T15:01:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-08T17:05:00Z",
+  "items": [],
   "atencao": []
 }
