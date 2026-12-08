@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-08T02:35:00Z",
-  "items": [],
+  "as_of": "2026-12-08T03:05:00Z",
+  "items": [
+    {
+      "id": "rss:cd63c578-3a3e-3fdf-9ca3-5f74163ed5a9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Oil slips for 4th straight session as resilient Gulf exports weigh",
+      "summary": "Investing.com-- Oil prices edged lower in Asian trading on Tuesday, extending losses for a fourth straight session, as strong crude exports from the Persian Gulf outweighed the impact of escalating tanker attacks in the Middle East.",
+      "link": "https://finance.yahoo.com/energy/articles/oil-slips-4th-straight-session-022920113.html?.tsrc=rss",
+      "time": "2026-12-08T02:29:20+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
