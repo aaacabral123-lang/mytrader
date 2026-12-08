@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-08T11:35:00Z",
-  "items": [],
+  "as_of": "2026-12-08T12:05:00Z",
+  "items": [
+    {
+      "id": "rss:998616b4-81c2-3c3b-bdbb-4a513f619eb1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Morgan Stanley Sees a Buying Opportunity Ahead of Fed Decision",
+      "summary": "The Stock Market's Worst Fears May Be Overdone. Morgan Stanley Sees 14% Earnings Growth Ahead",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-buying-opportunity-112242497.html?.tsrc=rss",
+      "time": "2026-12-08T11:22:42+00:00",
+      "touches": [
+        "MS"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
