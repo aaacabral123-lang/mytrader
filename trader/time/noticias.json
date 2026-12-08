@@ -1,15 +1,30 @@
 {
-  "as_of": "2026-12-08T13:05:00Z",
+  "as_of": "2026-12-08T13:35:00Z",
   "items": [
     {
-      "id": "rss:46fe4b7f-da49-4052-9379-1a66ac5d74fc",
+      "id": "rss:c016fdd7-b0dd-3375-9b6d-bc0bb03f493f",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "WMT",
-      "title": "How P. Terry\u2019s Burger Stand is giving employees ownership",
-      "summary": "P. Terry's Burger Stand co-founders Patrick and Kathy Terry share the motivation behind their employee ownership trust and how their tenure-based profit-sharing plan is paying a 21-year grill worker this year's biggest check.",
-      "link": "https://finance.yahoo.com/video/p-terry-burger-stand-giving-130000972.html?.tsrc=rss",
-      "time": "2026-12-08T13:00:00+00:00",
+      "title": "From the Italian Alps to Walmart Aisles: Loacker Debuts New Award-Winning Strawberry Quadratini with Chef Giada De Laurentiis",
+      "summary": "Loacker, the iconic family-owned Italian wafer maker, announced that its newest Quadratini wafer flavor, Strawberry, is now available online and in-store at select Walmart locations nationwide, joining the brand's beloved Hazelnut variety on shelves. Endorsed by Italian-American chef, author, and television personality Giada De Laurentiis, the national rollout officially kicked off earlier this fall, expanding Loacker's retail footprint at Walmart and bringing a light, crispy, and delicious frui",
+      "link": "https://finance.yahoo.com/media-advertising/articles/italian-alps-walmart-aisles-loacker-131000575.html?.tsrc=rss",
+      "time": "2026-12-08T13:10:00+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:a04361ee-ec22-34c4-9c78-6f1f74c1a6a8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Graco\u00ae Introduces Ready2Jet\u2122 360\u00b0 Compact Stroller, Bringing More Flexibility to Everyday Outings",
+      "summary": "Graco\u00ae today announced the launch of its Ready2Jet\u2122 360\u00b0 Compact Stroller featuring innovative 360\u00b0-wheel technology designed to make everyday outings easier. Combining intuitive maneuverability with a lightweight, compact design, the Ready2Jet 360 is built to move with families wherever the day may take them.",
+      "link": "https://finance.yahoo.com/media-advertising/articles/graco-introduces-ready2jet-360-compact-130100456.html?.tsrc=rss",
+      "time": "2026-12-08T13:01:00+00:00",
       "touches": [
         "WMT"
       ],
