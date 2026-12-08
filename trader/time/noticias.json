@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-08T06:05:00Z",
-  "items": [],
+  "as_of": "2026-12-08T06:35:00Z",
+  "items": [
+    {
+      "id": "rss:10663854-2375-3d46-ad6d-952d59683f55",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MS",
+      "title": "Morgan Stanley (MS) Faces A Fresh Test Following Wilsons Bullish Call On Value",
+      "summary": "Morgan Stanley (MS) is back in focus after the bank\u2019s chief investment officer, Mike Wilson, argued that the recent market correction has run its course and urged investors to act before the Federal Reserve shifts course. The recent pullback has been sharp, with the share price down 7.8% over the past month and 22.6% over 90 days. However, Morgan Stanley still shows a 3-year total shareholder return of about 120%, so shorter term momentum is fading while the longer term record remains...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-faces-fresh-060929813.html?.tsrc=rss",
+      "time": "2026-12-08T06:09:29+00:00",
+      "touches": [
+        "MS"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
