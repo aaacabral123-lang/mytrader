@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-07T23:35:00Z",
+  "as_of": "2026-12-08T00:05:00Z",
   "items": [
     {
-      "id": "rss:ce15244e-ca49-3535-b305-a81ce6060725",
+      "id": "rss:279c41f9-9308-3ba0-9aff-7a4672d42e8b",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
-      "summary": "LOS ANGELES, December 07, 2026--Marubeni acquires a majority interest in Kitsch, one of the fastest-growing brands in haircare. Kitsch's founders continue to lead the business.",
-      "link": "https://finance.yahoo.com/small-business/articles/marubeni-acquires-majority-interest-kitsch-231200357.html?.tsrc=rss",
-      "time": "2026-12-07T23:12:00+00:00",
+      "ticker": "MS",
+      "title": "Life Time stock drops 3% after announcing share offering",
+      "summary": "Investing.com -- Life Time Group Holdings Inc (NYSE:LTH) stock fell 3.1% in after-hours trading Monday after the company announced plans to sell 8.5 million shares of common stock in an underwritten public offering.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/life-time-stock-drops-3-232739395.html?.tsrc=rss",
+      "time": "2026-12-07T23:27:39+00:00",
       "touches": [
-        "WMT"
+        "MS"
       ],
       "tags": [
-        "deal"
+        "capital"
       ],
       "new": true
     }
