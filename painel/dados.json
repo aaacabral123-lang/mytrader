@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-08T16:05:06Z",
+  "as_of": "2026-12-08T16:05:33Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4660.29,
+  "total": 4660.4,
   "invested": 0,
   "cash": 0.0,
-  "change": -339.71,
+  "change": -339.6,
   "change_pct": -6.79,
   "positions": [],
   "targets": [
@@ -26,9 +26,9 @@
   "pares": {
     "start": 4627.69,
     "cash": 2780.72,
-    "value": 4660.29,
-    "change": 32.6,
-    "change_pct": 0.7,
+    "value": 4660.4,
+    "change": 32.71,
+    "change_pct": 0.71,
     "positions": [
       {
         "symbol": "CL",
@@ -45,10 +45,10 @@
         "symbol": "WMT",
         "qty": 7.426054668,
         "avg": 126.58,
-        "price": 126.245,
-        "value": 937.5,
-        "pl": -2.49,
-        "pl_pct": -0.27,
+        "price": 126.26,
+        "value": 937.61,
+        "pl": -2.38,
+        "pl_pct": -0.25,
         "since": "2026-12-04",
         "pair": "COST/WMT"
       }
@@ -57,8 +57,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4664.86,
-    "change_pct": -6.7
+    "value": 4665.25,
+    "change_pct": -6.69
   },
   "long_term": false,
   "regime": {
@@ -2140,6 +2140,11 @@
       "t": "2026-12-08T16:05:06Z",
       "v": 4660.29,
       "b": 4664.86
+    },
+    {
+      "t": "2026-12-08T16:05:33Z",
+      "v": 4660.4,
+      "b": 4665.25
     }
   ],
   "report": "trader/relatorios/2026-12-08.md",
