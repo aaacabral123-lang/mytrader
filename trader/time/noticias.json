@@ -1,49 +1,17 @@
 {
-  "as_of": "2026-12-09T16:35:00Z",
+  "as_of": "2026-12-09T17:05:00Z",
   "items": [
     {
-      "id": "rss:6feeb59d-11b8-3b54-8527-9bfd8b59b1dc",
+      "id": "rss:da2ce0d7-e57d-3030-ac26-1b1e4693010a",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "VOO",
-      "title": "How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?",
-      "summary": "Owning Amazon.com directly means your portfolio lives with every twist in its story, including what Simply Wall St flags as a high level of non cash earnings and live questions over supply chains and future tariffs. Holding Amazon.com inside a fund that spreads your money across many businesses dilutes how much those specific issues can move your overall results, and reduces how much Amazon.com alone can lift them. The European Union has put Amazon.com\u2019s cloud arm under new Digital Markets...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-cushion-amazon-risk-eu-161114076.html?.tsrc=rss",
-      "time": "2026-12-09T16:11:14+00:00",
+      "ticker": "WMT",
+      "title": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
+      "summary": "JSAIY vs. WMT: Which Stock Is the Better Value Option?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html?.tsrc=rss",
+      "time": "2026-12-09T15:40:04+00:00",
       "touches": [
-        "VOO"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:98ea848f-01a9-3e6f-8c44-a02e5655b243",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PEP",
-      "title": "Leading Belgian Non-Alcoholic Elixir Company Opius Announces $3.3 Million Equity Financing Round Led by Albert Baladi",
-      "summary": "MIAMI & GHENT, Belgium, December 09, 2026--Belgian 0.0% elixir brand Opius, now in 14 countries, raises $3.3M seed round led by Albert Baladi and Wim Destoop to accelerate U.S. + UK expansion.",
-      "link": "https://finance.yahoo.com/small-business/articles/leading-belgian-non-alcoholic-elixir-160100699.html?.tsrc=rss",
-      "time": "2026-12-09T16:01:00+00:00",
-      "touches": [
-        "PEP"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:6a4d9f3a-1092-3e3a-b09c-3ce9475e7d76",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "PG vs. CL: Which Consumer Staples Stock Has the Competitive Edge?",
-      "summary": "Procter & Gamble boasts stronger stock momentum and a diversified portfolio, while Colgate-Palmolive offers better growth prospects and a valuation edge.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pg-vs-cl-consumer-staples-151400390.html?.tsrc=rss",
-      "time": "2026-12-09T15:14:00+00:00",
-      "touches": [
-        "CL"
+        "WMT"
       ],
       "tags": [],
       "new": true
