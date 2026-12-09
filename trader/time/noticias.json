@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-09T06:05:00Z",
-  "items": [
-    {
-      "id": "rss:87a738cb-abda-3827-bd60-f212859a31b6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Comcast (CMCSA) Mirrors Telco Rally Amid M&A Buzz",
-      "summary": "Comcast Corp. (NASDAQ:CMCSA) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Comcast saw its share price jump by 8.55 percent on Tuesday to close at $27.31 apiece, as investors turned bullish on telecommunications stocks following comments that one or two merger transactions could materialize across the industry. This followed comments [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-mirrors-telco-rally-053256838.html?.tsrc=rss",
-      "time": "2026-12-09T05:32:56+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-09T06:35:00Z",
+  "items": [],
   "atencao": []
 }
