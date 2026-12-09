@@ -1,19 +1,21 @@
 {
-  "as_of": "2026-12-09T22:05:00Z",
+  "as_of": "2026-12-09T22:35:00Z",
   "items": [
     {
-      "id": "rss:d284121f-c9ba-3cc0-9baf-4710a232bd0a",
+      "id": "rss:873abf08-1f5c-3daf-8602-b292c053d0e6",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Base Power Announces $500 Million Tax Equity Investment With Walmart to Bring Affordable, Reliable Power to More Homes",
-      "summary": "AUSTIN, Texas, December 09, 2026--Base Power today announced a tax equity agreement that provides financing support for the deployment of Base\u2019s residential energy storage batteries, helping expand consumer energy solutions.",
-      "link": "https://finance.yahoo.com/energy/articles/power-announces-500-million-tax-213000258.html?.tsrc=rss",
-      "time": "2026-12-09T21:30:00+00:00",
+      "ticker": "CL",
+      "title": "Colgate-Palmolive Declares Regular Quarterly Dividend",
+      "summary": "NEW YORK, December 09, 2026--The Board of Directors of Colgate-Palmolive Company (NYSE:CL) today declared a quarterly cash dividend of $0.53 per common share, payable on February 16, 2027, to shareholders of record on January 21, 2027. The Company has paid uninterrupted dividends on its common stock since 1895.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/colgate-palmolive-declares-regular-quarterly-221800774.html?.tsrc=rss",
+      "time": "2026-12-09T22:18:00+00:00",
       "touches": [
-        "WMT"
+        "CL"
       ],
-      "tags": [],
+      "tags": [
+        "capital"
+      ],
       "new": true
     }
   ],
