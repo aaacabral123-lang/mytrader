@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-09T13:35:00Z",
-  "items": [
-    {
-      "id": "rss:4e3c64ec-b1fc-3803-9c8c-0cfd1ad12b12",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "CFOs Talk Up AI Agents but Stay Quiet on Job Cuts, Datarails Study Finds",
-      "summary": "CFOs at the largest US-listed companies are talking far more about AI agents, but almost none are linking AI adoption to a hiring slowdown, a new Datarails study reveals.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/cfos-talk-ai-agents-stay-130000394.html?.tsrc=rss",
-      "time": "2026-12-09T13:00:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-09T14:05:00Z",
+  "items": [],
   "atencao": []
 }
