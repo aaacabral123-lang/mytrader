@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-09T01:05:00Z",
-  "items": [
-    {
-      "id": "rss:2204836e-7e4a-3ed8-a581-e0162eb9242e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PEP",
-      "title": "Gold Gets a Second Look Amid Crypto Jitters",
-      "summary": "In this weekly newsletter for financial advisors, we examine the diverging fortunes of gold and Bitcoin and review stories of interest for advisors.",
-      "link": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
-      "time": "2026-12-08T23:06:00+00:00",
-      "touches": [
-        "PEP"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-09T01:35:00Z",
+  "items": [],
   "atencao": []
 }
