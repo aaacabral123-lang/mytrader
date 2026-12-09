@@ -1,17 +1,49 @@
 {
-  "as_of": "2026-12-09T16:05:00Z",
+  "as_of": "2026-12-09T16:35:00Z",
   "items": [
     {
-      "id": "rss:fa18340e-ebd5-3d7c-8b15-bd0623c8ff2a",
+      "id": "rss:6feeb59d-11b8-3b54-8527-9bfd8b59b1dc",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Another Kroger shopper paid for his groceries \u2014 then he was handcuffed and accused of theft because she had the receipt",
-      "summary": "Dareal Parker was arrested in front of his stepchildren on Thanksgiving because he couldn\u2019t prove someone had bought his groceries for him.",
-      "link": "https://finance.yahoo.com/news/another-kroger-shopper-paid-groceries-114500730.html?.tsrc=rss",
-      "time": "2026-12-09T11:45:00+00:00",
+      "ticker": "VOO",
+      "title": "How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?",
+      "summary": "Owning Amazon.com directly means your portfolio lives with every twist in its story, including what Simply Wall St flags as a high level of non cash earnings and live questions over supply chains and future tariffs. Holding Amazon.com inside a fund that spreads your money across many businesses dilutes how much those specific issues can move your overall results, and reduces how much Amazon.com alone can lift them. The European Union has put Amazon.com\u2019s cloud arm under new Digital Markets...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-cushion-amazon-risk-eu-161114076.html?.tsrc=rss",
+      "time": "2026-12-09T16:11:14+00:00",
       "touches": [
-        "WMT"
+        "VOO"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:98ea848f-01a9-3e6f-8c44-a02e5655b243",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "Leading Belgian Non-Alcoholic Elixir Company Opius Announces $3.3 Million Equity Financing Round Led by Albert Baladi",
+      "summary": "MIAMI & GHENT, Belgium, December 09, 2026--Belgian 0.0% elixir brand Opius, now in 14 countries, raises $3.3M seed round led by Albert Baladi and Wim Destoop to accelerate U.S. + UK expansion.",
+      "link": "https://finance.yahoo.com/small-business/articles/leading-belgian-non-alcoholic-elixir-160100699.html?.tsrc=rss",
+      "time": "2026-12-09T16:01:00+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6a4d9f3a-1092-3e3a-b09c-3ce9475e7d76",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "PG vs. CL: Which Consumer Staples Stock Has the Competitive Edge?",
+      "summary": "Procter & Gamble boasts stronger stock momentum and a diversified portfolio, while Colgate-Palmolive offers better growth prospects and a valuation edge.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pg-vs-cl-consumer-staples-151400390.html?.tsrc=rss",
+      "time": "2026-12-09T15:14:00+00:00",
+      "touches": [
+        "CL"
       ],
       "tags": [],
       "new": true
