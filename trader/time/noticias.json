@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-09T15:35:00Z",
+  "as_of": "2026-12-09T16:05:00Z",
   "items": [
     {
-      "id": "rss:8fef46fa-cf30-3e9b-ad3b-1566cbefb96e",
+      "id": "rss:fa18340e-ebd5-3d7c-8b15-bd0623c8ff2a",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "PEP",
-      "title": "Is PepsiCo's Premium Snack Strategy Losing Its Growth Momentum?",
-      "summary": "PEP's premium and healthier snacks are gaining traction, but affordability investments and shrinking margins raise questions about profitable growth.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-premium-snack-strategy-losing-140500646.html?.tsrc=rss",
-      "time": "2026-12-09T14:05:00+00:00",
+      "ticker": "WMT",
+      "title": "Another Kroger shopper paid for his groceries \u2014 then he was handcuffed and accused of theft because she had the receipt",
+      "summary": "Dareal Parker was arrested in front of his stepchildren on Thanksgiving because he couldn\u2019t prove someone had bought his groceries for him.",
+      "link": "https://finance.yahoo.com/news/another-kroger-shopper-paid-groceries-114500730.html?.tsrc=rss",
+      "time": "2026-12-09T11:45:00+00:00",
       "touches": [
-        "PEP"
+        "WMT"
       ],
       "tags": [],
       "new": true

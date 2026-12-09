@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T15:35:03Z",
+  "as_of": "2026-12-09T16:05:13Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
@@ -20,7 +20,7 @@
     "V": 414.56,
     "XOM": 163.245,
     "YUM": 158.46,
-    "WMT": 124.555,
+    "WMT": 124.85,
     "XLB": 49.81,
     "XLY": 119.25,
     "DIA": 494.92,
@@ -30,10 +30,10 @@
     "C": 116.18,
     "JPM": 325.415,
     "VZ": 48.295,
-    "CL": 99.365,
+    "CL": 98.88,
     "MS": 167.22,
-    "PEP": 136.255,
-    "T": 22.43
+    "PEP": 136.24,
+    "T": 22.345
   },
   "detail": {
     "ADBE": {
@@ -123,7 +123,7 @@
     },
     "WMT": {
       "prev_close": 126.31,
-      "time": "2026-12-09T15:35:01Z",
+      "time": "2026-12-09T16:05:12Z",
       "source": "yahoo"
     },
     "XLB": {
@@ -173,7 +173,7 @@
     },
     "CL": {
       "prev_close": 99.05,
-      "time": "2026-12-09T15:34:17Z",
+      "time": "2026-12-09T16:05:11Z",
       "source": "yahoo"
     },
     "MS": {
@@ -183,12 +183,12 @@
     },
     "PEP": {
       "prev_close": 137.1,
-      "time": "2026-12-09T15:34:35Z",
+      "time": "2026-12-09T16:05:04Z",
       "source": "yahoo"
     },
     "T": {
       "prev_close": 22.89,
-      "time": "2026-12-09T15:35:03Z",
+      "time": "2026-12-09T16:05:13Z",
       "source": "yahoo"
     }
   }
