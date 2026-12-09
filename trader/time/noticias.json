@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-09T03:05:00Z",
+  "as_of": "2026-12-09T04:05:00Z",
   "items": [
     {
-      "id": "rss:ea72522e-2589-3d0c-953a-204d49f7ef2b",
+      "id": "rss:27864a75-7aae-3811-828c-d2ea2b440100",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CL",
-      "title": "Oil steadies as traders weigh tanker attacks against supply glut concerns",
-      "summary": "Investing.com-- Oil prices were largely steady in Asian trading Wednesday after rising in the previous session, as investors weighed escalating attacks on commercial vessels in the Middle East against expectations of a global supply surplus.",
-      "link": "https://finance.yahoo.com/energy/articles/oil-steadies-traders-weigh-tanker-022853051.html?.tsrc=rss",
-      "time": "2026-12-09T02:28:53+00:00",
+      "ticker": "WMT",
+      "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
+      "summary": "Why Fiserv\u2019s Walmart Pay by Bank launch matters for investors Fiserv (FISV) has rolled out a real time Pay by Bank feature with Walmart, letting shoppers pay directly from their bank accounts in the retailer\u2019s app and on Walmart.com. The rollout connects Pay by Bank with the Fiserv NOW Network, creating instant funds movement, quicker refunds and new fee earning opportunities for financial institutions that previously processed similar transactions through ACH rails. Despite the launch of...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
+      "time": "2026-12-09T03:13:01+00:00",
       "touches": [
-        "CL"
+        "WMT"
       ],
       "tags": [],
       "new": true
