@@ -1,5 +1,38 @@
 {
-  "as_of": "2026-12-09T14:05:00Z",
-  "items": [],
+  "as_of": "2026-12-09T14:35:00Z",
+  "items": [
+    {
+      "id": "rss:58f51e42-535d-34cf-9151-07fec5bc6dfe",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "Campbell\u2019s Turnaround Is Being Undermined by Plunging Snacks Profits",
+      "summary": "Campbell\u2019s beats Wall Street\u2019s earnings expectations and reaffirms its fiscal-year outlook even as operating profit from its snacks division plunges 60%.",
+      "link": "https://finance.yahoo.com/m/58f51e42-535d-34cf-9151-07fec5bc6dfe/campbell%E2%80%99s-turnaround-is.html?.tsrc=rss",
+      "time": "2026-12-09T13:54:00+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:7a1e0f2d-6e85-37dc-b662-38f8d6d2382b",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Here is What to Know Beyond Why AT&T Inc. (T) is a Trending Stock",
+      "summary": "AT&T (T) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-t-inc-130006547.html?.tsrc=rss",
+      "time": "2026-12-09T13:00:06+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
