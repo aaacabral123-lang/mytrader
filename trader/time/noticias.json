@@ -1,22 +1,19 @@
 {
-  "as_of": "2026-12-09T02:35:00Z",
+  "as_of": "2026-12-09T03:05:00Z",
   "items": [
     {
-      "id": "rss:35348c2f-163f-33ee-a348-cd3276fbc70a",
+      "id": "rss:ea72522e-2589-3d0c-953a-204d49f7ef2b",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
-      "summary": "Walt Disney has added former Walmart President and CEO Doug McMillon to its board, with his term starting in February 2027 and an Audit Committee role planned after the 2027 annual meeting, while long time directors Bob Iger and Maria Elena Lagomasino exit under planned transitions. McMillon\u2019s background as a merchant focused on customer behavior and omnichannel retail aligns with Disney\u2019s efforts to monetize its intellectual property across parks, streaming, commerce and advertising. The...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html?.tsrc=rss",
-      "time": "2026-12-09T02:07:00+00:00",
+      "ticker": "CL",
+      "title": "Oil steadies as traders weigh tanker attacks against supply glut concerns",
+      "summary": "Investing.com-- Oil prices were largely steady in Asian trading Wednesday after rising in the previous session, as investors weighed escalating attacks on commercial vessels in the Middle East against expectations of a global supply surplus.",
+      "link": "https://finance.yahoo.com/energy/articles/oil-steadies-traders-weigh-tanker-022853051.html?.tsrc=rss",
+      "time": "2026-12-09T02:28:53+00:00",
       "touches": [
-        "WMT"
+        "CL"
       ],
-      "tags": [
-        "analyst",
-        "people"
-      ],
+      "tags": [],
       "new": true
     }
   ],
