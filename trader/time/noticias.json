@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-09T10:35:00Z",
-  "items": [],
+  "as_of": "2026-12-09T11:05:00Z",
+  "items": [
+    {
+      "id": "rss:f3427536-06b4-4bc7-8f2c-5682a01d0faf",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+      "summary": "SpaceX fires back at the wireless carries.",
+      "link": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html?.tsrc=rss",
+      "time": "2026-12-09T10:43:21+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
