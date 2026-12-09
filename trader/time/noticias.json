@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-09T09:35:00Z",
-  "items": [],
+  "as_of": "2026-12-09T10:05:00Z",
+  "items": [
+    {
+      "id": "rss:1054dd49-4afc-3602-9755-8fd81132e95f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what\u2019s moving markets",
+      "summary": "Investing.com - U.S. stock futures point lower on Wednesday following a short-lived revival in sentiment around the artificial intelligence trade, as investors keep an eye out for a delayed 10-Q filing from embattled chip giant Nvidia and prepare for a key Federal Reserve interest rate decision. Meanwhile, Nvidia peer Broadcom is slated to unveil its latest results that could offer more insight into the trajectory of the AI boom.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
+      "time": "2026-12-09T09:31:55+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
