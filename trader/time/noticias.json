@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-09T18:35:00Z",
-  "items": [],
+  "as_of": "2026-12-09T19:05:00Z",
+  "items": [
+    {
+      "id": "rss:36afce6b-5a73-39b7-8460-58f157306640",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "PepsiCo overhauls U.S. leadership and halts supply chain integration - CNBC",
+      "summary": "Investing.com -- PepsiCo Inc (NASDAQ:PEP) is overhauling its U.S. executive leadership and halting plans to integrate its North American food and beverage supply chains as the consumer staples giant works to stabilize its domestic business. The strategic pivot underscores the operational challenges facing the company as persistent inflation continues to weigh on consumer demand across its core snack and drink portfolios.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-overhauls-u-leadership-halts-184441680.html?.tsrc=rss",
+      "time": "2026-12-09T18:44:41+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
