@@ -1,22 +1,19 @@
 {
-  "as_of": "2026-12-09T15:05:00Z",
+  "as_of": "2026-12-09T15:35:00Z",
   "items": [
     {
-      "id": "rss:6fa9c3ba-78a0-32ca-a224-86899bc34661",
+      "id": "rss:8fef46fa-cf30-3e9b-ad3b-1566cbefb96e",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "T",
-      "title": "Voice Cloning Market Forecast to Grow from $755.8 Million (2025) to $4.9 Billion by 2032, Profiling AWS, Baidu, AT&T, Acapela Group, CereProc & Other Key Players",
-      "summary": "Advances in deep learning and real-time speech synthesis drive adoption across media, customer service and healthcare, with solutions forecast to reach $2.7 billion by 2032 and China set to grow at a 38.2% CAGR.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Voice Cloning - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Voice Cloning Market to Reach US$4.9 Billion by 2032 as AI-Powered Applications Accelerate The global voice cloning market was valu",
-      "link": "https://finance.yahoo.com/technology/ai/articles/voice-cloning-market-forecast-grow-143400689.html?.tsrc=rss",
-      "time": "2026-12-09T14:34:00+00:00",
+      "ticker": "PEP",
+      "title": "Is PepsiCo's Premium Snack Strategy Losing Its Growth Momentum?",
+      "summary": "PEP's premium and healthier snacks are gaining traction, but affordability investments and shrinking margins raise questions about profitable growth.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-premium-snack-strategy-losing-140500646.html?.tsrc=rss",
+      "time": "2026-12-09T14:05:00+00:00",
       "touches": [
-        "T"
+        "PEP"
       ],
-      "tags": [
-        "earnings",
-        "capital"
-      ],
+      "tags": [],
       "new": true
     }
   ],
