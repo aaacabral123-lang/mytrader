@@ -1,102 +1,40 @@
 {
-  "as_of": "2026-12-09T21:05:00Z",
+  "as_of": "2026-12-09T21:35:00Z",
   "items": [
     {
-      "id": "rss:74ceba93-2a47-36e1-95fd-afbff16989b2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
-      "summary": "Investing.com -- Fintech has split into two groups. Payment networks and incumbents with entrenched distribution are holding up. Anything that looks exposed to AI, crypto cycles or consumer credit has been sold hard. Among the large US fintechs in the screen, most are down 45\u201365% over one year. The exceptions are Chime Financial (CHYM) at +51% and Affirm Holdings (AFRM) at -7.5%. Screener values are snapshots and may lag live prices.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
-      "time": "2026-12-08T20:11:09+00:00",
+      "id": "sec:0001193125-26-492125",
+      "source": "SEC EDGAR",
+      "kind": "filing",
+      "form": "8-K",
+      "ticker": "T",
+      "title": "AT&T INC. filed a 8-K: director or officer change",
+      "summary": "Current report",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "important": true,
+      "link": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/0001193125-26-492125-index.htm",
+      "time": "2026-12-09T21:32:37+00:00",
       "touches": [
-        "MA"
+        "T"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:67701d64-3390-37b3-9d65-4242af7bd249",
+      "id": "rss:79d0d2cf-d11a-378d-9c54-689006a45648",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MA",
-      "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-      "summary": "Investing.com -- Neither stock is cheap, and the value edge is split. Visa Inc (V) is cheaper on forward earnings. Mastercard Inc (MA) scores better on quality and on the fair-value gap. Both trade near 52-week highs after rallies of roughly 25\u201334% over the past year.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html?.tsrc=rss",
-      "time": "2026-12-08T20:10:27+00:00",
+      "ticker": "PEP",
+      "title": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
+      "summary": "Interest rates are climbing, inflation is easing only gradually, and the Fed is signaling higher for longer, which puts every cash flow under a harsher spotlight. That kind of backdrop often pushes investors to rethink what feels comfortable in a portfolio. This article walks through three consumer staples stocks from a defensive screener that appear closely exposed to the latest Fed move and explains how that exposure could matter for you. The three stocks profiled below are simply an...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-2-consumer-staples-211204728.html?.tsrc=rss",
+      "time": "2026-12-09T21:12:04+00:00",
       "touches": [
-        "MA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:33b25dd0-7f53-393c-b8cd-05e004bc5a9b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "TD Cowen names its best financial services idea for 2027",
-      "summary": "Investing.com -- TD Cowen has named its best idea for 2027 in financial services, with analyst Bryan C. Bergin identifying Mastercard Inc (NYSE:MA) as the top pick in the sector. The note to clients outlines the firm's view that several headwinds facing the company in 2026 are set to ease, creating a stronger growth setup heading into 2027.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-best-financial-172000907.html?.tsrc=rss",
-      "time": "2026-12-08T17:20:00+00:00",
-      "touches": [
-        "MA"
+        "PEP"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:b4b0124d-6080-3333-b7a1-c90eb255f280",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "TurboPass Names Finicity Veterans to Lead Its Expansion Beyond Auto, Brands Itself as Turbo and Moves Headquarters to Utah",
-      "summary": "Verification company trusted by 12,000+ dealers brings in a new executive team, takes on the Turbo brand and extends its reach into property management, public housing and government benefitsSALT LAKE CITY, UT / ACCESS Newswire / December 8, 2026 / TurboPass, the income and identity verification company used by more than 12,000 auto dealers, today announced a new executive team and a new direction. Led by CEO Tyler Lackey and COO Todd Thurgood, who previously helped take Finicity from zero reven",
-      "link": "https://finance.yahoo.com/small-business/articles/turbopass-names-finicity-veterans-lead-152500664.html?.tsrc=rss",
-      "time": "2026-12-08T15:25:00+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:ad112d98-5276-321c-8cc0-c91cf82c7fe6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner",
-      "summary": "Mastercard (NYSE:MA) is working to keep Capital One\u2019s credit card business as Capital One tests moving onto the Discover network. Capital One has already shifted its debit card portfolio from Mastercard to Discover following its acquisition of Discover Financial Services. The current testing phase focuses on Capital One\u2019s credit card transactions and how they would be processed on Discover\u2019s infrastructure. The potential move of Capital One\u2019s credit card portfolio to Discover is just one...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html?.tsrc=rss",
-      "time": "2026-12-08T12:12:29+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:2b6306b6-c55f-3839-bc0e-f4a717eea2d9",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Value Added Services Growth Could Be A Game Changer For Mastercard (MA)",
-      "summary": "Mastercard announced a new share repurchase authorization of up to US$16 billion of Class A common stock and a quarterly dividend of US$1 per share, which is a 15% increase from the prior US$0.87 payout. The combination of a larger dividend and substantial buyback plan highlights how Mastercard is using its cash flow profile to shrink the share count and lift cash returns while it invests in value-added services and digital payments. This article examines how Mastercard's investment...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/value-added-services-growth-could-111313513.html?.tsrc=rss",
-      "time": "2026-12-08T11:13:13+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [
-        "capital"
-      ],
       "new": true
     }
   ],
