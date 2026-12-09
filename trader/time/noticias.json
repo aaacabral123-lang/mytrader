@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-09T23:05:00Z",
-  "items": [
-    {
-      "id": "rss:8f2a69b0-3ef5-399f-96b1-eb5fc3f9addd",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
-      "summary": "Mastercard Incorporated (NYSE:MA) is placed eighth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
-      "time": "2026-12-09T22:50:51+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:d78c2612-34fb-3048-83d7-2ddc572e48d6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "AT&T (T) Stock Drops Despite Market Gains: Important Facts to Note",
-      "summary": "In the most recent trading session, AT&T (T) closed at $22.13, indicating a -3.7% shift from the previous trading day.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-stock-drops-despite-214504574.html?.tsrc=rss",
-      "time": "2026-12-09T21:45:04+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-09T23:35:00Z",
+  "items": [],
   "atencao": []
 }
