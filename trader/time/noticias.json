@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-09T12:35:00Z",
-  "items": [
-    {
-      "id": "rss:4a3ad627-e0dc-3658-956b-720d21eeeba7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "AT&T (T) Stock Still Looks Undervalued As Its 80% Run Continues",
-      "summary": "AT&T has delivered a very strong 5 year run. The real test for long term holders now is whether the current share price lines up with what the business earns. A recent update from management on growth plans and capital returns adds fresh information, which puts the focus squarely on the stock's valuation through its earnings. Over the past 5 years AT&T has returned about 80.0%, which puts real pressure on the question of whether the present valuation still matches the underlying earnings...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-stock-still-looks-121159767.html?.tsrc=rss",
-      "time": "2026-12-09T12:11:59+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:6e044a68-c2f5-3d01-be4a-31cbae629751",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "AT&T and Covera Health Collaborate to Bring the Nation's Leading Imaging Centers of Excellence to AT&T Employees and Their Families",
-      "summary": "Radiology is where most care journeys begin, and the quality of that first diagnosis shapes everything that follows. Covera Health, the nation's leading platform for measuring and improving diagnostic quality in radiology, today announced a collaboration with AT&T to support the health of AT&T's employee population through Covera's radiology quality solutions.",
-      "link": "https://finance.yahoo.com/healthcare/articles/t-covera-health-collaborate-bring-120500273.html?.tsrc=rss",
-      "time": "2026-12-09T12:05:00+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-09T13:05:00Z",
+  "items": [],
   "atencao": []
 }
