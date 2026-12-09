@@ -1,21 +1,19 @@
 {
-  "as_of": "2026-12-09T00:35:00Z",
+  "as_of": "2026-12-09T01:05:00Z",
   "items": [
     {
-      "id": "rss:20e7e828-e3ca-34ca-9ba0-9afe9ea6db60",
+      "id": "rss:2204836e-7e4a-3ed8-a581-e0162eb9242e",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CL",
-      "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
-      "summary": "Apple (AAPL) has appointed Gunjit Jain as Head of Marketing, India, effective December 1, 2026, drawing on his 18 year tenure at Colgate-Palmolive across multiple consumer markets. Recent headlines around Apple range from the Siri AI content partnership with Postmedia in Canada to fresh (RED) hardware launches and speculation about new AI agent app stores. That backdrop has coincided with a 12.28% 90 day share price return and a 108.07% total shareholder return over five years, signalling...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
-      "time": "2026-12-08T23:19:23+00:00",
+      "ticker": "PEP",
+      "title": "Gold Gets a Second Look Amid Crypto Jitters",
+      "summary": "In this weekly newsletter for financial advisors, we examine the diverging fortunes of gold and Bitcoin and review stories of interest for advisors.",
+      "link": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
+      "time": "2026-12-08T23:06:00+00:00",
       "touches": [
-        "CL"
+        "PEP"
       ],
-      "tags": [
-        "people"
-      ],
+      "tags": [],
       "new": true
     }
   ],
