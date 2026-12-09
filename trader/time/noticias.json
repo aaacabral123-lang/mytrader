@@ -1,37 +1,21 @@
 {
-  "as_of": "2026-12-09T05:35:00Z",
+  "as_of": "2026-12-09T06:05:00Z",
   "items": [
     {
-      "id": "rss:054c12b4-a28b-3f8f-9acb-1b999fa41aed",
+      "id": "rss:87a738cb-abda-3827-bd60-f212859a31b6",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "T",
-      "title": "Charter Communications (CHTR) Joins Telco Rally as Merger Buzz Heats Up",
-      "summary": "Charter Communications Inc. (NASDAQ:CHTR) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Charter Communications saw its share price jump by 11.48 percent on Tuesday to close at $178.39 apiece, as investors gobbled up shares following AT&T CEO\u2019s predictions that one to two major deals could emerge in the telco industry. [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-joins-telco-051414109.html?.tsrc=rss",
-      "time": "2026-12-09T05:14:14+00:00",
+      "title": "Comcast (CMCSA) Mirrors Telco Rally Amid M&A Buzz",
+      "summary": "Comcast Corp. (NASDAQ:CMCSA) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Comcast saw its share price jump by 8.55 percent on Tuesday to close at $27.31 apiece, as investors turned bullish on telecommunications stocks following comments that one or two merger transactions could materialize across the industry. This followed comments [\u2026]",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-mirrors-telco-rally-053256838.html?.tsrc=rss",
+      "time": "2026-12-09T05:32:56+00:00",
       "touches": [
         "T"
       ],
       "tags": [
-        "deal",
-        "people"
+        "deal"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:7cc0c2fc-d1ab-3f34-b0a8-27b17c94e840",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Lumen Technologies (LUMN) Gets Double-Digit Boost M&A Buzz",
-      "summary": "Lumen Technologies Inc. (NASDAQ:LUMN) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Lumen Technologies saw its share price jump by 13.26 percent on Tuesday to close at $4.27 apiece, as investors seized the opportunity to scoop up shares at a discount following their recent decline to near-record lows. It is [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lumen-technologies-lumn-gets-double-051014480.html?.tsrc=rss",
-      "time": "2026-12-09T05:10:14+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
       "new": true
     }
   ],
