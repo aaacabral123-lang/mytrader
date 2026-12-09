@@ -1,36 +1,22 @@
 {
-  "as_of": "2026-12-09T14:35:00Z",
+  "as_of": "2026-12-09T15:05:00Z",
   "items": [
     {
-      "id": "rss:58f51e42-535d-34cf-9151-07fec5bc6dfe",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PEP",
-      "title": "Campbell\u2019s Turnaround Is Being Undermined by Plunging Snacks Profits",
-      "summary": "Campbell\u2019s beats Wall Street\u2019s earnings expectations and reaffirms its fiscal-year outlook even as operating profit from its snacks division plunges 60%.",
-      "link": "https://finance.yahoo.com/m/58f51e42-535d-34cf-9151-07fec5bc6dfe/campbell%E2%80%99s-turnaround-is.html?.tsrc=rss",
-      "time": "2026-12-09T13:54:00+00:00",
-      "touches": [
-        "PEP"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:7a1e0f2d-6e85-37dc-b662-38f8d6d2382b",
+      "id": "rss:6fa9c3ba-78a0-32ca-a224-86899bc34661",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "T",
-      "title": "Here is What to Know Beyond Why AT&T Inc. (T) is a Trending Stock",
-      "summary": "AT&T (T) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-t-inc-130006547.html?.tsrc=rss",
-      "time": "2026-12-09T13:00:06+00:00",
+      "title": "Voice Cloning Market Forecast to Grow from $755.8 Million (2025) to $4.9 Billion by 2032, Profiling AWS, Baidu, AT&T, Acapela Group, CereProc & Other Key Players",
+      "summary": "Advances in deep learning and real-time speech synthesis drive adoption across media, customer service and healthcare, with solutions forecast to reach $2.7 billion by 2032 and China set to grow at a 38.2% CAGR.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Voice Cloning - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Voice Cloning Market to Reach US$4.9 Billion by 2032 as AI-Powered Applications Accelerate The global voice cloning market was valu",
+      "link": "https://finance.yahoo.com/technology/ai/articles/voice-cloning-market-forecast-grow-143400689.html?.tsrc=rss",
+      "time": "2026-12-09T14:34:00+00:00",
       "touches": [
         "T"
       ],
-      "tags": [],
+      "tags": [
+        "earnings",
+        "capital"
+      ],
       "new": true
     }
   ],
