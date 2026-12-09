@@ -1,42 +1,5 @@
 {
-  "as_of": "2026-12-09T18:05:00Z",
-  "new": [
-    {
-      "doc_id": "20037975",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Cohen",
-      "first": "Steve",
-      "name": "Hon. Steve Cohen",
-      "district": "TN09",
-      "year": 2026,
-      "filed": "2026-12-08",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf"
-    },
-    {
-      "doc_id": "20037974",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "McGuire",
-      "first": "John J Mr",
-      "name": "Hon. John J Mr McGuire III",
-      "district": "VA05",
-      "year": 2026,
-      "filed": "2026-12-08",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
-    },
-    {
-      "doc_id": "20037940",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Salazar",
-      "first": "Maria Elvira",
-      "name": "Hon. Maria Elvira Salazar",
-      "district": "FL27",
-      "year": 2026,
-      "filed": "2026-12-08",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
-    }
-  ],
+  "as_of": "2026-12-09T20:05:00Z",
+  "new": [],
   "hits": []
 }

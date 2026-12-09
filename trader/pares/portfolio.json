@@ -1,10 +1,18 @@
 {
-  "cash": 2780.72,
+  "cash": 918.74,
   "source": "pares: a\u00e7\u00f5es dos pares + caixa dos pares",
   "positions": [
     {
       "ticker": "CL",
       "shares": 9.49523713
+    },
+    {
+      "ticker": "PEP",
+      "shares": 6.794059694
+    },
+    {
+      "ticker": "T",
+      "shares": 40.814993423
     },
     {
       "ticker": "WMT",

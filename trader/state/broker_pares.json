@@ -279,6 +279,16 @@
       "id": "cce75ee7-6698-453c-b06b-91671c198be1",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, entrada: PEP ficou para tr\u00e1s de KO (z 2.11, correla\u00e7\u00e3o 0.70)"
+    },
+    {
+      "date": "2026-12-09",
+      "at": "2026-12-09T20:05:05Z",
+      "status": "placed",
+      "symbol": "MA",
+      "side": "buy",
+      "id": "db4b5a53-2cd4-4e6a-b8d6-77ac13bfd78f",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: MA ficou para tr\u00e1s de V (z 3.26, correla\u00e7\u00e3o 0.92)"
     }
   ]
 }

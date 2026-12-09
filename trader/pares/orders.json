@@ -3,20 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "T",
+      "symbol": "MA",
       "side": "buy",
-      "notional": "931",
+      "notional": "918",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, entrada: T ficou para tr\u00e1s de VZ (z -2.56, correla\u00e7\u00e3o 0.84)"
-    },
-    {
-      "symbol": "PEP",
-      "side": "buy",
-      "notional": "931",
-      "type": "market",
-      "time_in_force": "day",
-      "why": "pares, entrada: PEP ficou para tr\u00e1s de KO (z 2.11, correla\u00e7\u00e3o 0.70)"
+      "why": "pares, entrada: MA ficou para tr\u00e1s de V (z 3.26, correla\u00e7\u00e3o 0.92)"
     }
   ]
 }
