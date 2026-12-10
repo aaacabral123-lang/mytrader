@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-10T03:35:00Z",
-  "items": [],
+  "as_of": "2026-12-10T04:05:00Z",
+  "items": [
+    {
+      "id": "rss:dcf13c3f-530f-34b4-a776-fafa60824155",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+      "summary": "Walmart (NasdaqGS: WMT) announced two new partnerships on 10 December 2026 focused on energy storage and real-time payments. The retailer plans a US$500 million tax equity investment in Base Power to support the rollout of residential energy storage systems. Walmart is working with Fiserv to introduce a real-time Pay by Bank option that lets customers pay directly from bank accounts. These new Base Power and Fiserv partnerships are worth setting against the rest of our view on Walmart today...",
+      "link": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html?.tsrc=rss",
+      "time": "2026-12-10T03:19:58+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
