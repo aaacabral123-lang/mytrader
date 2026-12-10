@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-10T14:05:00Z",
+  "as_of": "2026-12-10T15:05:00Z",
   "items": [
     {
-      "id": "rss:ce86f045-591b-32c6-bc42-b3c206489c21",
+      "id": "rss:542b8b82-6914-39b4-97d4-05972974baa0",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Powerfleet Appoints Cam Geiger as Chief Experience Officer to Accelerate Customer Experience and Digital Transformation",
-      "summary": "Powerfleet, Inc. (Nasdaq: AIOT), a global leader in the artificial intelligence of things (AIoT) software-as-a-service (SaaS) mobile asset industry, today announced the appointment of Cam Geiger as Chief Experience Officer (CXO).",
-      "link": "https://finance.yahoo.com/technology/ai/articles/powerfleet-appoints-cam-geiger-chief-133000497.html?.tsrc=rss",
-      "time": "2026-12-10T13:30:00+00:00",
+      "ticker": "T",
+      "title": "SpaceX CFO Accuses AT&T, Verizon and T-Mobile of Forming \u2018Cartel\u2019 to Stop Elon Musk\u2019s Wireless Push With Starlink Mobile: \u2018Pretty Freaked Out\u2019",
+      "summary": "Quick Read SpaceX CFO Bret Johnsen accused AT&T, Verizon and T-Mobile of working together to slow Starlink Mobile\u2019s expansion, saying the wireless giants are \"pretty freaked out\" by Elon Musk\u2019s push into cellular service. SpaceX is building a hybrid network...",
+      "link": "https://finance.yahoo.com/technology/articles/spacex-cfo-accuses-t-verizon-133006160.html?.tsrc=rss",
+      "time": "2026-12-10T13:30:06+00:00",
       "touches": [
-        "WMT"
+        "T"
       ],
       "tags": [
         "people"
@@ -19,106 +19,16 @@
       "new": true
     },
     {
-      "id": "rss:f10e71d1-d10b-3fcb-9dc9-da9ca4148fc0",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "3 Consumer Staples Stocks Retail Investors Are Watching for Inflation Resilience",
-      "summary": "Inflation sitting near 3.7% and a Fed funds rate around 4.1% keep borrowing costs and household budgets under pressure, which puts everyday essentials under a brighter spotlight for investors hunting for resilience. Sticky prices can punish some sectors yet create pockets of pricing power where demand tends to hold up. This article walks through three consumer staples and necessities stocks exposed to this inflation story and explains why their setups deserve a closer look. The stocks covered...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-staples-stocks-retail-131416824.html?.tsrc=rss",
-      "time": "2026-12-10T13:14:16+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:8e317584-4bb2-32bd-8e4c-aab8d029f78b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "5 Best Wide Moat Stocks to Buy for 2027",
-      "summary": "Despite a late-month recovery, the S&P 500 and Nasdaq Composite had their worst November since the 2008 financial crisis. The S&P 500 climbed 0.65% to settle at 7,344.73 on November 30, while the Nasdaq rose 1.45% to 24,479.21, but the recovery wasn\u2019t enough to recoup earlier losses. The factors driving the sell-off continue to exist. The [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-wide-moat-stocks-130906899.html?.tsrc=rss",
-      "time": "2026-12-10T13:09:06+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e626baca-9185-3525-8f12-09afbc7b2487",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart (WMT): Advertising and Membership Are Adding to the Retail Moat",
-      "summary": "We recently published the list, 10 Best Wide Moat Stocks to Buy for 2027, and Walmart Inc. ranked 8th. Despite a late-month recovery, the S&P 500 and Nasdaq Composite had their worst November since the 2008 financial crisis. The S&P 500 climbed 0.65% to settle at 7,344.73 on November 30, while the Nasdaq rose 1.45% [\u2026]",
-      "link": "https://finance.yahoo.com/media-advertising/articles/walmart-wmt-advertising-membership-adding-130156511.html?.tsrc=rss",
-      "time": "2026-12-10T13:01:56+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:40583b18-9493-3e3d-8721-a59d63a0e237",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Canadian dollar weakens as BoC signals pause",
-      "summary": "Investing.com --The Canadian dollar edged lower on Thursday, pressured by a stronger U.S. dollar as investors weighed the Bank of Canada\u2019s cautious outlook on further rate increases against expectations of tighter monetary policy in the United States. The decline follows Wednesday\u2019s move that was despite the Bank of Canada delivering its second consecutive interest rate increase, with markets interpreting the central bank\u2019s comments as a signal that it could pause further tightening in January.",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/canadian-dollar-weakens-boc-signals-124219783.html?.tsrc=rss",
-      "time": "2026-12-10T12:42:19+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:89cfcf04-4133-35db-b64d-1575f86915b2",
+      "id": "rss:1ba17c35-332d-333c-955e-d9381253a32c",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "T",
-      "title": "ASTS vs. VSAT: Which Satellite Stock Holds More Promise Today?",
-      "summary": "AST SpaceMobile and Viasat pursue distinct satellite connectivity strategies. Can ASTS' expansion plans challenge VSAT's valuation and stock performance?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/asts-vs-vsat-satellite-stock-123200042.html?.tsrc=rss",
-      "time": "2026-12-10T12:32:00+00:00",
+      "title": "Verizon vs. Arista: Which Networking Stock is the Better Buy Now?",
+      "summary": "ANET's AI networking momentum and VZ's expanding fiber footprint offer distinct growth opportunities. Which networking stock holds the edge now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-vs-arista-networking-stock-132300276.html?.tsrc=rss",
+      "time": "2026-12-10T13:23:00+00:00",
       "touches": [
         "T"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e6fe6b6f-67a8-3aef-8bb6-49037faafe70",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VOO",
-      "title": "\u2018There will be a reckoning\u2019: Fed Reserve\u2019s warning to 100% of Americans with savings account. Is your cash safe in 2027?",
-      "summary": "Stubborn inflation and mounting US debt could threaten your savings. Here are three ways to diversify.",
-      "link": "https://finance.yahoo.com/economy/policy/articles/reckoning-fed-warning-100-americans-123000520.html?.tsrc=rss",
-      "time": "2026-12-10T12:30:00+00:00",
-      "touches": [
-        "VOO"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e01ae04d-523b-3f93-9580-ea6aede47b9d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
-      "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn\u2019t absorbed.",
-      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?.tsrc=rss",
-      "time": "2026-12-09T21:03:00+00:00",
-      "touches": [
-        "MA"
       ],
       "tags": [],
       "new": true
