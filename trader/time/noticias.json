@@ -1,21 +1,34 @@
 {
-  "as_of": "2026-12-10T11:05:00Z",
+  "as_of": "2026-12-10T11:35:00Z",
   "items": [
     {
-      "id": "rss:233c18aa-06c5-42d9-a154-6c109426a2ef",
+      "id": "rss:575587b0-f3db-3625-b25a-89e4ba1d4388",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
-      "summary": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets",
-      "link": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
-      "time": "2026-12-10T11:00:00+00:00",
+      "ticker": "T",
+      "title": "Tutor Perini (TPC) Stock Still Looks Undervalued Following Its 10x Run",
+      "summary": "Tutor Perini has been on a powerful run, and the big question now is whether the current share price still lines up with the cash the business can generate over time. With such a strong share-price record on the board, investors are starting to ask if today's valuation is anchored in the construction group's underlying cash flows or leaning more on sentiment. Over the past 3 years the stock has returned a little more than 10x. That puts a lot of pressure on the company to keep producing cash...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tutor-perini-tpc-stock-still-111054552.html?.tsrc=rss",
+      "time": "2026-12-10T11:10:54+00:00",
       "touches": [
-        "WMT"
+        "T"
       ],
-      "tags": [
-        "people"
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:24fb4af9-5cd2-36fb-99ad-e1ed5f32ee90",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "European Lawmakers Reach Key Breakthrough on the Digital Euro",
+      "summary": "European Union governments and lawmakers settled on a common position for the digital euro, a decisive breakthrough for a project that\u2019s seen as crucial for the region\u2019s monetary sovereignty.",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/european-lawmakers-reach-key-breakthrough-061835832.html?.tsrc=rss",
+      "time": "2026-12-10T06:18:35+00:00",
+      "touches": [
+        "MA"
       ],
+      "tags": [],
       "new": true
     }
   ],
