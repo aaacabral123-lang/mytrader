@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-10T07:35:00Z",
-  "items": [
-    {
-      "id": "rss:965e6d99-987a-375f-928e-ba11475731d1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
-      "summary": "A fresh look at the charts and key price levels for three September stock picks.",
-      "link": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html?.tsrc=rss",
-      "time": "2026-12-10T06:28:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-10T08:05:00Z",
+  "items": [],
   "atencao": []
 }
