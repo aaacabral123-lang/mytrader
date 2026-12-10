@@ -1,5 +1,40 @@
 {
-  "as_of": "2026-12-10T19:35:00Z",
-  "items": [],
+  "as_of": "2026-12-10T20:05:00Z",
+  "items": [
+    {
+      "id": "rss:aab91ce1-c5d5-4da6-ba27-9effcb5d32ab",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Can Amazon afford to play hardball with New York City?",
+      "summary": "Host Turney Duff and his panel of experts weigh in on New York City Mayor Mamdani's  delivery-worker bill against Amazon (AMZN) and what happens if the company pushes back against the city. Today's panel includes Mark Lehmann, Citizens Commercial Bank Vice Chair; Kenny Polcari, Slatestone Wealth Partner and Chief Market Strategist and Kace Capital Advisors Founder and CEO; and Yahoo Finance's Julie Hyman.",
+      "link": "https://finance.yahoo.com/video/can-amazon-afford-to-play-hardball-with-new-york-city-195404531.html?.tsrc=rss",
+      "time": "2026-12-10T19:54:04+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:38c92f24-facc-3ca0-83fb-f4b804f8567d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Costco Earnings Due; Its Surging Sales Face A Rising-Rates Test",
+      "summary": "Rising rates create a mixed picture for Costco's profitable growth.",
+      "link": "https://finance.yahoo.com/m/38c92f24-facc-3ca0-83fb-f4b804f8567d/costco-earnings-due%3B-its.html?.tsrc=rss",
+      "time": "2026-12-10T19:25:55+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
