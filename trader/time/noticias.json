@@ -1,36 +1,19 @@
 {
-  "as_of": "2026-12-10T20:35:00Z",
+  "as_of": "2026-12-10T21:05:00Z",
   "items": [
     {
-      "id": "rss:41b3af7b-7c1c-367b-8b1e-cc6d9f41408a",
+      "id": "rss:bdd3bd74-8e76-4825-99c0-aae89fbcbcfc",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MA",
-      "title": "Missed Out On Mastercard's Run? Here's The Bet Holders Made",
-      "summary": "If Mastercard was on your watchlist instead of in your portfolio over the past year, the outcome may feel like a missed chance. Investors who held Mastercard over the past year are up 26.4%, including dividends. The question is not just what moved the price, but what information was already on the table. Given the focus on global digital payments and value added services at the time, how could you have weighed that shift away from pure transaction volume? Narratives are how investors here put...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/missed-mastercards-run-heres-bet-201134034.html?.tsrc=rss",
-      "time": "2026-12-10T20:11:34+00:00",
+      "ticker": "WMT",
+      "title": "Food prices climb at fastest annual pace since 2023, driven by fruits and vegetables",
+      "summary": "Prices may be cooling in the US, but not for your holiday dinner or a night out at your local eatery.",
+      "link": "https://finance.yahoo.com/economy/article/food-prices-climb-at-fastest-annual-pace-since-2023-driven-by-fruits-and-vegetables-203404988.html?.tsrc=rss",
+      "time": "2026-12-10T20:34:04+00:00",
       "touches": [
-        "MA"
+        "WMT"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ef932e36-1359-328f-989c-aceab956d323",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Why Is T-Mobile US (TMUS) Being Accused Of Blocking A Wireless Rival?",
-      "summary": "SpaceX CFO Bret Johnsen accused T-Mobile US (NasdaqGS:TMUS), AT&T, and Verizon of cartel-like behavior toward Starlink Mobile's wireless plans. Johnsen alleged the three carriers coordinated to obstruct Starlink Mobile's hybrid satellite and terrestrial wireless expansion in the United States. The remarks highlight friction between established operators and SpaceX, even as T-Mobile maintains a separate satellite partnership with Starlink. These cartel-style accusations against T-Mobile and...",
-      "link": "https://finance.yahoo.com/technology/articles/why-t-mobile-us-tmus-201010723.html?.tsrc=rss",
-      "time": "2026-12-10T20:10:10+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "people"
-      ],
       "new": true
     }
   ],
