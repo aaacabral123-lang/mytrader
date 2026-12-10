@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-09T23:35:00Z",
-  "items": [],
+  "as_of": "2026-12-10T00:05:00Z",
+  "items": [
+    {
+      "id": "rss:f6e6462d-6536-393d-9f21-3a61180e0aa0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "BMO picks Canadian oil winners as crude prices face tougher outlook in 2027",
+      "summary": "Investing.com -- BMO Capital Markets expects crude oil prices to decline year-over-year in 2027 as the prospect of rising global supply and a potential battle for market share among major OPEC producers weigh on the outlook, prompting the bank to favour financially stronger oil and gas companies.",
+      "link": "https://finance.yahoo.com/energy/articles/bmo-picks-canadian-oil-winners-233028024.html?.tsrc=rss",
+      "time": "2026-12-09T23:30:28+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
