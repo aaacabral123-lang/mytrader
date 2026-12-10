@@ -1,51 +1,5 @@
 {
-  "as_of": "2026-12-10T19:05:00Z",
-  "items": [
-    {
-      "id": "rss:f13c73b2-3d1f-3c68-b360-37bd8e73a24b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PEP",
-      "title": "Costco Takes Aim at PepsiCo With Bold New Product(edit1)",
-      "summary": "Costco Takes Aim at PepsiCo With Bold New Product",
-      "link": "https://finance.yahoo.com/news/costco-takes-aim-pepsico-bold-182256923.html?.tsrc=rss",
-      "time": "2026-12-10T18:22:56+00:00",
-      "touches": [
-        "PEP"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:8bbb1b14-2a31-33a2-ba9e-2ff07c372da8",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PEP",
-      "title": "Why Is PepsiCo (PEP) Replacing U.S. Leaders And Halting A Supply Chain Pilot?",
-      "summary": "PepsiCo (NasdaqGS:PEP) is reshaping its U.S. operations, replacing several divisional leaders as consumer habits and demand patterns evolve. The group has paused a major U.S. supply chain integration pilot and is reassessing how tightly to link production and distribution activities. Management is refocusing the domestic portfolio toward healthier choices and value offerings as shoppers moderate spending on drinks and snacks. The leadership reshuffle and halted supply chain pilot are only...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-pepsico-pep-replacing-u-181216640.html?.tsrc=rss",
-      "time": "2026-12-10T18:12:16+00:00",
-      "touches": [
-        "PEP"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:16f9d85f-37b5-3339-b700-93ebfe669a11",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "WMT",
-      "title": "Target Stock Surges More Than 70% YTD: Lock in Gains or Hold on?",
-      "summary": "TGT's 75.7% YTD rally reflects improving traffic, digital growth and strategic initiatives, but valuation concerns and rising costs could limit further upside.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/target-stock-surges-more-70-163400393.html?.tsrc=rss",
-      "time": "2026-12-10T16:34:00+00:00",
-      "touches": [
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-10T19:35:00Z",
+  "items": [],
   "atencao": []
 }
