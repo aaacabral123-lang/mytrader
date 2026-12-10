@@ -1,34 +1,36 @@
 {
-  "as_of": "2026-12-10T15:35:00Z",
+  "as_of": "2026-12-10T16:05:00Z",
   "items": [
     {
-      "id": "rss:4d270b57-48bb-300f-822b-2eb98e966e0d",
+      "id": "rss:9fc622cc-3e33-33ed-b4b8-5e3d6a4d7570",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "WMT",
-      "title": "Walmart and the Walmart Foundation Commit $500,000 for Weekend Storm Response",
-      "summary": "BENTONVILLE, Ark., December 10, 2026--Walmart and the Walmart Foundation are committing $500,000 in financial support and in-kind donations to communities affected by weekend tornadoes and severe weather across the Southeast, including an EF-3 tornado that struck near the company\u2019s home office in Northwest Arkansas.",
-      "link": "https://finance.yahoo.com/small-business/articles/walmart-walmart-foundation-commit-500-150000685.html?.tsrc=rss",
-      "time": "2026-12-10T15:00:00+00:00",
+      "ticker": "PEP",
+      "title": "Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?",
+      "summary": "KO's resilient global demand, improving volume trends, expanding margins and sustained brand investments strengthen its long-term growth prospects.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-rises-8-8-143000032.html?.tsrc=rss",
+      "time": "2026-12-10T14:30:00+00:00",
       "touches": [
-        "WMT"
+        "PEP"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:2216ee49-d460-3aac-bff1-4c6f3ab5d354",
+      "id": "rss:e1a5fd04-12e9-312a-875c-a886b120d005",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "T",
-      "title": "3 Construction Stocks for 2027 as AI Drives Demand for Modular Builds",
-      "summary": "AI-driven data center expansion is boosting demand for modular construction, putting EMCOR, Comfort Systems and Tutor Perini in focus for 2027.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-construction-stocks-2027-ai-141700468.html?.tsrc=rss",
-      "time": "2026-12-10T14:17:00+00:00",
+      "ticker": "WMT",
+      "title": "Best Buy Climbs More Than 30% in Six Months: Should You Book Profits?",
+      "summary": "BBY's strong six-month rally, expanding Marketplace business and upbeat earnings outlook are tempered by computing sales pressures and valuation concerns.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-climbs-more-30-142700205.html?.tsrc=rss",
+      "time": "2026-12-10T14:27:00+00:00",
       "touches": [
-        "T"
+        "WMT"
       ],
-      "tags": [],
+      "tags": [
+        "earnings"
+      ],
       "new": true
     }
   ],
