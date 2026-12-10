@@ -1,5 +1,41 @@
 {
-  "as_of": "2026-12-10T12:05:00Z",
-  "items": [],
+  "as_of": "2026-12-10T12:35:00Z",
+  "items": [
+    {
+      "id": "rss:45cc82ae-c125-3216-bcaa-9f40b2892218",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "EU seals deal on digital euro to cut dependence on US",
+      "summary": "The EU reached a deal Thursday to create a digital version of the euro, which Europe believes will help the bloc cut its dependency on US payment systems.The EU believes a digital euro is the answer to ending its reliance on US payment systems like Visa and Mastercard as well as Apple Pay and Google Pay.",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/eu-strikes-deal-digital-euro-060903968.html?.tsrc=rss",
+      "time": "2026-12-10T12:04:32+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:4a6c892b-ce7f-3f05-b295-65ead84e9861",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "KMB Stock Up 9% in 3 Months: How to Play It Ahead of 2027?",
+      "summary": "KMB stock has gained 9% in three months, with Kenvue synergies, innovation and a discounted valuation offering potential upside despite earnings risks in 2027.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kmb-stock-9-3-months-112500913.html?.tsrc=rss",
+      "time": "2026-12-10T11:25:00+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [
+        "earnings",
+        "capital"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
