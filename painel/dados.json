@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-10T19:05:18Z",
+  "as_of": "2026-12-10T19:08:37Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4570.63,
+  "total": 4568.97,
   "invested": 0,
   "cash": 0.0,
-  "change": -429.37,
-  "change_pct": -8.59,
+  "change": -431.03,
+  "change_pct": -8.62,
   "positions": [],
   "targets": [
     {
@@ -26,18 +26,18 @@
   "pares": {
     "start": 4627.69,
     "cash": 0.75,
-    "value": 4570.63,
-    "change": -57.06,
-    "change_pct": -1.23,
+    "value": 4568.97,
+    "change": -58.72,
+    "change_pct": -1.27,
     "positions": [
       {
         "symbol": "CL",
         "qty": 9.49523713,
         "avg": 98.68,
-        "price": 97.64,
-        "value": 927.11,
-        "pl": -9.88,
-        "pl_pct": -1.05,
+        "price": 97.55,
+        "value": 926.26,
+        "pl": -10.73,
+        "pl_pct": -1.15,
         "since": "2026-11-30",
         "pair": "PG/CL"
       },
@@ -45,10 +45,10 @@
         "symbol": "MA",
         "qty": 1.354490968,
         "avg": 677.738,
-        "price": 662.555,
-        "value": 897.42,
-        "pl": -20.57,
-        "pl_pct": -2.24,
+        "price": 662.66,
+        "value": 897.57,
+        "pl": -20.42,
+        "pl_pct": -2.23,
         "since": "2026-12-09",
         "pair": "V/MA"
       },
@@ -56,10 +56,10 @@
         "symbol": "PEP",
         "qty": 6.794059694,
         "avg": 137.03,
-        "price": 133.69,
-        "value": 908.3,
-        "pl": -22.69,
-        "pl_pct": -2.44,
+        "price": 133.64,
+        "value": 907.96,
+        "pl": -23.03,
+        "pl_pct": -2.47,
         "since": "2026-12-08",
         "pair": "KO/PEP"
       },
@@ -67,10 +67,10 @@
         "symbol": "T",
         "qty": 40.814993423,
         "avg": 22.81,
-        "price": 22.2751,
-        "value": 909.16,
-        "pl": -21.83,
-        "pl_pct": -2.34,
+        "price": 22.261,
+        "value": 908.58,
+        "pl": -22.41,
+        "pl_pct": -2.41,
         "since": "2026-12-08",
         "pair": "T/VZ"
       },
@@ -78,9 +78,9 @@
         "symbol": "WMT",
         "qty": 7.426054668,
         "avg": 126.58,
-        "price": 124.95,
-        "value": 927.89,
-        "pl": -12.1,
+        "price": 124.945,
+        "value": 927.85,
+        "pl": -12.14,
         "pl_pct": -1.29,
         "since": "2026-12-04",
         "pair": "COST/WMT"
@@ -90,8 +90,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4573.76,
-    "change_pct": -8.52
+    "value": 4576.19,
+    "change_pct": -8.48
   },
   "long_term": false,
   "regime": {
@@ -2343,6 +2343,11 @@
       "t": "2026-12-10T19:05:18Z",
       "v": 4570.63,
       "b": 4573.76
+    },
+    {
+      "t": "2026-12-10T19:08:37Z",
+      "v": 4568.97,
+      "b": 4576.19
     }
   ],
   "report": "trader/relatorios/2026-12-10.md",
