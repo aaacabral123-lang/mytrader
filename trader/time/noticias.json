@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-10T01:05:00Z",
-  "items": [
-    {
-      "id": "rss:61887288-7a8c-3d87-9762-5ea1729a7811",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Coinbase (COIN) is Winning Big. Here\u2019s What Propelled the Rally",
-      "summary": "Coinbase Global Inc. (NASDAQ:COIN) is one of the 10 Stocks Shining in a Lackluster Market. Coinbase Global extended its winning streak to a third consecutive day on Wednesday, jumping 8.84 percent to finish at $107.39 after teaming up with Solana and other financial technology firms to implement security upgrades against threats of post-quantum cryptography. The [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
-      "time": "2026-12-10T00:31:19+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [
-        "analyst"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-10T01:35:00Z",
+  "items": [],
   "atencao": []
 }
