@@ -1,5 +1,36 @@
 {
-  "as_of": "2026-12-10T22:35:00Z",
-  "items": [],
+  "as_of": "2026-12-10T23:05:00Z",
+  "items": [
+    {
+      "id": "rss:e47d7376-36f6-3c66-b83a-df6e745321ea",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
+      "summary": "For the fiscal first quarter ending Nov 22, the week before Thanksgiving, same-store sales of 11% were much better than the 7.7% that Wall Street was looking for.",
+      "link": "https://finance.yahoo.com/m/e47d7376-36f6-3c66-b83a-df6e745321ea/costco-reports-robust.html?.tsrc=rss",
+      "time": "2026-12-10T22:35:00+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:77fe116a-d769-3892-80a4-dcba581f2066",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PEP",
+      "title": "PepsiCo (PEP) Stock Moves -1.71%: What You Should Know",
+      "summary": "PepsiCo (PEP) reached $134.12 at the closing of the latest trading day, reflecting a -1.71% change compared to its last close.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-stock-moves-1-215005334.html?.tsrc=rss",
+      "time": "2026-12-10T21:50:05+00:00",
+      "touches": [
+        "PEP"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
