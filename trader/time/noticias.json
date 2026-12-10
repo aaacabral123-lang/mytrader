@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-10T01:35:00Z",
-  "items": [],
+  "as_of": "2026-12-10T02:05:00Z",
+  "items": [
+    {
+      "id": "rss:4be3aa49-acd4-3a51-a8ea-c79ce43a64a1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+      "summary": "Investing.com-- Oil prices were largely unchanged in Asian trading Thursday after falling in the previous session, as expectations of rising global supplies and larger-than-expected U.S. crude and fuel inventories outweighed concerns over attacks on commercial shipping in the Middle East.",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-steady-supply-outlook-013013897.html?.tsrc=rss",
+      "time": "2026-12-10T01:30:13+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
