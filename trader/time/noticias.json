@@ -1,36 +1,36 @@
 {
-  "as_of": "2026-12-10T16:05:00Z",
+  "as_of": "2026-12-10T16:35:00Z",
   "items": [
     {
-      "id": "rss:9fc622cc-3e33-33ed-b4b8-5e3d6a4d7570",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PEP",
-      "title": "Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?",
-      "summary": "KO's resilient global demand, improving volume trends, expanding margins and sustained brand investments strengthen its long-term growth prospects.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-rises-8-8-143000032.html?.tsrc=rss",
-      "time": "2026-12-10T14:30:00+00:00",
-      "touches": [
-        "PEP"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e1a5fd04-12e9-312a-875c-a886b120d005",
+      "id": "rss:d7791e5c-b393-33ab-8561-02766cf2520e",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "WMT",
-      "title": "Best Buy Climbs More Than 30% in Six Months: Should You Book Profits?",
-      "summary": "BBY's strong six-month rally, expanding Marketplace business and upbeat earnings outlook are tempered by computing sales pressures and valuation concerns.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-climbs-more-30-142700205.html?.tsrc=rss",
-      "time": "2026-12-10T14:27:00+00:00",
+      "title": "DTC Fresh Meal-Kit and Perishable Grocery Logistics Market 2027-2032 Featuring Profiles of HelloFresh, Blue Apron, The Kroger Co., Marley Spoon Group, Gousto Group, Instacart, Amazon Fresh, Walmart, DoorDash & More",
+      "summary": "Dublin, Dec. 10, 2026 (GLOBE NEWSWIRE) -- \"Direct-to-Consumer Fresh Meal-Kit and Perishable Grocery Logistics - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2027-2032)\" has been added to ResearchAndMarkets.com's offering. The global direct-to-consumer fresh meal-kit and perishable grocery logistics market is valued at USD 22.63 billion in 2026. It is projected to increase from USD 24.50 billion in 2027 to USD 35.95 billion by 2032, registering a CAGR of 7.97% between 20",
+      "link": "https://finance.yahoo.com/small-business/articles/dtc-fresh-meal-kit-perishable-160200222.html?.tsrc=rss",
+      "time": "2026-12-10T16:02:00+00:00",
       "touches": [
         "WMT"
       ],
       "tags": [
-        "earnings"
+        "capital"
       ],
+      "new": true
+    },
+    {
+      "id": "rss:188c0285-5ed6-309f-adb0-2555b9947196",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "Affirm, Visa Among Payment Companies Poised for Growth in 2027, BofA Says",
+      "summary": "Affirm (AFRM), Visa (V), Block (XYZ) and Capital One (COF) are well-positioned payment companies for",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/affirm-visa-among-payment-companies-155713886.html?.tsrc=rss",
+      "time": "2026-12-10T15:57:13+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
       "new": true
     }
   ],
