@@ -1,22 +1,5 @@
 {
-  "as_of": "2026-12-11T10:05:00Z",
-  "items": [
-    {
-      "id": "rss:08f52d0a-0cd7-3a35-aa1f-5de6bb8bba59",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
-      "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
-      "time": "2026-12-11T09:32:09+00:00",
-      "touches": [
-        "MA",
-        "WMT"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-11T10:35:00Z",
+  "items": [],
   "atencao": []
 }
