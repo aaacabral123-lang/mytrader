@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-11T16:35:00Z",
-  "items": [],
+  "as_of": "2026-12-11T17:05:00Z",
+  "items": [
+    {
+      "id": "rss:0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
+      "summary": "The latest monthly list of new buys by the best mutual funds showcases heavy investments in Apple (AAPL), Visa (V), Illumina (ILMN) and SharkNinja (SN). But a true gusher of money flowed into oil and gas giant Shell (SHEL). These leading portfolio managers also poured substantial sums into 11 more companies, including Palo Alto Networks (PANW), Eli Lilly (LLY), CrowdStrike...",
+      "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html?.tsrc=rss",
+      "time": "2026-12-11T16:32:46+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
