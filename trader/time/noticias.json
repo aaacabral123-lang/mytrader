@@ -1,5 +1,38 @@
 {
-  "as_of": "2026-12-11T01:35:00Z",
-  "items": [],
+  "as_of": "2026-12-11T02:05:00Z",
+  "items": [
+    {
+      "id": "rss:30a7a909-690f-3107-981e-adec6517c346",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Oil heads for weekly loss as supply outlook outweighs Middle East risks",
+      "summary": "Investing.com-- Oil prices fell in Asian trading on Friday, heading for weekly declines, as expectations of ample global supplies outweighed concerns over escalating attacks on tankers in the Middle East and potential disruptions to crude shipments.",
+      "link": "https://finance.yahoo.com/energy/articles/oil-heads-weekly-loss-supply-014857534.html?.tsrc=rss",
+      "time": "2026-12-11T01:48:57+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:59e017d3-2937-3215-a5f8-94ebfa7ae698",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AT&T CEO Says Elon Musk Will Be \u2018Very Aggressive\u2019 in Taking on Telecom Giants, Bets on Fiber to Give His Company an Edge Over Starlink",
+      "summary": "Quick Read AT&T CEO John Stankey expects Elon Musk\u2019s SpaceX to aggressively challenge traditional wireless carriers with Starlink, but believes AT&T\u2019s fiber network gives it an edge as AI drives demand for faster, more reliable connectivity. AT&T added 442,000 consumer...",
+      "link": "https://finance.yahoo.com/technology/articles/t-ceo-says-elon-musk-003007704.html?.tsrc=rss",
+      "time": "2026-12-11T00:30:07+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
