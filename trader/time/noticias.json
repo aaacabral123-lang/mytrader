@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-11T08:05:00Z",
-  "items": [],
+  "as_of": "2026-12-11T08:35:00Z",
+  "items": [
+    {
+      "id": "rss:1049624b-ce9b-35ef-8cc8-6d2efe077a0d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "WMT",
+      "title": "Mama's Creations (MAMA) Stock Fair Value Falls After Weak Q3 Prompts Analyst Cuts",
+      "summary": "The latest update on Mama's Creations includes a cut in the Fair Value Estimate from US$22.29 to US$19.25, a reduction of around 13.6% in the implied assessment of the stock. Analysts link this shift to weaker Q3 execution and lingering questions about how quickly the company can resolve manufacturing issues and restore margins while expanding its retail footprint. As you read on, you will see how these revised expectations fit into the evolving story around Mama's Creations and what to watch...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mamas-creations-mama-stock-fair-081152221.html?.tsrc=rss",
+      "time": "2026-12-11T08:11:52+00:00",
+      "touches": [
+        "WMT"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
