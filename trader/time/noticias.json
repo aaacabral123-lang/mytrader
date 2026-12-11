@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-11T21:05:00Z",
-  "items": [],
+  "as_of": "2026-12-11T21:35:00Z",
+  "items": [
+    {
+      "id": "rss:89bee843-b5a9-3a19-b96e-b1e2b72a9000",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Energy selloff: tactical bounce setup or continued slide?",
+      "summary": "Investing.com -- Today\u2019s drop looks like a repricing, not a panic. Energy Select Sector SPDR (XLE) was -4.51% at $59.01 (as of Dec 11, 3:39 PM EST). Crude Oil WTI fell -6.04% to $76.96, its lowest level since August. The S&P 500 rose roughly 0.8% in the session, so the pain is isolated to oil-linked equities. The evidence cuts both ways, so there\u2019s no clean \"yes\" to a dip-buy.",
+      "link": "https://finance.yahoo.com/energy/articles/energy-selloff-tactical-bounce-setup-211111496.html?.tsrc=rss",
+      "time": "2026-12-11T21:11:11+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
