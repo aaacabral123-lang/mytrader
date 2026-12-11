@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-11T12:35:00Z",
-  "items": [],
+  "as_of": "2026-12-11T13:05:00Z",
+  "items": [
+    {
+      "id": "rss:33c6d03d-0662-32ea-a520-57c544785040",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
+      "summary": "Investing.com -- Shares of major U.S. airlines rose Friday as oil prices fell sharply, reducing a key cost for carriers. United Airlines (NASDAQ:UAL) stock gained 5%, American Airlines (NASDAQ:AAL) rose 5%, Southwest Airlines (NYSE:LUV) climbed 4%, Delta Air Lines (NYSE:DAL) added 4%, and JetBlue Airways (NASDAQ:JBLU) advanced 5%.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss",
+      "time": "2026-12-11T12:55:24+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
