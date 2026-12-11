@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-11T19:05:00Z",
-  "items": [],
+  "as_of": "2026-12-11T19:35:00Z",
+  "items": [
+    {
+      "id": "rss:5b9021e5-c638-3833-9845-36cd3170f8a7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Should Verizon Communications (VZ) Investors Worry About A New Collusion Claim?",
+      "summary": "Verizon Communications (NYSE: VZ), AT&T and T-Mobile have been accused by SpaceX of colluding to obstruct the rollout of Starlink Mobile. SpaceX alleges the three established carriers are using their influence in U.S. wireless regulation to slow approvals for its hybrid satellite service. The public accusation raises fresh competitive and regulatory questions for Verizon as satellite based mobile offerings target traditional carrier territory. The SpaceX collusion claim against Verizon and...",
+      "link": "https://finance.yahoo.com/technology/articles/verizon-communications-vz-investors-worry-191725439.html?.tsrc=rss",
+      "time": "2026-12-11T19:17:25+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
