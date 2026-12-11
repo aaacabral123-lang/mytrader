@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-11T20:05:00Z",
-  "items": [],
+  "as_of": "2026-12-11T20:35:00Z",
+  "items": [
+    {
+      "id": "rss:2ea751ef-ec7e-3ac2-b81d-8eb275f9f937",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CSX",
+      "title": "Deutsche Bank downgrades 2 transportation stocks ahead of 2027",
+      "summary": "Investing.com -- Deutsche Bank downgraded CSX and XPO to Hold from Buy, saying 2027 will favor stock selection over a broad call on the transportation sector.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-downgrades-2-transportation-143948055.html?.tsrc=rss",
+      "time": "2026-12-10T14:39:48+00:00",
+      "touches": [
+        "CSX"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
