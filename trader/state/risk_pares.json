@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "MA",
-      "side": "buy",
-      "amount": "$918",
-      "value_usd": 918.0,
-      "fingerprint": "00eaca96825bd328",
+      "symbol": "WMT",
+      "side": "sell",
+      "amount": "7.426054668 shares",
+      "value_usd": 933.34,
+      "fingerprint": "96eb448a14b0cee4",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 0.74,
-  "prices_as_of": "2026-12-09T20:05:05Z",
-  "checked_at": "2026-12-09T20:05:07",
+  "cash_after": 934.09,
+  "prices_as_of": "2026-12-11T15:05:16Z",
+  "checked_at": "2026-12-11T15:05:17",
   "orders_file": "trader/pares/orders.json"
 }

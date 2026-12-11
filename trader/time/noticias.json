@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-11T14:35:00Z",
-  "items": [],
+  "as_of": "2026-12-11T15:05:00Z",
+  "items": [
+    {
+      "id": "rss:14e338ba-2880-38c8-bab4-aebe9ea036ba",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Is Comfort Systems USA (FIX) Outperforming Other Construction Stocks This Year?",
+      "summary": "Here is how Comfort Systems (FIX) and Tutor Perini (TPC) have performed compared to their sector so far this year.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-usa-fix-outperforming-134003986.html?.tsrc=rss",
+      "time": "2026-12-11T13:40:03+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
