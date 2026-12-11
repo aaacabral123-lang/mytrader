@@ -14,7 +14,7 @@
   "vigia": {
     "result": "4 a\u00e7\u00f5es vigiadas, 0 alertas",
     "ok": true,
-    "last_run": "2026-12-11T17:35:00Z",
+    "last_run": "2026-12-11T17:50:07Z",
     "last_day": "2026-12-11"
   },
   "analista": {
@@ -59,7 +59,7 @@
   "gestor": {
     "result": "rodada feita",
     "ok": true,
-    "last_run": "2026-12-11T17:35:00Z",
+    "last_run": "2026-12-11T17:50:07Z",
     "last_day": "2026-12-11"
   },
   "contador": {
