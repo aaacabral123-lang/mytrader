@@ -4,11 +4,11 @@
   "results": [
     {
       "index": 1,
-      "symbol": "WMT",
-      "side": "sell",
-      "amount": "7.426054668 shares",
-      "value_usd": 933.34,
-      "fingerprint": "96eb448a14b0cee4",
+      "symbol": "CSX",
+      "side": "buy",
+      "amount": "$918",
+      "value_usd": 918.0,
+      "fingerprint": "5719dddf3ba25d83",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 934.09,
-  "prices_as_of": "2026-12-11T15:05:16Z",
-  "checked_at": "2026-12-11T15:05:17",
+  "cash_after": 16.0,
+  "prices_as_of": "2026-12-11T20:05:26Z",
+  "checked_at": "2026-12-11T20:05:27",
   "orders_file": "trader/pares/orders.json"
 }

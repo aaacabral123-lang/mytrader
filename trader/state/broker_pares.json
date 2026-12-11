@@ -259,6 +259,16 @@
       "id": "66d2b5ec-c5f9-4feb-a184-aacf42628769",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: a dist\u00e2ncia de COST/WMT voltou ao normal (z -0.45)"
+    },
+    {
+      "date": "2026-12-11",
+      "at": "2026-12-11T20:05:26Z",
+      "status": "placed",
+      "symbol": "CSX",
+      "side": "buy",
+      "id": "fc3a5e9f-c705-4e9b-a14f-6ead80151044",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: CSX ficou para tr\u00e1s de UNP (z 2.34, correla\u00e7\u00e3o 0.88)"
     }
   ]
 }

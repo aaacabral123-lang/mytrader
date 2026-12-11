@@ -1,5 +1,5 @@
 {
-  "cash": 0.75,
+  "cash": 934.0,
   "source": "pares: a\u00e7\u00f5es dos pares + caixa dos pares",
   "positions": [
     {
@@ -17,10 +17,6 @@
     {
       "ticker": "T",
       "shares": 40.814993423
-    },
-    {
-      "ticker": "WMT",
-      "shares": 7.426054668
     }
   ]
 }
