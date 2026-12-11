@@ -1,17 +1,49 @@
 {
-  "as_of": "2026-12-11T17:05:00Z",
+  "as_of": "2026-12-11T17:35:00Z",
   "items": [
     {
-      "id": "rss:0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7",
+      "id": "rss:1dbb9dfe-2973-377f-88c6-881bb27293ca",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MA",
-      "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
-      "summary": "The latest monthly list of new buys by the best mutual funds showcases heavy investments in Apple (AAPL), Visa (V), Illumina (ILMN) and SharkNinja (SN). But a true gusher of money flowed into oil and gas giant Shell (SHEL). These leading portfolio managers also poured substantial sums into 11 more companies, including Palo Alto Networks (PANW), Eli Lilly (LLY), CrowdStrike...",
-      "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html?.tsrc=rss",
-      "time": "2026-12-11T16:32:46+00:00",
+      "ticker": "T",
+      "title": "AST SpaceMobile and AT&T Advance U.S. Service Readiness with Seamless Voice and Data Handoff Integration",
+      "summary": "MIDLAND, Texas, December 11, 2026--AST SpaceMobile, Inc. (\"AST SpaceMobile\") (NASDAQ: ASTS) the company building the first and only space-based cellular broadband network accessible directly by everyday smartphones, designed for both commercial and government applications, today announced an industry first with AT&T: handoffs of live voice calls and data on unmodified, everyday smartphones are now seamless between BlueBird satellites and AT&T\u2019s terrestrial network, progressing toward commercial",
+      "link": "https://finance.yahoo.com/technology/articles/ast-spacemobile-t-advance-u-171500658.html?.tsrc=rss",
+      "time": "2026-12-11T17:15:00+00:00",
       "touches": [
-        "MA"
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:55a5ba9c-6c65-3838-99c0-3898558192c7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Freshpet Raises Its 2026 Outlook but Can Plant Gains Outrun Freight?",
+      "summary": "FRPT raises its 2026 sales outlook as volume growth and plant efficiencies strengthened results, but rising freight costs threaten further margin gains.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/freshpet-raises-2026-outlook-plant-161100175.html?.tsrc=rss",
+      "time": "2026-12-11T16:11:00+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:733905b1-43c3-3e45-8bc3-650be4dde719",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Is Freshpet Worth Buying as Growth Meets a Stubborn Valuation Premium?",
+      "summary": "FRPT's improving cash generation and customer loyalty support its growth story, but a premium valuation and rising competition complicate the buying case.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/freshpet-worth-buying-growth-meets-160800513.html?.tsrc=rss",
+      "time": "2026-12-11T16:08:00+00:00",
+      "touches": [
+        "CL"
       ],
       "tags": [],
       "new": true
