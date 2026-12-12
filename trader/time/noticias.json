@@ -1,5 +1,36 @@
 {
-  "as_of": "2026-12-12T15:35:00Z",
-  "items": [],
+  "as_of": "2026-12-12T16:05:00Z",
+  "items": [
+    {
+      "id": "rss:f45d0814-0c49-3f86-bf9e-04cc3377e6fc",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "Bank of America names the \u2018Cloud 9 haven\u2019 stocks that are collectively up 23% this year \u2014 nearly 8x the S&P 500",
+      "summary": "As the AI selloff erodes much of the stock market\u2019s gains for the year, a group of nine companies has largely escaped the turmoil.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+      "time": "2026-12-12T16:00:00+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:579ee787-af95-36e8-a431-e73a166d54c7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "What Is Mastercard (MA) Doing To Prepare Payments For The Quantum Era?",
+      "summary": "Mastercard (NYSE:MA) joined the Solana Foundation's new Post-Quantum Working Group on payment security in December 2026. The consortium also includes Coinbase, Stripe and other members focused on quantum-resistant cryptography for digital transactions. The working group aims to test and refine post-quantum cryptographic standards tailored to high-volume payment and settlement systems. Mastercard's move to join Solana's post-quantum cryptography consortium is an important context point...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-doing-prepare-payments-151351807.html?.tsrc=rss",
+      "time": "2026-12-12T15:13:51+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
