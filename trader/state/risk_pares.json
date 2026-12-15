@@ -4,11 +4,11 @@
   "results": [
     {
       "index": 1,
-      "symbol": "PEP",
-      "side": "sell",
-      "amount": "6.794059694 shares",
-      "value_usd": 946.82,
-      "fingerprint": "43d06ee7bcd6c7c8",
+      "symbol": "PFE",
+      "side": "buy",
+      "amount": "$908",
+      "value_usd": 908.0,
+      "fingerprint": "3e26c3ecacfafb7c",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 962.83,
-  "prices_as_of": "2026-12-15T14:35:22Z",
-  "checked_at": "2026-12-15T14:35:23",
+  "cash_after": 53.24,
+  "prices_as_of": "2026-12-15T20:05:26Z",
+  "checked_at": "2026-12-15T20:05:26",
   "orders_file": "trader/pares/orders.json"
 }

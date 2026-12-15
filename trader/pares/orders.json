@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "PEP",
-      "side": "sell",
-      "qty": "6.794059694",
+      "symbol": "PFE",
+      "side": "buy",
+      "notional": "908",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: a dist\u00e2ncia de KO/PEP voltou ao normal (z -1.58)"
+      "why": "pares, entrada: PFE ficou para tr\u00e1s de MRK (z -2.59, correla\u00e7\u00e3o 0.67)"
     }
   ]
 }

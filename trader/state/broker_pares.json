@@ -269,6 +269,16 @@
       "id": "f726b246-609d-45e2-b9b2-b33328dc61db",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: a dist\u00e2ncia de KO/PEP voltou ao normal (z -1.58)"
+    },
+    {
+      "date": "2026-12-15",
+      "at": "2026-12-15T20:05:26Z",
+      "status": "placed",
+      "symbol": "PFE",
+      "side": "buy",
+      "id": "d7ce76f3-51aa-406b-a65f-f9520e52e7ef",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: PFE ficou para tr\u00e1s de MRK (z -2.59, correla\u00e7\u00e3o 0.67)"
     }
   ]
 }
