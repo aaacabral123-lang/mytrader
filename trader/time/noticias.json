@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-15T16:05:00Z",
-  "items": [],
+  "as_of": "2026-12-15T17:05:00Z",
+  "items": [
+    {
+      "id": "rss:e1c2d4a1-09ff-366f-9cec-396bd3a99cf3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Global Sports Technology Market Report 2026-2034: Size, Share, Growth, Trends, and Competitive Analysis Featuring Nokia, AT&T, T Mobile USA, CommScope, Verizon, Vodafone Group and Other Key Players",
+      "summary": "Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Sports Technology Market Report by Component, Technology, Sports, Application, End User and Countries and Companies Analysis 2026-2034\" has been added to ResearchAndMarkets.com's offering. The global sports technology market is projected to grow from US$ 23.12 Billion in 2025 to US$ 115.41 Billion by 2034, registering a CAGR of 19.56% from 2026 to 2034, according to the report. Market expansion is being driven by rising adoption of artificial intelligen",
+      "link": "https://finance.yahoo.com/media-advertising/articles/global-sports-technology-market-report-155500131.html?.tsrc=rss",
+      "time": "2026-12-15T15:55:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
