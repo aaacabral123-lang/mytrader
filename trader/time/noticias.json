@@ -1,20 +1,37 @@
 {
-  "as_of": "2026-12-15T15:05:00Z",
+  "as_of": "2026-12-15T15:35:00Z",
   "items": [
     {
-      "id": "rss:5239c3ec-6af6-30cd-8c7b-6ec64f534a1a",
+      "id": "rss:d8306884-1c89-34fd-845c-119d293a77e8",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MA",
-      "title": "Extend Enters 2027 as the Technology Partner of Choice for Major Financial Institutions",
-      "summary": "NEW YORK, December 15, 2026--Extend, the AI-powered financial operations platform for banks and their business customers across the US and Canada, today recapped a year of major partner and product milestones. In 2026, Mastercard selected Extend as its latest competitive offering for issuers and their SMB customers; WEX worked with Extend to bring virtual card payments into Concur Invoice; and the platform grew with AI-powered expense features, AI Agents, new accounting integrations and more. Th",
-      "link": "https://finance.yahoo.com/technology/ai/articles/extend-enters-2027-technology-partner-140000258.html?.tsrc=rss",
-      "time": "2026-12-15T14:00:00+00:00",
+      "ticker": "T",
+      "title": "Smirk Health Raises $12 Million to Bring Affordable Mobile Health Benefits to America's Workforce",
+      "summary": "Smirk Health (Smirk), a healthcare technology company re-engineering the health benefits experience around the individual, today announced it has raised $12 million in seed funding to expand its Mobile Health Benefits offering. The company is addressing one of America's most pressing challenges: making healthcare benefits more affordable, accessible, personalized and transparent for an evolving workforce.",
+      "link": "https://finance.yahoo.com/healthcare/articles/smirk-health-raises-12-million-150000968.html?.tsrc=rss",
+      "time": "2026-12-15T15:00:00+00:00",
       "touches": [
-        "MA"
+        "T"
       ],
       "tags": [
         "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:62be13d6-a775-3197-b9ce-8d3accd46403",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Kimberly-Clark Targets $1.4B in Revenue Synergies: Is This Achievable?",
+      "summary": "Kimberly-Clark targets $1.4B in revenue synergies from its Kenvue acquisition. Can geographic expansion, deeper household reach and innovation deliver?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-targets-1-4b-135700139.html?.tsrc=rss",
+      "time": "2026-12-15T13:57:00+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [
+        "deal"
       ],
       "new": true
     }
