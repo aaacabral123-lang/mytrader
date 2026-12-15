@@ -1,51 +1,5 @@
 {
-  "as_of": "2026-12-15T23:05:00Z",
-  "items": [
-    {
-      "id": "rss:94233f0c-0b95-33a8-ad7e-387216fdb86e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "MasterCard (MA) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "summary": "MasterCard (MA) concluded the recent trading session at $639.88, signifying a -2.55% move from its prior day's close.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-registers-bigger-fall-215005830.html?.tsrc=rss",
-      "time": "2026-12-15T21:50:05+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:c8c0e7ee-fe5b-3e66-88bd-8c35ad3db1e5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Pfizer (PFE) Dips More Than Broader Market: What You Should Know",
-      "summary": "In the closing of the recent trading day, Pfizer (PFE) stood at $26.59, denoting a -4.9% move from the preceding trading day.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pfe-dips-more-broader-214503733.html?.tsrc=rss",
-      "time": "2026-12-15T21:45:03+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:714e61ee-a6b5-33e9-9d29-716734588907",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "AT&T (T) Stock Moves -1.11%: What You Should Know",
-      "summary": "In the latest trading session, AT&T (T) closed at $22.3, marking a -1.11% move from the previous day.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-stock-moves-1-214503775.html?.tsrc=rss",
-      "time": "2026-12-15T21:45:03+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-15T23:35:00Z",
+  "items": [],
   "atencao": []
 }
