@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-15T14:05:00Z",
-  "items": [],
+  "as_of": "2026-12-15T14:35:00Z",
+  "items": [
+    {
+      "id": "rss:7fd3e54a-abf4-314e-af52-f201debd50fc",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Mplify Advances Agentic LSO with Contribution to AT&T\u2019s OTel 2.5, Part of GSMA Open Telco AI",
+      "summary": "Standards contribution advances NaaS supply chain automation through service orchestration, federation, and wired and wireless integrationLOS ANGELES, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Mplify, the global alliance advancing Network as a Service (NaaS) for AI and AI-ready digital infrastructure, today announced its contribution of selected standards material to AT&T\u2019s OTel 2.5 telecom-specific large language model (LLM) through GSMA\u2019s Open Telco AI. The contribution brings Mplify\u2019s network service",
+      "link": "https://finance.yahoo.com/technology/ai/articles/mplify-advances-agentic-lso-contribution-140600276.html?.tsrc=rss",
+      "time": "2026-12-15T14:06:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }

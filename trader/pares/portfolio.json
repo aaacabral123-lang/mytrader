@@ -1,10 +1,14 @@
 {
-  "cash": 934.0,
+  "cash": 16.01,
   "source": "pares: a\u00e7\u00f5es dos pares + caixa dos pares",
   "positions": [
     {
       "ticker": "CL",
       "shares": 9.49523713
+    },
+    {
+      "ticker": "CSX",
+      "shares": 18.947162022
     },
     {
       "ticker": "MA",

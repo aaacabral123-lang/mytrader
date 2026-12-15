@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "CSX",
-      "side": "buy",
-      "amount": "$918",
-      "value_usd": 918.0,
-      "fingerprint": "5719dddf3ba25d83",
+      "symbol": "PEP",
+      "side": "sell",
+      "amount": "6.794059694 shares",
+      "value_usd": 946.82,
+      "fingerprint": "43d06ee7bcd6c7c8",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 16.0,
-  "prices_as_of": "2026-12-11T20:05:26Z",
-  "checked_at": "2026-12-11T20:05:27",
+  "cash_after": 962.83,
+  "prices_as_of": "2026-12-15T14:35:22Z",
+  "checked_at": "2026-12-15T14:35:23",
   "orders_file": "trader/pares/orders.json"
 }
