@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-15T11:35:00Z",
+  "as_of": "2026-12-15T12:05:00Z",
   "items": [
     {
-      "id": "rss:9112faae-f3cf-3e6c-a681-3fcd58e778f5",
+      "id": "rss:da6d0df9-7c30-3134-85c5-08be0bda67ca",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CL",
-      "title": "Gold rises as oil eases ahead of U.S. inflation gauge",
-      "summary": "Investing.com - Gold prices rose on Tuesday as a retreat in oil prices soothed some inflation concerns ahead of fresh U.S. producer price data, although a stronger U.S. dollar and expectations of a hawkish Federal Reserve capped the metal\u2019s advance.",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-lower-oil-prices-051237789.html?.tsrc=rss",
-      "time": "2026-12-15T05:12:37+00:00",
+      "ticker": "MA",
+      "title": "AppZen expands its relationship with Mastercard to bring AI-powered card spend intelligence to businesses worldwide",
+      "summary": "AppZen, the leader in autonomous finance operations, today announced an expanded relationship with Mastercard to bring AI-powered spend intelligence to more businesses globally. Combining AppZen's AI-driven Card Audit solution with Mastercard's commercial payments capabilities, the partnership will enable organizations to strengthen spend controls, improve compliance, and transform commercial card data into actionable financial insights.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/appzen-expands-relationship-mastercard-bring-120000394.html?.tsrc=rss",
+      "time": "2026-12-15T12:00:00+00:00",
       "touches": [
-        "CL"
+        "MA"
       ],
       "tags": [],
       "new": true
