@@ -19,6 +19,12 @@
       "pct": 5
     },
     {
+      "id": "vigia-PFE",
+      "symbol": "PFE",
+      "type": "pct_move",
+      "pct": 5
+    },
+    {
       "id": "vigia-T",
       "symbol": "T",
       "type": "pct_move",
