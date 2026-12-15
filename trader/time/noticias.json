@@ -1,22 +1,19 @@
 {
-  "as_of": "2026-12-15T17:35:00Z",
+  "as_of": "2026-12-15T18:05:00Z",
   "items": [
     {
-      "id": "rss:b24da242-3bf4-39d5-bfc6-2222f617e620",
+      "id": "rss:bf58526b-430b-3868-ba1b-4127492576bb",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CSX",
-      "title": "All You Need to Know About CSX (CSX) Rating Upgrade to Buy",
-      "summary": "CSX (CSX) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy).",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/know-csx-csx-rating-upgrade-160007304.html?.tsrc=rss",
-      "time": "2026-12-15T16:00:07+00:00",
+      "ticker": "T",
+      "title": "Tutor Perini, IBD's Stock Of The Day, Rebounds From Slump And Nears Breakout",
+      "summary": "The construction firm Tutor Perini is up about 45% this year. It brushed off this fall's market slump and is now closing in on a buy point.",
+      "link": "https://finance.yahoo.com/m/bf58526b-430b-3868-ba1b-4127492576bb/tutor-perini%2C-ibd%27s-stock-of.html?.tsrc=rss",
+      "time": "2026-12-15T17:43:37+00:00",
       "touches": [
-        "CSX"
+        "T"
       ],
-      "tags": [
-        "earnings",
-        "analyst"
-      ],
+      "tags": [],
       "new": true
     }
   ],
