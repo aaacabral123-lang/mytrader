@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-15T18:05:00Z",
-  "items": [
-    {
-      "id": "rss:bf58526b-430b-3868-ba1b-4127492576bb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Tutor Perini, IBD's Stock Of The Day, Rebounds From Slump And Nears Breakout",
-      "summary": "The construction firm Tutor Perini is up about 45% this year. It brushed off this fall's market slump and is now closing in on a buy point.",
-      "link": "https://finance.yahoo.com/m/bf58526b-430b-3868-ba1b-4127492576bb/tutor-perini%2C-ibd%27s-stock-of.html?.tsrc=rss",
-      "time": "2026-12-15T17:43:37+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-15T18:35:00Z",
+  "items": [],
   "atencao": []
 }
