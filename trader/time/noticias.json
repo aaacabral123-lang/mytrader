@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-16T18:05:00Z",
+  "as_of": "2026-12-16T18:35:00Z",
   "items": [
     {
-      "id": "rss:84ee08ea-f356-3d76-b5ab-11d32764b9d0",
+      "id": "rss:ca5ebd76-128f-32d7-931f-614b0f23e229",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CSX",
-      "title": "3 Rail Stocks to Watch for Pricing Power and Freight Growth in 2027",
-      "summary": "CSX, Union Pacific and Canadian National face a 2027 test: turn pricing power, freight growth and network efficiency into stronger earnings.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-rail-stocks-watch-pricing-164800352.html?.tsrc=rss",
-      "time": "2026-12-16T16:48:00+00:00",
+      "ticker": "MA",
+      "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments",
+      "summary": "Mastercard (NYSE: MA) expanded its partnership with AppZen to roll out AI powered card spend intelligence across global commercial programs. The collaboration integrates AppZen's Card Audit tool into Mastercard's commercial payments offering to automate compliance checks and spend controls. The AI system is designed to flag potential fraud and policy breaches on corporate card transactions before reimbursement or settlement. The expanded Mastercard and AppZen card spend intelligence rollout...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html?.tsrc=rss",
+      "time": "2026-12-16T18:11:26+00:00",
       "touches": [
-        "CSX"
+        "MA"
       ],
       "tags": [
-        "earnings"
+        "capital"
       ],
       "new": true
     }
