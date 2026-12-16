@@ -1,30 +1,33 @@
 {
-  "as_of": "2026-12-16T20:35:00Z",
+  "as_of": "2026-12-16T21:05:00Z",
   "items": [
     {
-      "id": "rss:7184f14b-cae2-3376-9909-ed80b3ce812b",
+      "id": "rss:ce8bc973-2b25-3885-80c3-4106d0aeeed5",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "CL",
-      "title": "3 Consumer Staples Stocks With Pricing Power as Inflation Stays Sticky",
-      "summary": "Inflation is refusing to fade, with US CFOs signalling fresh price hikes and higher costs stretching well into 2027, and that keeps pricing power firmly in the spotlight for investors. Consumer staples stocks exposed to this trend could either protect profitability or test shoppers\u2019 patience. This article explains how that tension plays out and highlights three US Large-Cap Consumer Staples with Pricing Power screener stocks that appear particularly exposed to the latest news. The three...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-staples-stocks-pricing-201024147.html?.tsrc=rss",
-      "time": "2026-12-16T20:10:24+00:00",
+      "ticker": "PFE",
+      "title": "Pancreatic Cancer Precision Medicine Market Forecast to Grow from $712.47 Million (2025) to $2.88 Billion by 2034, Profiling AstraZeneca, Pfizer, Novartis & 5 Other Key Players",
+      "summary": "Genomic profiling, targeted therapies for KRAS, NRG1 and HER2 alterations, and liquid biopsy monitoring are expanding precision treatment options for a cancer with more than 510,000 new cases a year.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Pancreatic Cancer Precision Medicine Market Report by Therapeutic Approach, Diagnostic Technology, Countries and Companies Analysis 2026-2034\" has been added to ResearchAndMarkets.com's offering. Pancreatic Cancer Precision Medicine Market to Reach US$ 2.88",
+      "link": "https://finance.yahoo.com/healthcare/articles/pancreatic-cancer-precision-medicine-market-205700957.html?.tsrc=rss",
+      "time": "2026-12-16T20:57:00+00:00",
       "touches": [
-        "CL"
+        "PFE"
       ],
-      "tags": [],
+      "tags": [
+        "earnings",
+        "capital"
+      ],
       "new": true
     },
     {
-      "id": "rss:ecf9caeb-f8e6-3bb3-af02-322dbe503272",
+      "id": "rss:8ec39f5c-2a96-309f-960c-229b0e4e6fcc",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "T",
-      "title": "AST SpaceMobile and FirstNet\u00ae, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
-      "summary": "MIDLAND, Texas, December 16, 2026--AST SpaceMobile, Inc. (\"AST SpaceMobile\") (NASDAQ: ASTS), the company building the first and only space-based cellular broadband network accessible directly by everyday smartphones, designed for both commercial and government applications, and AT&T (NYSE: T) today announced a major milestone in public safety communications: handoffs of live voice calls and data between the terrestrial FirstNet\u00ae, Built with AT&T network and BlueBird satellite on unmodified, ever",
-      "link": "https://finance.yahoo.com/technology/articles/ast-spacemobile-firstnet-built-t-200000794.html?.tsrc=rss",
-      "time": "2026-12-16T20:00:00+00:00",
+      "title": "5 Best NYSE Stocks Under $25",
+      "summary": "A stock trading at a low share price is not necessarily a cheap stock. A company priced at $25 could be a multibillion-dollar entity with strong fundamentals. On the other hand, a stock trading at $2 might just be a single bad quarter away from a catastrophe. Yet, many investors have a strong appetite for [\u2026]",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-nyse-stocks-under-204037060.html?.tsrc=rss",
+      "time": "2026-12-16T20:40:37+00:00",
       "touches": [
         "T"
       ],
