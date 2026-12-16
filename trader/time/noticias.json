@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-16T21:35:00Z",
-  "items": [
-    {
-      "id": "rss:83855b45-0554-3df5-a853-c8de91b4d09f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Energy ETF holdings and concentration: XLE and VDE compared after the selloff",
-      "summary": "Investing.com -- The screen returned several genuine energy funds, and all of them are oversold after a sharp slide. Of the group, Energy Select Sector SPDR (XLE) and Vanguard Energy (VDE) stand out on cost, size, and momentum. Prices are as of Dec 16, 2026, 3:16 PM EST. The other figures are screener snapshots and may lag live prices.",
-      "link": "https://finance.yahoo.com/energy/articles/energy-etf-holdings-concentration-xle-210657119.html?.tsrc=rss",
-      "time": "2026-12-16T21:06:57+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-16T22:05:00Z",
+  "items": [],
   "atencao": []
 }
