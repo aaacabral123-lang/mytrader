@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-16T18:35:00Z",
-  "items": [
-    {
-      "id": "rss:ca5ebd76-128f-32d7-931f-614b0f23e229",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments",
-      "summary": "Mastercard (NYSE: MA) expanded its partnership with AppZen to roll out AI powered card spend intelligence across global commercial programs. The collaboration integrates AppZen's Card Audit tool into Mastercard's commercial payments offering to automate compliance checks and spend controls. The AI system is designed to flag potential fraud and policy breaches on corporate card transactions before reimbursement or settlement. The expanded Mastercard and AppZen card spend intelligence rollout...",
-      "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html?.tsrc=rss",
-      "time": "2026-12-16T18:11:26+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-16T19:05:00Z",
+  "items": [],
   "atencao": []
 }

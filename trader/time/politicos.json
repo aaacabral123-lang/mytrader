@@ -1,5 +1,42 @@
 {
-  "as_of": "2026-12-16T17:05:00Z",
-  "new": [],
+  "as_of": "2026-12-16T19:05:00Z",
+  "new": [
+    {
+      "doc_id": "20038054",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Timmons",
+      "first": "William R.",
+      "name": "Hon. William R. Timmons IV",
+      "district": "SC04",
+      "year": 2026,
+      "filed": "2026-12-15",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
+    },
+    {
+      "doc_id": "20038026",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Cisneros",
+      "first": "Gilbert",
+      "name": "Hon. Gilbert Cisneros",
+      "district": "CA31",
+      "year": 2026,
+      "filed": "2026-12-15",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+      "doc_id": "20037978",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Gottheimer",
+      "first": "Josh",
+      "name": "Hon. Josh Gottheimer",
+      "district": "NJ05",
+      "year": 2026,
+      "filed": "2026-12-15",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
+    }
+  ],
   "hits": []
 }
