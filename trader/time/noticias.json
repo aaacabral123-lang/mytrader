@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-16T00:35:00Z",
-  "items": [
-    {
-      "id": "rss:a47346dc-707b-3396-a7c6-6a6a86973c1a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones?",
-      "summary": "Quick Read SpaceX has more than 600 direct-to-cell satellites in orbit, compared with 12 operational BlueBird satellites for AST SpaceMobile. ASTS aims to reach approximately 45 satellites by mid-2027. ASTS is betting its larger satellites and partnerships with more than...",
-      "link": "https://finance.yahoo.com/technology/articles/spacex-more-satellites-ast-spacemobile-230006458.html?.tsrc=rss",
-      "time": "2026-12-15T23:00:06+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-16T01:05:00Z",
+  "items": [],
   "atencao": []
 }
