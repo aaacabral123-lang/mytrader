@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-16T14:05:00Z",
-  "items": [
-    {
-      "id": "rss:5b17aff5-1b5b-3703-b049-d43b25820a07",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Promise Bio Reports New Clinical Evidence for AI-Powered Protein Function Intelligence in Precision Medicine",
-      "summary": "Promise Bio, the company pioneering protein function intelligence for precision medicine, today announced results from three studies in kidney diseases and rheumatoid arthritis, conducted in collaboration with the University of Pittsburgh, Pfizer, and the University of Houston. In each one, proteoforms revealed what protein abundance alone missed.",
-      "link": "https://finance.yahoo.com/healthcare/articles/promise-bio-reports-clinical-evidence-133000239.html?.tsrc=rss",
-      "time": "2026-12-16T13:30:00+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-16T14:35:00Z",
+  "items": [],
   "atencao": []
 }
