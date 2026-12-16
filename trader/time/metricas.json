@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "companies": [
     {
       "ticker": "CL",
@@ -50,19 +50,19 @@
       "source": "SEC XBRL company facts"
     },
     {
-      "ticker": "PEP",
-      "name": "PEPSICO INC",
-      "cik": "0000077476",
-      "period_end": "2026-09-05",
-      "revenue_ttm": 98241000000,
-      "net_income_ttm": 10896000000,
-      "eps_ttm": 7.96,
-      "revenue_growth_yoy": 5.6,
-      "eps_growth_yoy": 17.4,
-      "net_income_growth_yoy": 17.1,
-      "gross_margin": 54.4,
-      "operating_margin": 16.9,
-      "net_margin": 12.1,
+      "ticker": "PFE",
+      "name": "PFIZER INC",
+      "cik": "0000078003",
+      "period_end": "2026-09-27",
+      "revenue_ttm": 63625000000,
+      "net_income_ttm": 4034000000,
+      "eps_ttm": 0.7,
+      "revenue_growth_yoy": -0.4,
+      "eps_growth_yoy": -9.7,
+      "net_income_growth_yoy": -8.4,
+      "gross_margin": 75.7,
+      "operating_margin": null,
+      "net_margin": 19.6,
       "source": "SEC XBRL company facts"
     },
     {
