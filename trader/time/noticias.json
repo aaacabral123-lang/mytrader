@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-16T12:35:00Z",
-  "items": [
-    {
-      "id": "rss:b90f0581-bc8e-3beb-a30b-f0df38021a3f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Colgate-Palmolive (CL) Stock Looks Below Fair Value After Raised Guidance",
-      "summary": "Colgate-Palmolive stock has delivered solid gains over the past few years, and with the business generating strong cash flow, the key issue now is whether the current share price aligns with the cash that can ultimately flow back to shareholders. Over the past 3 years the stock has returned about 30.0%. This puts more pressure on the question of whether the recent share-price level is fully supported by the cash it is expected to produce. Recent sales growth, margin improvement and higher...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/colgate-palmolive-cl-stock-looks-120956687.html?.tsrc=rss",
-      "time": "2026-12-16T12:09:56+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-16T13:05:00Z",
+  "items": [],
   "atencao": []
 }
