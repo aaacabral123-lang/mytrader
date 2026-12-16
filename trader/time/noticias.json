@@ -1,43 +1,5 @@
 {
-  "as_of": "2026-12-16T22:35:00Z",
-  "items": [
-    {
-      "id": "rss:e091f56a-cc4d-3c27-8f53-13d7fe6eb02c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Oracle\u2019s (ORCL) \u201cAI Gamble\u201d No Longer Needs a Home Run as Q2 Eases Funding Fears",
-      "summary": "Oracle\u2019s (ORCL) AI gamble no longer needs a home run to pay off, as its Q2 FY2027 results eased some of the biggest funding concerns. Perhaps that was the biggest lesson from its Q2 earnings report for skeptics like me. The stock is down nearly 45% this year, according to TipRanks market data, while the cost of protection against a potential default has more than doubled, according to The Capex Report dated December 14. However, with 38% revenue growth, Oracle confirmed it has sufficient funding",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-ai-gamble-no-223012844.html?.tsrc=rss",
-      "time": "2026-12-16T22:30:12+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "earnings",
-        "risk"
-      ],
-      "new": true
-    }
-  ],
-  "atencao": [
-    {
-      "id": "rss:e091f56a-cc4d-3c27-8f53-13d7fe6eb02c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Oracle\u2019s (ORCL) \u201cAI Gamble\u201d No Longer Needs a Home Run as Q2 Eases Funding Fears",
-      "summary": "Oracle\u2019s (ORCL) AI gamble no longer needs a home run to pay off, as its Q2 FY2027 results eased some of the biggest funding concerns. Perhaps that was the biggest lesson from its Q2 earnings report for skeptics like me. The stock is down nearly 45% this year, according to TipRanks market data, while the cost of protection against a potential default has more than doubled, according to The Capex Report dated December 14. However, with 38% revenue growth, Oracle confirmed it has sufficient funding",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-ai-gamble-no-223012844.html?.tsrc=rss",
-      "time": "2026-12-16T22:30:12+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "earnings",
-        "risk"
-      ],
-      "new": true
-    }
-  ]
+  "as_of": "2026-12-16T23:05:00Z",
+  "items": [],
+  "atencao": []
 }
