@@ -1,36 +1,5 @@
 {
-  "as_of": "2026-12-16T15:35:00Z",
-  "items": [
-    {
-      "id": "rss:305db23a-2fb4-3036-ab4c-9d4519b7bdde",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Former Diligent GM & CLO Nithya Das Joins GC AI as Chief Operating Officer",
-      "summary": "SAN FRANCISCO, December 16, 2026--GC AI announces former Diligent GM & CLO Nithya Das as COO as the legal intelligence platform passes $40M ARR and 2,200+ companies.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/former-diligent-gm-clo-nithya-150000158.html?.tsrc=rss",
-      "time": "2026-12-16T15:00:00+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:b6416eed-4b83-3185-90ee-cdccc27d4ea3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Can the world cut its reliance on Hormuz? Goldman sees major pipeline expansion",
-      "summary": "Investing.com -- Goldman Sachs expects oil pipeline capacity bypassing the Strait of Hormuz to cover 80% of pre-war Gulf export volumes by the end of 2028, as the energy shock steers investment toward new routes, reserves and electrification.",
-      "link": "https://finance.yahoo.com/energy/articles/world-cut-reliance-hormuz-goldman-091607163.html?.tsrc=rss",
-      "time": "2026-12-16T09:16:07+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-16T16:05:00Z",
+  "items": [],
   "atencao": []
 }
