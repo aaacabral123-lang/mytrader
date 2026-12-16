@@ -1,42 +1,5 @@
 {
-  "as_of": "2026-12-16T01:05:00Z",
-  "new": [
-    {
-      "doc_id": "20038041",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Yakym",
-      "first": "Rudy C.",
-      "name": "Hon. Rudy C. Yakym III",
-      "district": "IN02",
-      "year": 2026,
-      "filed": "2026-12-14",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf"
-    },
-    {
-      "doc_id": "20037982",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "DelBene",
-      "first": "Suzan K.",
-      "name": "Hon. Suzan K. DelBene",
-      "district": "WA01",
-      "year": 2026,
-      "filed": "2026-12-14",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf"
-    },
-    {
-      "doc_id": "20037936",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Jackson",
-      "first": "Jonathan",
-      "name": "Hon. Jonathan Jackson",
-      "district": "IL01",
-      "year": 2026,
-      "filed": "2026-12-14",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
-    }
-  ],
+  "as_of": "2026-12-16T03:05:00Z",
+  "new": [],
   "hits": []
 }
