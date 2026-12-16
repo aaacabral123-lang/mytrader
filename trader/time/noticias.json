@@ -1,5 +1,36 @@
 {
-  "as_of": "2026-12-16T20:05:00Z",
-  "items": [],
+  "as_of": "2026-12-16T20:35:00Z",
+  "items": [
+    {
+      "id": "rss:7184f14b-cae2-3376-9909-ed80b3ce812b",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "3 Consumer Staples Stocks With Pricing Power as Inflation Stays Sticky",
+      "summary": "Inflation is refusing to fade, with US CFOs signalling fresh price hikes and higher costs stretching well into 2027, and that keeps pricing power firmly in the spotlight for investors. Consumer staples stocks exposed to this trend could either protect profitability or test shoppers\u2019 patience. This article explains how that tension plays out and highlights three US Large-Cap Consumer Staples with Pricing Power screener stocks that appear particularly exposed to the latest news. The three...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-staples-stocks-pricing-201024147.html?.tsrc=rss",
+      "time": "2026-12-16T20:10:24+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:ecf9caeb-f8e6-3bb3-af02-322dbe503272",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AST SpaceMobile and FirstNet\u00ae, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
+      "summary": "MIDLAND, Texas, December 16, 2026--AST SpaceMobile, Inc. (\"AST SpaceMobile\") (NASDAQ: ASTS), the company building the first and only space-based cellular broadband network accessible directly by everyday smartphones, designed for both commercial and government applications, and AT&T (NYSE: T) today announced a major milestone in public safety communications: handoffs of live voice calls and data between the terrestrial FirstNet\u00ae, Built with AT&T network and BlueBird satellite on unmodified, ever",
+      "link": "https://finance.yahoo.com/technology/articles/ast-spacemobile-firstnet-built-t-200000794.html?.tsrc=rss",
+      "time": "2026-12-16T20:00:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
