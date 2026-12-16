@@ -1,35 +1,17 @@
 {
-  "as_of": "2026-12-16T21:05:00Z",
+  "as_of": "2026-12-16T21:35:00Z",
   "items": [
     {
-      "id": "rss:ce8bc973-2b25-3885-80c3-4106d0aeeed5",
+      "id": "rss:83855b45-0554-3df5-a853-c8de91b4d09f",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "PFE",
-      "title": "Pancreatic Cancer Precision Medicine Market Forecast to Grow from $712.47 Million (2025) to $2.88 Billion by 2034, Profiling AstraZeneca, Pfizer, Novartis & 5 Other Key Players",
-      "summary": "Genomic profiling, targeted therapies for KRAS, NRG1 and HER2 alterations, and liquid biopsy monitoring are expanding precision treatment options for a cancer with more than 510,000 new cases a year.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Pancreatic Cancer Precision Medicine Market Report by Therapeutic Approach, Diagnostic Technology, Countries and Companies Analysis 2026-2034\" has been added to ResearchAndMarkets.com's offering. Pancreatic Cancer Precision Medicine Market to Reach US$ 2.88",
-      "link": "https://finance.yahoo.com/healthcare/articles/pancreatic-cancer-precision-medicine-market-205700957.html?.tsrc=rss",
-      "time": "2026-12-16T20:57:00+00:00",
+      "ticker": "CL",
+      "title": "Energy ETF holdings and concentration: XLE and VDE compared after the selloff",
+      "summary": "Investing.com -- The screen returned several genuine energy funds, and all of them are oversold after a sharp slide. Of the group, Energy Select Sector SPDR (XLE) and Vanguard Energy (VDE) stand out on cost, size, and momentum. Prices are as of Dec 16, 2026, 3:16 PM EST. The other figures are screener snapshots and may lag live prices.",
+      "link": "https://finance.yahoo.com/energy/articles/energy-etf-holdings-concentration-xle-210657119.html?.tsrc=rss",
+      "time": "2026-12-16T21:06:57+00:00",
       "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "earnings",
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:8ec39f5c-2a96-309f-960c-229b0e4e6fcc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "5 Best NYSE Stocks Under $25",
-      "summary": "A stock trading at a low share price is not necessarily a cheap stock. A company priced at $25 could be a multibillion-dollar entity with strong fundamentals. On the other hand, a stock trading at $2 might just be a single bad quarter away from a catastrophe. Yet, many investors have a strong appetite for [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-nyse-stocks-under-204037060.html?.tsrc=rss",
-      "time": "2026-12-16T20:40:37+00:00",
-      "touches": [
-        "T"
+        "CL"
       ],
       "tags": [],
       "new": true
