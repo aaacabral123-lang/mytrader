@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-17T14:35:00Z",
-  "items": [],
+  "as_of": "2026-12-17T15:05:00Z",
+  "items": [
+    {
+      "id": "rss:34333e3b-f667-3c57-8b50-d5bb0e857d81",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CSX",
+      "title": "Is Cathay Pacific Airways (CPCAY) Stock Outpacing Its Transportation Peers This Year?",
+      "summary": "Here is how Cathay Pacific Airways Ltd. (CPCAY) and CSX (CSX) have performed compared to their sector so far this year.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathay-pacific-airways-cpcay-stock-134004585.html?.tsrc=rss",
+      "time": "2026-12-17T13:40:04+00:00",
+      "touches": [
+        "CSX"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
