@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-17T18:05:00Z",
-  "items": [],
+  "as_of": "2026-12-17T18:35:00Z",
+  "items": [
+    {
+      "id": "rss:597dc2c3-f1ac-3821-9388-1253ea25f408",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AST SpaceMobile (ASTS) Achieves FirstNet Satellite To Terrestrial Handoffs",
+      "summary": "AST SpaceMobile (NasdaqGS:ASTS) reported live satellite-to-terrestrial voice and data handoffs for the FirstNet public safety network using standard smartphones. The tests used the firm's BlueBird satellites to maintain active calls and data sessions while shifting between space and AT&T's terrestrial FirstNet coverage. The FirstNet integration targets continuous connectivity for first responders in areas where traditional cell towers are unavailable or disrupted. The successful FirstNet...",
+      "link": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-achieves-firstnet-180734152.html?.tsrc=rss",
+      "time": "2026-12-17T18:07:34+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
