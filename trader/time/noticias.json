@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-17T15:35:00Z",
-  "items": [
-    {
-      "id": "rss:baa6177e-bf08-3745-896c-85ea9d687336",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Does Pfizer (PFE) Have A Bigger Prostate Cancer Opportunity In Europe Now?",
-      "summary": "Pfizer (NYSE:PFE) received expanded European Commission approval for TALZENNA plus XTANDI in metastatic hormone-sensitive prostate cancer. The decision is based on Phase 3 TALAPRO-3 data that showed a substantial reduction in risk of progression or death. The updated EU label covers adult patients with homologous recombination repair gene-mutated metastatic hormone-sensitive prostate cancer. This TALZENNA plus XTANDI approval expansion into earlier metastatic disease lines is set against...",
-      "link": "https://finance.yahoo.com/healthcare/articles/does-pfizer-pfe-bigger-prostate-151331366.html?.tsrc=rss",
-      "time": "2026-12-17T15:13:31+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1c642e5e-4c22-3c0c-9410-9aaf5461aef2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Pfizer Invites Public to View and Listen to Webcast of February 2 Conference Call with Analysts",
-      "summary": "NEW YORK, December 17, 2026--Pfizer Inc. (NYSE: PFE) invites investors and the general public to view and listen to a webcast of a conference call with investment analysts at 10:00 a.m. EST on Tuesday, February 2, 2027. The purpose of the call is to provide an update on Pfizer\u2019s results, as reflected in the company\u2019s Fourth Quarter and Full Year 2026 Performance Report, to be issued that morning.",
-      "link": "https://finance.yahoo.com/healthcare/articles/pfizer-invites-public-view-listen-150000690.html?.tsrc=rss",
-      "time": "2026-12-17T15:00:00+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-17T16:05:00Z",
+  "items": [],
   "atencao": []
 }
