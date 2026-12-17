@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-17T22:05:00Z",
-  "items": [
-    {
-      "id": "rss:3fe18ad6-b32e-35a8-b785-095128edef33",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
-      "summary": "Today's Research Daily features new research reports on 16 major stocks, including Thermo Fisher Scientific Inc. (TMO), Linde plc (LIN) and GE Vernova Inc. (GEV) as well as two micro-cap stocks, Franklin Street Properties Corp. (FSP) and CVD Equipment Corporation (CVV).",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html?.tsrc=rss",
-      "time": "2026-12-17T20:37:00+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-17T22:35:00Z",
+  "items": [],
   "atencao": []
 }
