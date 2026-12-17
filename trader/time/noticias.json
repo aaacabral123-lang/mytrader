@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-17T12:05:00Z",
-  "items": [
-    {
-      "id": "rss:5d380c87-5d08-4885-b7e8-95f82b4b908c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
-      "summary": "Apple is not a perfect stock, despite current views to the contrary.",
-      "link": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html?.tsrc=rss",
-      "time": "2026-12-17T11:57:26+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-17T12:35:00Z",
+  "items": [],
   "atencao": []
 }
