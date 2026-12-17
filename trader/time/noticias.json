@@ -1,5 +1,36 @@
 {
-  "as_of": "2026-12-17T16:05:00Z",
-  "items": [],
+  "as_of": "2026-12-17T16:35:00Z",
+  "items": [
+    {
+      "id": "rss:78317570-8788-3d1d-b95f-92efab735590",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PFE",
+      "title": "Pfizer Down 9% After Issuing Dull 2027 Outlook: How to Play the Stock",
+      "summary": "Pfizer slides 8.8% after its weak 2027 outlook stokes patent-cliff fears. Can new drugs, pipeline advances and cost cuts support a recovery?",
+      "link": "https://finance.yahoo.com/healthcare/articles/pfizer-down-9-issuing-dull-151000144.html?.tsrc=rss",
+      "time": "2026-12-17T15:10:00+00:00",
+      "touches": [
+        "PFE"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:5edf50d4-4136-34e3-8ddb-0a6ecf30a6fc",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "5 Low-Leverage Stocks to Bet on as Tech-Led Rally Boosts Wall Street",
+      "summary": "A tech-led relief rally lifted Wall Street, but high yields persist. Protect your portfolio with these five low-leverage stocks built for stability.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-low-leverage-stocks-bet-150800380.html?.tsrc=rss",
+      "time": "2026-12-17T15:08:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
