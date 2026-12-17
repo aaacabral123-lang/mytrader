@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-17T10:35:00Z",
-  "items": [
-    {
-      "id": "rss:f97bbf5a-ba3b-369a-a64c-fae650c7c0b5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CSX",
-      "title": "The Zacks Analyst Blog Highlights CSX, Union Pacific and Canadian National Railway",
-      "summary": "CSX, UNP and CNI offer potential as pricing discipline, freight growth and operational efficiency shape railroad prospects in 2027.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-csx-092000365.html?.tsrc=rss",
-      "time": "2026-12-17T09:20:00+00:00",
-      "touches": [
-        "CSX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-17T11:05:00Z",
+  "items": [],
   "atencao": []
 }
