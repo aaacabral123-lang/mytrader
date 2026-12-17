@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-17T01:05:00Z",
-  "items": [
-    {
-      "id": "rss:873125e3-18cd-36bb-b437-e4d16f046ff6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CL",
-      "title": "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw",
-      "summary": "Investing.com-- Oil prices extended gains in Asian trading on Thursday as escalating Iranian attacks on merchant shipping in the Middle East heightened supply disruption concerns, while an unexpected draw in U.S. crude inventories provided additional support.",
-      "link": "https://finance.yahoo.com/energy/articles/oil-extends-climb-iran-shipping-005148662.html?.tsrc=rss",
-      "time": "2026-12-17T00:51:48+00:00",
-      "touches": [
-        "CL"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-17T01:35:00Z",
+  "items": [],
   "atencao": []
 }
