@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-17T17:05:00Z",
+  "as_of": "2026-12-17T17:35:00Z",
   "items": [
     {
-      "id": "rss:365944a1-148e-3ade-bef3-c6f60be09698",
+      "id": "rss:8cba1489-0967-3512-9ea6-6237410671ce",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "T",
-      "title": "Can AT&T's Open RAN Milestone Boost Its Wireless Network Performance?",
-      "summary": "T achieves its 70% Open RAN traffic milestone, accelerating network modernization as wireless data demand surges and AI and 6G opportunities emerge.",
-      "link": "https://finance.yahoo.com/technology/articles/ts-open-ran-milestone-boost-152700768.html?.tsrc=rss",
-      "time": "2026-12-17T15:27:00+00:00",
+      "ticker": "MA",
+      "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+      "summary": "V's stronger cross-border volume growth, higher adjusted operating margin and lower valuation give it a slight edge over MA heading into 2027.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html?.tsrc=rss",
+      "time": "2026-12-17T16:15:00+00:00",
       "touches": [
-        "T"
+        "MA"
       ],
       "tags": [],
       "new": true
