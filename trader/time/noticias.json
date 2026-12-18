@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-18T16:05:00Z",
-  "items": [
-    {
-      "id": "rss:425469f6-56fd-3c1d-95c0-fd657b03b7e5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Why Novo\u2019s Next-Generation Weight-Loss Drug Isn\u2019t the Hail Mary It Needs",
-      "summary": "Novo Nordisk\u2019s Glemway secures FDA approval, though muted sales forecasts and clinical limitations suggest it is more of a defensive stopgap than a knockout blow against Eli Lilly.",
-      "link": "https://finance.yahoo.com/m/425469f6-56fd-3c1d-95c0-fd657b03b7e5/why-novo%E2%80%99s-next-generation.html?.tsrc=rss",
-      "time": "2026-12-18T14:16:00+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-18T16:35:00Z",
+  "items": [],
   "atencao": []
 }
