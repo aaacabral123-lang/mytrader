@@ -1,21 +1,19 @@
 {
-  "as_of": "2026-12-18T21:05:00Z",
+  "as_of": "2026-12-18T21:35:00Z",
   "items": [
     {
-      "id": "rss:d5f5e3bc-9b1d-3f7d-9965-bf25ee6a476f",
+      "id": "rss:0973d834-abfa-387f-9bee-d3cca30e9dd6",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MA",
-      "title": "Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments",
-      "summary": "Dow Jones titan Visa is in a flat base with an entry at 442.23 after an earnings beat. Visa stock has an ideal Composite Rating of 99.",
-      "link": "https://finance.yahoo.com/m/d5f5e3bc-9b1d-3f7d-9965-bf25ee6a476f/visa-powers-higher-after.html?.tsrc=rss",
-      "time": "2026-12-18T20:49:22+00:00",
+      "ticker": "PFE",
+      "title": "Sector Update: Healthcare Stocks Rise Late Afternoon",
+      "summary": "Healthcare stocks rose late Friday afternoon with the NYSE Healthcare Index edging up 0.1% and the S",
+      "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-rise-afternoon-205544382.html?.tsrc=rss",
+      "time": "2026-12-18T20:55:44+00:00",
       "touches": [
-        "MA"
+        "PFE"
       ],
-      "tags": [
-        "earnings"
-      ],
+      "tags": [],
       "new": true
     }
   ],
