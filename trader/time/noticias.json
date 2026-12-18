@@ -1,5 +1,43 @@
 {
-  "as_of": "2026-12-18T18:35:00Z",
-  "items": [],
-  "atencao": []
+  "as_of": "2026-12-18T19:05:00Z",
+  "items": [
+    {
+      "id": "rss:1a49facc-bbd0-3972-8192-86bc2768b344",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Update: AT&T to Pay $15 Million to Settle FCC Data Breach Probe",
+      "summary": "(Updates with AT&T's reply in the fifth and sixth paragraphs.) AT&T (T) agreed to pay $15 million",
+      "link": "https://finance.yahoo.com/technology/ai/articles/t-pay-15-million-settle-184918716.html?.tsrc=rss",
+      "time": "2026-12-18T18:49:18+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "legal",
+        "risk"
+      ],
+      "new": true
+    }
+  ],
+  "atencao": [
+    {
+      "id": "rss:1a49facc-bbd0-3972-8192-86bc2768b344",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Update: AT&T to Pay $15 Million to Settle FCC Data Breach Probe",
+      "summary": "(Updates with AT&T's reply in the fifth and sixth paragraphs.) AT&T (T) agreed to pay $15 million",
+      "link": "https://finance.yahoo.com/technology/ai/articles/t-pay-15-million-settle-184918716.html?.tsrc=rss",
+      "time": "2026-12-18T18:49:18+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "legal",
+        "risk"
+      ],
+      "new": true
+    }
+  ]
 }
