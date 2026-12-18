@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-18T21:35:00Z",
-  "items": [
-    {
-      "id": "rss:0973d834-abfa-387f-9bee-d3cca30e9dd6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Sector Update: Healthcare Stocks Rise Late Afternoon",
-      "summary": "Healthcare stocks rose late Friday afternoon with the NYSE Healthcare Index edging up 0.1% and the S",
-      "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-rise-afternoon-205544382.html?.tsrc=rss",
-      "time": "2026-12-18T20:55:44+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-18T22:05:00Z",
+  "items": [],
   "atencao": []
 }
