@@ -7,6 +7,8 @@ on:
     # clock. These cron entries only restart the chain if it breaks; one that fires while a shift
     # runs just waits in the queue (only one shift ever runs at a time).
     - cron: "20 13 * * 1-5"
+    # GitHub dropped every weekday entry on Mon 2026-12-14; weekend ones restart a chain that broke on Saturday
+    - cron: "35 15 * * 0,6"
     - cron: "50 14 * * 1-5"
     - cron: "50 16 * * 1-5"
     - cron: "50 19 * * 1-5"
