@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-18T19:35:00Z",
-  "items": [
-    {
-      "id": "rss:74817a68-11d8-3c8d-ae1d-944ddcac6bb4",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Pfizer-backed oncology firm Artios Pharma files for U.S. IPO under symbol DDR",
-      "summary": "Investing.com -- Artios Pharma Holdings plc has filed for a U.S. initial public offering, positioning the Pfizer-backed oncology biotech to potentially become one of the earliest listings of 2027. The Cambridge, U.K.-based company intends to list its ordinary shares on the Nasdaq Global Market under the ticker symbol \u201cDDR,\u201d according to a registration statement filed Friday with the U.S. Securities and Exchange Commission.",
-      "link": "https://finance.yahoo.com/healthcare/articles/pfizer-backed-oncology-firm-artios-191332492.html?.tsrc=rss",
-      "time": "2026-12-18T19:13:32+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-18T20:05:00Z",
+  "items": [],
   "atencao": []
 }

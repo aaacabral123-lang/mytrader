@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-18T19:35:19Z",
+  "as_of": "2026-12-18T20:05:22Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4588.89,
+  "total": 4599.05,
   "invested": 0,
   "cash": 0.0,
-  "change": -411.11,
-  "change_pct": -8.22,
+  "change": -400.95,
+  "change_pct": -8.02,
   "positions": [],
   "targets": [
     {
@@ -26,9 +26,9 @@
   "pares": {
     "start": 4627.69,
     "cash": 53.25,
-    "value": 4588.89,
-    "change": -38.8,
-    "change_pct": -0.84,
+    "value": 4599.05,
+    "change": -28.64,
+    "change_pct": -0.62,
     "positions": [
       {
         "symbol": "CL",
@@ -45,10 +45,10 @@
         "symbol": "CSX",
         "qty": 18.947162022,
         "avg": 48.45,
-        "price": 48.1,
-        "value": 911.36,
-        "pl": -6.63,
-        "pl_pct": -0.72,
+        "price": 48.135,
+        "value": 912.02,
+        "pl": -5.97,
+        "pl_pct": -0.65,
         "since": "2026-12-11",
         "pair": "UNP/CSX"
       },
@@ -56,10 +56,10 @@
         "symbol": "MA",
         "qty": 1.354490968,
         "avg": 677.738,
-        "price": 656.31,
-        "value": 888.97,
-        "pl": -29.02,
-        "pl_pct": -3.16,
+        "price": 656.08,
+        "value": 888.65,
+        "pl": -29.34,
+        "pl_pct": -3.2,
         "since": "2026-12-09",
         "pair": "V/MA"
       },
@@ -67,10 +67,10 @@
         "symbol": "PFE",
         "qty": 34.148607975,
         "avg": 26.589371,
-        "price": 25.89,
-        "value": 884.11,
-        "pl": -23.88,
-        "pl_pct": -2.63,
+        "price": 25.915,
+        "value": 884.96,
+        "pl": -23.03,
+        "pl_pct": -2.54,
         "since": "2026-12-15",
         "pair": "PFE/MRK"
       },
@@ -78,10 +78,10 @@
         "symbol": "T",
         "qty": 40.814993423,
         "avg": 22.81,
-        "price": 23.185,
-        "value": 946.3,
-        "pl": 15.31,
-        "pl_pct": 1.64,
+        "price": 23.405,
+        "value": 955.27,
+        "pl": 24.28,
+        "pl_pct": 2.61,
         "since": "2026-12-08",
         "pair": "T/VZ"
       }
@@ -90,8 +90,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4706.74,
-    "change_pct": -5.87
+    "value": 4712.93,
+    "change_pct": -5.74
   },
   "long_term": false,
   "regime": {
@@ -2703,6 +2703,11 @@
       "t": "2026-12-18T19:35:19Z",
       "v": 4588.89,
       "b": 4706.74
+    },
+    {
+      "t": "2026-12-18T20:05:22Z",
+      "v": 4599.05,
+      "b": 4712.93
     }
   ],
   "report": "trader/relatorios/2026-12-18.md",
