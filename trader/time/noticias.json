@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-18T14:05:00Z",
-  "items": [],
+  "as_of": "2026-12-18T14:35:00Z",
+  "items": [
+    {
+      "id": "rss:771b29b8-f76e-3a02-ad32-082dfc18af80",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Digitunity and AT&T Expand Computer Ownership and Digital Skills Through Multi-State Initiative",
+      "summary": "NORTH CONWAY, NH / ACCESS Newswire / December 18, 2026 / and AT&T are pleased to announce the conclusion of a successful collaboration that strengthened digital navigator services, expanded computer ownership and connected 12,626 residents to digital skills training, computers and resources. is a national nonprofit organization with a mission to make computer ownership possible for everyone.",
+      "link": "https://finance.yahoo.com/technology/articles/digitunity-t-expand-computer-ownership-140000888.html?.tsrc=rss",
+      "time": "2026-12-18T14:00:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
