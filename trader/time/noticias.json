@@ -1,5 +1,36 @@
 {
-  "as_of": "2026-12-18T15:05:00Z",
-  "items": [],
+  "as_of": "2026-12-18T15:35:00Z",
+  "items": [
+    {
+      "id": "rss:92f50295-7607-3052-8a8c-d3f552dfff72",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Verizon Rides on AI Infrastructure Growth: Can Momentum Sustain?",
+      "summary": "VZ has secured about $4 billion in AI-related contracts, but can its fiber network turn rising connectivity demand into meaningful financial gains?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/verizon-rides-ai-infrastructure-growth-140900370.html?.tsrc=rss",
+      "time": "2026-12-18T14:09:00+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:46a122e2-9ff6-3214-aa7d-b75574364c85",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CSX",
+      "title": "Best Momentum Stocks to Buy for December 18th",
+      "summary": "XPO, SMC and CSX made it to the Zacks Rank #1 (Strong Buy) momentum stocks list on December 18, 2026.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stocks-buy-december-140000453.html?.tsrc=rss",
+      "time": "2026-12-18T14:00:00+00:00",
+      "touches": [
+        "CSX"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }

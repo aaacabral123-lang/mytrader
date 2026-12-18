@@ -1,5 +1,30 @@
 {
-  "as_of": "2026-12-18T13:35:00Z",
-  "new": [],
+  "as_of": "2026-12-18T15:35:00Z",
+  "new": [
+    {
+      "doc_id": "20038047",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Kean",
+      "first": "Thomas H.",
+      "name": "Hon. Thomas H. Kean Jr",
+      "district": "NJ07",
+      "year": 2026,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "doc_id": "20038013",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Cohen",
+      "first": "Steve",
+      "name": "Hon. Steve Cohen",
+      "district": "TN09",
+      "year": 2026,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+    }
+  ],
   "hits": []
 }
