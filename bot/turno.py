@@ -28,8 +28,15 @@ def clock():
     req = urllib.request.Request(TRADE_URL + "/v2/clock", headers={
         "APCA-API-KEY-ID": " ".join(os.environ.get("ALPACA_API_KEY", "").split()),
         "APCA-API-SECRET-KEY": " ".join(os.environ.get("ALPACA_SECRET_KEY", "").split())})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except Exception as e:  # a network blip must not end the shift (and with it the chain)
+            if attempt == 2:
+                raise
+            print("relógio da Alpaca não respondeu (%s); tento de novo" % e)
+            time.sleep(20 * (attempt + 1))
 
 
 def ts(s):
@@ -101,9 +108,23 @@ def main(argv=None):
         save(not a.no_push)
         return 0
     deadline = time.monotonic() + a.max_minutes * 60
+    try:
+        return shift(a, robot_args, deadline)
+    finally:
+        # even when this shift dies, the next one is queued: the cron backup misses whole days
+        if a.chain:
+            dispatch_next()
+
+
+def shift(a, robot_args, deadline):
     ran_today = False
     while time.monotonic() < deadline:
-        c = clock()
+        try:
+            c = clock()
+        except Exception as e:
+            print("sem relógio da Alpaca (%s); espero 5 minutos" % e)
+            time.sleep(min(300, max(deadline - time.monotonic(), 0)))
+            continue
         now = ts(c["timestamp"])
         if c["is_open"] or a.chain:
             # the team works around the clock; the gestor inside it only trades while the market is open
@@ -124,9 +145,7 @@ def main(argv=None):
                 time.sleep(max(deadline - time.monotonic(), 0))
             break
         time.sleep(max(wait, 5))
-    if a.chain:
-        dispatch_next()
-    else:
+    if not a.chain:
         print("fim do tempo deste turno; o próximo turno agendado continua")
     return 0
 
