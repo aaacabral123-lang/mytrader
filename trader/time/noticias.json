@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-19T03:35:00Z",
-  "items": [],
+  "as_of": "2026-12-19T04:05:00Z",
+  "items": [
+    {
+      "id": "rss:d3a92b77-85fb-33a8-baf1-a77c195dcf1f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PFE",
+      "title": "Novavax (NVAX) Stock May Be Fully Priced Despite Its 96% Fall",
+      "summary": "Novavax has had a turbulent ride over the past few years, and the question now is whether the current US$7.19 share price can be explained by the sales the business is generating. After such a bruising long term return profile, investors are increasingly focused on what the revenue line alone can justify. Over the past 5 years the stock has fallen 95.9%, which puts the spotlight squarely on whether today's valuation can be anchored to its sales base. Pfizer's move to expand its license for...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/novavax-nvax-stock-may-fully-032047799.html?.tsrc=rss",
+      "time": "2026-12-19T03:20:47+00:00",
+      "touches": [
+        "PFE"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
