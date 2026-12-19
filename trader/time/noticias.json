@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-19T09:05:00Z",
-  "items": [],
+  "as_of": "2026-12-19T09:35:00Z",
+  "items": [
+    {
+      "id": "rss:b67e06a2-fbd3-3e1a-8e56-2502c2f20e9f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Is AT&T (T) Still Cheap As FCC Settlement And FirstNet Progress Refocus Valuation?",
+      "summary": "AT&T (T) is back in focus after a settlement with the FCC over a large customer data exposure, fresh progress on satellite supported FirstNet connectivity, and a reaffirmed dividend framework. Recent headlines appear to be feeding into renewed interest in AT&T, with the 1 day share price return of 3.78% and 7 day share price return of 4.84% lifting the stock to US$23.62, even though the 90 day share price return is down 7.01% and the year to date share price return is down 3.83%. Scan beyond...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-still-cheap-fcc-090848807.html?.tsrc=rss",
+      "time": "2026-12-19T09:08:48+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
