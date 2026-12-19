@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-19T16:35:00Z",
-  "items": [],
+  "as_of": "2026-12-19T17:35:00Z",
+  "items": [
+    {
+      "id": "rss:8fcb05e0-039d-33e0-ac01-762ddf3fe49a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CL",
+      "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+      "summary": "Investing.com -- Iraq\u2019s cabinet has approved preliminary terms for Chevron to develop the West Qurna 2 and Nasiriyah oilfields and for Exxon Mobil to develop Majnoon, under profit-sharing contracts that would link the U.S. majors\u2019 earnings to crude prices, Bloomberg News reported on Saturday.",
+      "link": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-chevron-exxon-163242474.html?.tsrc=rss",
+      "time": "2026-12-19T16:32:42+00:00",
+      "touches": [
+        "CL"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
