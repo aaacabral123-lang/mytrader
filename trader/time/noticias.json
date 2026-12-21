@@ -1,5 +1,38 @@
 {
-  "as_of": "2026-12-21T16:35:00Z",
-  "items": [],
+  "as_of": "2026-12-21T17:05:00Z",
+  "items": [
+    {
+      "id": "rss:118cbb35-1400-31d3-a12b-838b2ad3e364",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "Glass Closes Strongest Year in Company History, Surpassing $21 Million in Annual Public Transactions",
+      "summary": "The Silicon Valley government commerce and payments technology company reports 88% year-over-year GMV growth in G-Commerce, expands its federal government presence, and advances strategic initiatives with Amazon Business and Mastercard. SAN FRANCISCO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Glass, the Silicon Valley government commerce and payments technology company transforming how governments buy, pay, and move public dollars at scale, today announced the strongest year in its nine-year history, ac",
+      "link": "https://finance.yahoo.com/small-business/articles/glass-closes-strongest-company-history-165000316.html?.tsrc=rss",
+      "time": "2026-12-21T16:50:00+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:15eb2825-8834-44f9-8633-e9ec5ad0bb82",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
+      "summary": "AST SpaceMobile is partnering with AT&T, Verizon, and T-Mobile to bring satellite service to more rural areas.",
+      "link": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html?.tsrc=rss",
+      "time": "2026-12-21T16:36:24+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
