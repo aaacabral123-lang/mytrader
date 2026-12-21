@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-21T13:35:00Z",
+  "as_of": "2026-12-21T14:05:00Z",
   "items": [
     {
-      "id": "rss:c42bfd23-e251-3d49-80bd-dde4d51294f7",
+      "id": "rss:f76c652c-a48e-3861-87e9-c0b43f6487d0",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "MA",
-      "title": "Visa vs. Mastercard dividends: which stock is the better compounder",
-      "summary": "Investing.com -- Mastercard Inc (MA) edges Visa Inc (V) today. Mastercard combines faster historical growth, a lower P/E, stronger free-cash-flow momentum, and less Fair Value downside. Visa remains the steadier balance-sheet choice.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-dividends-stock-132003735.html?.tsrc=rss",
-      "time": "2026-12-21T13:20:03+00:00",
+      "ticker": "T",
+      "title": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-Device Satellite Partner to Help End Dead Zones",
+      "summary": "Satellite service delivered by the JV members and powered by AST SpaceMobile will complement terrestrial networks, use carrier spectrum, and work with existing devicesKey Takeaways: The joint venture (JV) formed by AT&T, T-Mobile, and Verizon has agreed in principle to a new partnership with AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner to deliver connectivity to mobile devices in areas where traditional cell service is limited or unavailable.AST SpaceMobile\u2019s t",
+      "link": "https://finance.yahoo.com/technology/articles/t-t-mobile-verizon-joint-140000400.html?.tsrc=rss",
+      "time": "2026-12-21T14:00:00+00:00",
       "touches": [
-        "MA"
+        "T"
       ],
       "tags": [],
       "new": true
