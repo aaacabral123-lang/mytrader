@@ -1,36 +1,36 @@
 {
-  "as_of": "2026-12-21T17:05:00Z",
+  "as_of": "2026-12-21T17:35:00Z",
   "items": [
     {
-      "id": "rss:118cbb35-1400-31d3-a12b-838b2ad3e364",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Glass Closes Strongest Year in Company History, Surpassing $21 Million in Annual Public Transactions",
-      "summary": "The Silicon Valley government commerce and payments technology company reports 88% year-over-year GMV growth in G-Commerce, expands its federal government presence, and advances strategic initiatives with Amazon Business and Mastercard. SAN FRANCISCO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Glass, the Silicon Valley government commerce and payments technology company transforming how governments buy, pay, and move public dollars at scale, today announced the strongest year in its nine-year history, ac",
-      "link": "https://finance.yahoo.com/small-business/articles/glass-closes-strongest-company-history-165000316.html?.tsrc=rss",
-      "time": "2026-12-21T16:50:00+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:15eb2825-8834-44f9-8633-e9ec5ad0bb82",
+      "id": "rss:8046a864-54b6-300d-af87-321c546db9d7",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "T",
-      "title": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
-      "summary": "AST SpaceMobile is partnering with AT&T, Verizon, and T-Mobile to bring satellite service to more rural areas.",
-      "link": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html?.tsrc=rss",
-      "time": "2026-12-21T16:36:24+00:00",
+      "title": "KDC lands $3B-plus financing for AT&T\u2019s Plano HQ",
+      "summary": "AT&T's John Stankey and Plano Mayor John Muns with a rendering of AT&T\u2019s new global headquarters project in Plano (AT&T, LinkedIn)Developer KDC, who is building AT&T\u2019s new global headquarters project in Plano, is set to utilize $3 billion-plus in private debt to finance the buildout. With the financing and the structure of the deal, KDC positioned itself as the landlord of one of the Dallas area\u2019s largest corporate campuses for nearly three decades. Collin County property records indicate that a",
+      "link": "https://finance.yahoo.com/real-estate/articles/kdc-lands-3b-plus-financing-172054479.html?.tsrc=rss",
+      "time": "2026-12-21T17:20:54+00:00",
       "touches": [
         "T"
       ],
       "tags": [
         "deal"
       ],
+      "new": true
+    },
+    {
+      "id": "rss:89cf2d42-e753-3ffa-94b3-6b4e7d5d6075",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CSX",
+      "title": "CSX Strengthens Railroad Safety With 24/7 Operations Support Desk",
+      "summary": "CSX launches a 24/7 safety support desk, giving train crews access to experienced specialists and speeding up incident reviews.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/csx-strengthens-railroad-safety-24-155400685.html?.tsrc=rss",
+      "time": "2026-12-21T15:54:00+00:00",
+      "touches": [
+        "CSX"
+      ],
+      "tags": [],
       "new": true
     }
   ],
