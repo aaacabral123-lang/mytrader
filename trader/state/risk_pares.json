@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "PFE",
-      "side": "buy",
-      "amount": "$908",
-      "value_usd": 908.0,
-      "fingerprint": "3e26c3ecacfafb7c",
+      "symbol": "CL",
+      "side": "sell",
+      "amount": "9.49523713 shares",
+      "value_usd": 901.67,
+      "fingerprint": "7650f8a6a2b5e7bd",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 53.24,
-  "prices_as_of": "2026-12-15T20:05:26Z",
-  "checked_at": "2026-12-15T20:05:26",
+  "cash_after": 954.92,
+  "prices_as_of": "2026-12-21T14:35:05Z",
+  "checked_at": "2026-12-21T14:35:08",
   "orders_file": "trader/pares/orders.json"
 }

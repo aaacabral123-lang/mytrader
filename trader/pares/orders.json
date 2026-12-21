@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "PFE",
-      "side": "buy",
-      "notional": "908",
+      "symbol": "CL",
+      "side": "sell",
+      "qty": "9.49523713",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, entrada: PFE ficou para tr\u00e1s de MRK (z -2.59, correla\u00e7\u00e3o 0.67)"
+      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
     }
   ]
 }
