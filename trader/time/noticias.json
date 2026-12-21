@@ -1,36 +1,5 @@
 {
-  "as_of": "2026-12-21T15:35:00Z",
-  "items": [
-    {
-      "id": "rss:0f39ba9f-99d6-3faa-825f-1ddc5f1dc1be",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers\u2019 data",
-      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-      "link": "https://finance.yahoo.com/technology/articles/us-states-secure-59m-t-145640598.html?.tsrc=rss",
-      "time": "2026-12-21T14:56:40+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:844db5fd-0bec-3b39-a7b3-1230c7c28520",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Can Verizon's Latest Public-Sector Tie-Up Drive Connectivity Growth?",
-      "summary": "VZ expands its public-sector connectivity offerings through a school district partnership aimed at improving indoor coverage and emergency communications.",
-      "link": "https://finance.yahoo.com/technology/articles/verizons-latest-public-sector-tie-141900616.html?.tsrc=rss",
-      "time": "2026-12-21T14:19:00+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-21T16:05:00Z",
+  "items": [],
   "atencao": []
 }
