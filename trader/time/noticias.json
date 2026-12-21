@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-21T18:35:00Z",
-  "items": [
-    {
-      "id": "rss:3ec06afa-9d3b-306e-9d50-1e1a462ca21c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "AST SpaceMobile (ASTS) Becomes First Partner In New US Satellite Mobile JV",
-      "summary": "AST SpaceMobile (NasdaqGS:ASTS) has been selected as the first satellite partner in a new joint venture between AT&T, T-Mobile, and Verizon to deliver direct-to-device connectivity across the U.S. The three carriers plan to use their existing licensed spectrum with AST SpaceMobile\u2019s satellite network so compatible smartphones can connect without new hardware. The joint venture targets coverage of current mobile dead zones across the U.S. through satellite links that integrate into...",
-      "link": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-becomes-first-181149796.html?.tsrc=rss",
-      "time": "2026-12-21T18:11:49+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:bf68e112-d666-3b12-8f50-8fac3619ad8c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "Why Verizon\u2019s Risks Could Look Smaller Inside 3 ETFs",
-      "summary": "If you like Verizon Communications and its role in your phone bill, it can still feel uncomfortable to own only that stock. Simply Wall St flags that Verizon has a high level of debt, so putting all your capital into that single business concentrates that specific balance sheet risk in your portfolio. Holding Verizon inside a fund that owns many companies spreads out how much that risk can move your overall results, and also limits how much Verizon alone can lift them. Right now the company...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-verizon-risks-could-look-181148436.html?.tsrc=rss",
-      "time": "2026-12-21T18:11:48+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-21T19:05:00Z",
+  "items": [],
   "atencao": []
 }
