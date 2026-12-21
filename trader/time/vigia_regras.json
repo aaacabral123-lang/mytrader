@@ -23,6 +23,12 @@
       "symbol": "T",
       "type": "pct_move",
       "pct": 5
+    },
+    {
+      "id": "vigia-YUM",
+      "symbol": "YUM",
+      "type": "pct_move",
+      "pct": 5
     }
   ]
 }
