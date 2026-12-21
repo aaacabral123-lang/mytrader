@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-21T17:35:00Z",
-  "items": [
-    {
-      "id": "rss:8046a864-54b6-300d-af87-321c546db9d7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "KDC lands $3B-plus financing for AT&T\u2019s Plano HQ",
-      "summary": "AT&T's John Stankey and Plano Mayor John Muns with a rendering of AT&T\u2019s new global headquarters project in Plano (AT&T, LinkedIn)Developer KDC, who is building AT&T\u2019s new global headquarters project in Plano, is set to utilize $3 billion-plus in private debt to finance the buildout. With the financing and the structure of the deal, KDC positioned itself as the landlord of one of the Dallas area\u2019s largest corporate campuses for nearly three decades. Collin County property records indicate that a",
-      "link": "https://finance.yahoo.com/real-estate/articles/kdc-lands-3b-plus-financing-172054479.html?.tsrc=rss",
-      "time": "2026-12-21T17:20:54+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:89cf2d42-e753-3ffa-94b3-6b4e7d5d6075",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CSX",
-      "title": "CSX Strengthens Railroad Safety With 24/7 Operations Support Desk",
-      "summary": "CSX launches a 24/7 safety support desk, giving train crews access to experienced specialists and speeding up incident reviews.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/csx-strengthens-railroad-safety-24-155400685.html?.tsrc=rss",
-      "time": "2026-12-21T15:54:00+00:00",
-      "touches": [
-        "CSX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-21T18:05:00Z",
+  "items": [],
   "atencao": []
 }
