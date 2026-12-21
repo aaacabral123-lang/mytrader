@@ -1,12 +1,6 @@
 {
   "rules": [
     {
-      "id": "vigia-CL",
-      "symbol": "CL",
-      "type": "pct_move",
-      "pct": 5
-    },
-    {
       "id": "vigia-CSX",
       "symbol": "CSX",
       "type": "pct_move",
