@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-21T15:05:00Z",
+  "as_of": "2026-12-21T15:35:00Z",
   "items": [
     {
-      "id": "rss:071827f7-b86f-3820-8fcd-1b7ad79297e7",
+      "id": "rss:0f39ba9f-99d6-3faa-825f-1ddc5f1dc1be",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "T",
-      "title": "AST SpaceMobile shares leap on AT&T, T-Mobile, Verizon satellite partnership",
-      "summary": "Investing.com -- AST SpaceMobile rose sharply in premarket trading Monday after the joint venture formed by AT&T, T-Mobile and Verizon picked the satellite company as its first strategic direct-to-device partner.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-shares-leap-t-144340455.html?.tsrc=rss",
-      "time": "2026-12-21T14:43:40+00:00",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers\u2019 data",
+      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "link": "https://finance.yahoo.com/technology/articles/us-states-secure-59m-t-145640598.html?.tsrc=rss",
+      "time": "2026-12-21T14:56:40+00:00",
       "touches": [
         "T"
       ],
@@ -17,34 +17,16 @@
       "new": true
     },
     {
-      "id": "rss:78208331-6148-3a81-b78c-a729bbbb4871",
+      "id": "rss:844db5fd-0bec-3b39-a7b3-1230c7c28520",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "PFE",
-      "title": "US Orphan Cancer Drug Market Opportunity Exceeds $100 Billion as More Than 400 Pipeline Candidates Advance, Profiling Bristol-Myers Squibb, Novartis, Pfizer & 37 Other Key Players",
-      "summary": "FDA orphan designation incentives, including seven years of market exclusivity, are drawing investment into bispecifics, radiopharmaceuticals, gene therapies and targeted drugs for AML, brain tumors and other rare cancers.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"US Orphan Cancer Drug Market Size, Drug Pricing, Sales, Market Forecast, Competitive Landscape & Clinical Trials Insight 2031\" has been added to ResearchAndMarkets.com's offering. Report Findings & Highlights US orphan cancer drugs mar",
-      "link": "https://finance.yahoo.com/healthcare/articles/us-orphan-cancer-drug-market-143700713.html?.tsrc=rss",
-      "time": "2026-12-21T14:37:00+00:00",
+      "ticker": "T",
+      "title": "Can Verizon's Latest Public-Sector Tie-Up Drive Connectivity Growth?",
+      "summary": "VZ expands its public-sector connectivity offerings through a school district partnership aimed at improving indoor coverage and emergency communications.",
+      "link": "https://finance.yahoo.com/technology/articles/verizons-latest-public-sector-tie-141900616.html?.tsrc=rss",
+      "time": "2026-12-21T14:19:00+00:00",
       "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "earnings",
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:33d10d84-25f9-38db-9449-56f657fb919c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?",
-      "summary": "CORT aims to build on Lifyorli's early sales momentum as it explores ways to diversify its revenue base from its lead Cushing's syndrome drug, Korlym.",
-      "link": "https://finance.yahoo.com/healthcare/articles/corcepts-lifyorli-create-long-term-135100348.html?.tsrc=rss",
-      "time": "2026-12-21T13:51:00+00:00",
-      "touches": [
-        "PFE"
+        "T"
       ],
       "tags": [],
       "new": true
