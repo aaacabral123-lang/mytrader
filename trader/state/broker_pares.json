@@ -249,6 +249,16 @@
       "id": "5aa5284c-c1cc-439c-a921-6d2fb1a4d769",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+    },
+    {
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:05:49Z",
+      "status": "placed",
+      "symbol": "YUM",
+      "side": "buy",
+      "id": "d28901ab-4bdc-434a-896b-51d0feb2fb0f",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, entrada: YUM ficou para tr\u00e1s de MCD (z 2.81, correla\u00e7\u00e3o 0.59)"
     }
   ]
 }

@@ -4,11 +4,11 @@
   "results": [
     {
       "index": 1,
-      "symbol": "CL",
-      "side": "sell",
-      "amount": "9.49523713 shares",
-      "value_usd": 901.67,
-      "fingerprint": "7650f8a6a2b5e7bd",
+      "symbol": "YUM",
+      "side": "buy",
+      "amount": "$922",
+      "value_usd": 922.0,
+      "fingerprint": "de5d8841351a637a",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 954.92,
-  "prices_as_of": "2026-12-21T14:35:05Z",
-  "checked_at": "2026-12-21T14:35:08",
+  "cash_after": 32.14,
+  "prices_as_of": "2026-12-21T20:05:49Z",
+  "checked_at": "2026-12-21T20:05:51",
   "orders_file": "trader/pares/orders.json"
 }

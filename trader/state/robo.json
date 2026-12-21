@@ -10,15 +10,6 @@
   },
   "fills": [
     {
-      "at": "2026-10-28T19:02:22Z",
-      "symbol": "ADBE",
-      "side": "sell",
-      "qty": 1.288,
-      "price": 247.12,
-      "amount": 318.29,
-      "why": "drifted +6.2 points from its 11.2% target (band 2)"
-    },
-    {
       "at": "2026-10-28T19:02:23Z",
       "symbol": "GOOGL",
       "side": "sell",
@@ -1000,6 +991,16 @@
       "amount": 900.89,
       "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias",
       "sleeve": "pares"
+    },
+    {
+      "at": "2026-12-21T20:05:52Z",
+      "symbol": "YUM",
+      "side": "buy",
+      "qty": 5.636325,
+      "price": 163.58,
+      "amount": 921.99,
+      "why": "pares, entrada: YUM ficou para tr\u00e1s de MCD (z 2.81, correla\u00e7\u00e3o 0.59)",
+      "sleeve": "pares"
     }
   ],
   "curto": {
@@ -1121,7 +1122,7 @@
   },
   "rescreen_done": "2026-11-05T12:05:00Z",
   "pares": {
-    "cash": 954.14,
+    "cash": 32.15,
     "start": 4627.69,
     "positions": {
       "T": {
@@ -1139,6 +1140,10 @@
       "PFE": {
         "date": "2026-12-15",
         "pair": "PFE/MRK"
+      },
+      "YUM": {
+        "date": "2026-12-21",
+        "pair": "MCD/YUM"
       }
     },
     "exited": {
@@ -1156,35 +1161,35 @@
     },
     "signals": {
       "KO/PEP": {
-        "z": -0.99,
+        "z": -0.94,
         "corr": 0.69
       },
       "V/MA": {
-        "z": 1.86,
+        "z": 1.91,
         "corr": 0.92
       },
       "HD/LOW": {
-        "z": 0.55,
+        "z": 0.42,
         "corr": 0.93
       },
       "XOM/CVX": {
-        "z": 0.5,
+        "z": 0.38,
         "corr": 0.9
       },
       "JPM/BAC": {
-        "z": -1.62,
+        "z": -1.51,
         "corr": 0.8
       },
       "GS/MS": {
-        "z": 0.75,
+        "z": 0.6,
         "corr": 0.91
       },
       "UPS/FDX": {
-        "z": 0.67,
+        "z": 0.63,
         "corr": 0.67
       },
       "MCD/YUM": {
-        "z": 2.78,
+        "z": 2.81,
         "corr": 0.59
       },
       "WMT/TGT": {
@@ -1192,43 +1197,43 @@
         "corr": 0.37
       },
       "PG/CL": {
-        "z": 1.58,
+        "z": 1.57,
         "corr": 0.8
       },
       "CAT/DE": {
-        "z": 1.63,
+        "z": 1.59,
         "corr": 0.28
       },
       "T/VZ": {
-        "z": -0.58,
+        "z": -0.54,
         "corr": 0.82
       },
       "UNP/CSX": {
-        "z": 0.4,
+        "z": 0.35,
         "corr": 0.88
       },
       "LMT/NOC": {
-        "z": -0.13,
+        "z": -0.02,
         "corr": 0.73
       },
       "PFE/MRK": {
-        "z": -1.51,
+        "z": -1.53,
         "corr": 0.66
       },
       "COST/WMT": {
-        "z": -0.03,
+        "z": 0.0,
         "corr": 0.67
       },
       "MSFT/AAPL": {
-        "z": 0.24,
-        "corr": 0.21
+        "z": 0.25,
+        "corr": 0.22
       },
       "C/WFC": {
-        "z": -1.0,
+        "z": -1.08,
         "corr": 0.77
       },
       "COP/XOM": {
-        "z": 0.34,
+        "z": 0.4,
         "corr": 0.88
       }
     }
