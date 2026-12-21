@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-21T13:05:00Z",
-  "items": [],
+  "as_of": "2026-12-21T13:35:00Z",
+  "items": [
+    {
+      "id": "rss:c42bfd23-e251-3d49-80bd-dde4d51294f7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "Visa vs. Mastercard dividends: which stock is the better compounder",
+      "summary": "Investing.com -- Mastercard Inc (MA) edges Visa Inc (V) today. Mastercard combines faster historical growth, a lower P/E, stronger free-cash-flow momentum, and less Fair Value downside. Visa remains the steadier balance-sheet choice.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-dividends-stock-132003735.html?.tsrc=rss",
+      "time": "2026-12-21T13:20:03+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
