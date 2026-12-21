@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T19:05:04Z",
+  "as_of": "2026-12-21T19:35:23Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
@@ -33,10 +33,10 @@
     "CL": 94.96,
     "MS": 167.22,
     "PEP": 139.125,
-    "T": 23.645,
-    "MA": 658.26,
-    "CSX": 48.18,
-    "PFE": 25.934
+    "T": 23.625,
+    "MA": 658.18,
+    "CSX": 48.085,
+    "PFE": 26.045
   },
   "detail": {
     "ADBE": {
@@ -191,22 +191,22 @@
     },
     "T": {
       "prev_close": 23.62,
-      "time": "2026-12-21T19:05:04Z",
+      "time": "2026-12-21T19:35:22Z",
       "source": "yahoo"
     },
     "MA": {
       "prev_close": 654.8,
-      "time": "2026-12-21T19:04:30Z",
+      "time": "2026-12-21T19:34:51Z",
       "source": "yahoo"
     },
     "CSX": {
       "prev_close": 48.13,
-      "time": "2026-12-21T19:05:03Z",
+      "time": "2026-12-21T19:35:20Z",
       "source": "yahoo"
     },
     "PFE": {
       "prev_close": 25.79,
-      "time": "2026-12-21T19:05:04Z",
+      "time": "2026-12-21T19:35:23Z",
       "source": "yahoo"
     }
   }
