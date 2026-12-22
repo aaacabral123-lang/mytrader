@@ -1,30 +1,5 @@
 {
-  "as_of": "2026-12-22T01:35:00Z",
-  "new": [
-    {
-      "doc_id": "20038037",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Newhouse",
-      "first": "Dan",
-      "name": "Hon. Dan Newhouse",
-      "district": "WA04",
-      "year": 2026,
-      "filed": "2026-12-18",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
-    },
-    {
-      "doc_id": "20036884",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "James",
-      "first": "John",
-      "name": "Hon. John James",
-      "district": "MI10",
-      "year": 2026,
-      "filed": "2026-12-18",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf"
-    }
-  ],
+  "as_of": "2026-12-22T03:35:00Z",
+  "new": [],
   "hits": []
 }
