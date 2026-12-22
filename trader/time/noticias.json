@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-22T22:05:00Z",
-  "items": [],
+  "as_of": "2026-12-22T22:35:00Z",
+  "items": [
+    {
+      "id": "rss:4493ca07-c9b8-31d1-bf0b-7876da64451f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PFE",
+      "title": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait",
+      "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+      "link": "https://finance.yahoo.com/video/pfizer-six-percent-dividend-pays-222130775.html?.tsrc=rss",
+      "time": "2026-12-22T22:21:30+00:00",
+      "touches": [
+        "PFE"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
