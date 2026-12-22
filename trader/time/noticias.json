@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-22T05:05:00Z",
-  "items": [
-    {
-      "id": "rss:5a9623f3-35b0-3ad9-bc85-ed13b4febee5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Rznomics Appoints Global R&D Expert Formerly with Pfizer to Strengthen U.S. Research Capabilities",
-      "summary": "Rznomics Inc., a biopharmaceutical company specializing in the development of RNA-based gene therapies, announced today that it has appointed Dr. Kristin Bompiani-Myers, an R&D expert with extensive experience in the global pharmaceutical and biotechnology industries, as the Head of Biology of its U.S. R&D Center, located in Lilly Gateway Labs in San Diego.",
-      "link": "https://finance.yahoo.com/healthcare/articles/rznomics-appoints-global-r-d-044400077.html?.tsrc=rss",
-      "time": "2026-12-22T04:44:00+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-22T05:35:00Z",
+  "items": [],
   "atencao": []
 }
