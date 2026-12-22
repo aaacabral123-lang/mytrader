@@ -1,38 +1,5 @@
 {
-  "as_of": "2026-12-22T13:35:00Z",
-  "items": [
-    {
-      "id": "rss:b3e4aced-fa5f-3931-bf16-48b2e66e8b77",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "Aphios Corporation Appoints Pharmaceutical Industry Veteran Dr. Ronald Lane Goode to Board of Directors",
-      "summary": "NORTH READING, Mass., December 22, 2026--Aphios appoints Dr. Ronald Lane Goode to its Board, bringing global pharmaceutical leadership, drug development, and strategic partnership expertise.",
-      "link": "https://finance.yahoo.com/healthcare/articles/aphios-corporation-appoints-pharmaceutical-industry-131300063.html?.tsrc=rss",
-      "time": "2026-12-22T13:13:00+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:2ecbdfcb-5a5e-35c2-a4b9-16f7d62bc4ad",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Mastercard SpendingPulse: U.S. Holiday Retail Sales Rise 5.7%, Fueled by Strong Tech Spending",
-      "summary": "PURCHASE, N.Y., December 22, 2026--According to preliminary insights from Mastercard SpendingPulse\u2122, U.S. retail sales excluding gas and autos increased 5.7% year over year (YOY) from November 1 through December 20. Mastercard SpendingPulse measures in-store and online retail sales representing all payment types and is not adjusted for inflation.",
-      "link": "https://finance.yahoo.com/economy/articles/mastercard-spendingpulse-u-holiday-retail-131100405.html?.tsrc=rss",
-      "time": "2026-12-22T13:11:00+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-22T14:05:00Z",
+  "items": [],
   "atencao": []
 }
