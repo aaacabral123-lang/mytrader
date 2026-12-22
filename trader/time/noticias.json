@@ -1,5 +1,39 @@
 {
-  "as_of": "2026-12-22T15:35:00Z",
-  "items": [],
+  "as_of": "2026-12-22T16:05:00Z",
+  "items": [
+    {
+      "id": "rss:c7acd71e-1d98-3ecb-8144-1af18df304cb",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PFE",
+      "title": "Medical Countermeasures Market Forecast to Grow from $55.1 Billion (2026) to $90.3 Billion by 2033, Profiling Pfizer, Emergent BioSolutions, Bavarian Nordic & 12 Other Key Players",
+      "summary": "Biodefense spending, national stockpiles and rapid-response vaccine, antiviral and diagnostic platforms are driving demand, with North America leading and Asia Pacific expected to grow fastest.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) -- \"Medical Countermeasures Market Insights, Competitive Landscape, and Market Forecast - 2033\" has been added to ResearchAndMarkets.com's offering. The global medical countermeasures market is becoming increasingly important as governments and healthcare systems stre",
+      "link": "https://finance.yahoo.com/healthcare/articles/medical-countermeasures-market-forecast-grow-154700027.html?.tsrc=rss",
+      "time": "2026-12-22T15:47:00+00:00",
+      "touches": [
+        "PFE"
+      ],
+      "tags": [
+        "earnings",
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:903bfb40-6c47-30b4-bb30-5f693dc7e62f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "Mate Security's CI50 Names the 50 CISOs Leading the Defense Against AI-Driven Attacks",
+      "summary": "Research with The Columbiae Group finds only 18% of 6,258 public companies are rebuilding their security programs for AI-driven attacksNEW YORK, NY / ACCESS Newswire / December 22, 2026 / As the FBI's Countershift campaign calls on companies to defend against AI-driven attacks at machine speed, only 18% of publicly listed companies are rebuilding their security programs to do so, according to new research from and The Columbiae Group. The findings accompany the CI50, 's list of the 50 chief info",
+      "link": "https://finance.yahoo.com/technology/ai/articles/mate-securitys-ci50-names-50-153500047.html?.tsrc=rss",
+      "time": "2026-12-22T15:35:00+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
