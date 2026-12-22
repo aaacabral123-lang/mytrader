@@ -1,36 +1,5 @@
 {
-  "as_of": "2026-12-22T23:05:00Z",
-  "items": [
-    {
-      "id": "rss:c94574b4-3bc3-33ad-bc45-69fe17eb2495",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Why the Market Dipped But MasterCard (MA) Gained Today",
-      "summary": "In the latest trading session, MasterCard (MA) closed at $669.88, marking a +1.65% move from the previous day.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-mastercard-ma-215002613.html?.tsrc=rss",
-      "time": "2026-12-22T21:50:02+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1e27f5fd-86e9-318d-b635-ae99996b482d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "T",
-      "title": "AT&T (T) Gains As Market Dips: What You Should Know",
-      "summary": "AT&T (T) closed at $23.87 in the latest trading session, marking a +1.25% move from the prior day.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/t-t-gains-market-dips-214505733.html?.tsrc=rss",
-      "time": "2026-12-22T21:45:05+00:00",
-      "touches": [
-        "T"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-22T23:35:00Z",
+  "items": [],
   "atencao": []
 }
