@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-23T01:05:00Z",
+  "as_of": "2026-12-23T01:35:00Z",
   "items": [
     {
-      "id": "rss:2c919abf-a7f1-3246-96e7-2c635c4b053b",
+      "id": "rss:5a57c8d1-86e2-3051-b92f-4127869cef3d",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "PFE",
-      "title": "HitGen Enters into Strategic Multi-Target Collaboration with Pfizer to Advance Induced Proximity Therapeutics",
-      "summary": "HitGen Inc. (SSE: 688222.SH, \"HitGen\"), as part of its novel molecules for innovative medicines initiative, today announced that the company has entered into a research collaboration and license agreement with Pfizer Inc. Under the agreement, HitGen will utilize its proprietary technology platform against multiple targets to discover and optimize potential candidate compounds with Pfizer. After the collaboration term, Pfizer will be responsible for clinical development, manufacturing and commerc",
-      "link": "https://finance.yahoo.com/healthcare/articles/hitgen-enters-strategic-multi-target-010000387.html?.tsrc=rss",
-      "time": "2026-12-23T01:00:00+00:00",
+      "ticker": "MA",
+      "title": "Should Holiday Sales Growth Require Action From Mastercard (MA) Investors?",
+      "summary": "AppZen announced an expanded relationship with Mastercard to layer its AI powered Card Audit tool on Mastercard's commercial payments rails, aiming to give issuers and corporates real time spend oversight, 100% transaction auditing, and tighter compliance on authorized commercial card data. Mastercard's own SpendingPulse data shows U.S. holiday retail sales excluding gas and autos up 5.7% year over year, with e-commerce rising 13.7% and electronics and software up 18.4%, underscoring how...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-growth-require-action-011107981.html?.tsrc=rss",
+      "time": "2026-12-23T01:11:07+00:00",
       "touches": [
-        "PFE"
+        "MA"
       ],
       "tags": [],
       "new": true
