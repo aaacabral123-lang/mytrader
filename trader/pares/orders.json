@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "YUM",
-      "side": "buy",
-      "notional": "922",
+      "symbol": "T",
+      "side": "sell",
+      "qty": "40.814993423",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, entrada: YUM ficou para tr\u00e1s de MCD (z 2.81, correla\u00e7\u00e3o 0.59)"
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de T/VZ voltou ao normal (z 0.11)"
     }
   ]
 }

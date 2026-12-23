@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "YUM",
-      "side": "buy",
-      "amount": "$922",
-      "value_usd": 922.0,
-      "fingerprint": "de5d8841351a637a",
+      "symbol": "T",
+      "side": "sell",
+      "amount": "40.814993423 shares",
+      "value_usd": 982.42,
+      "fingerprint": "300f1f832c912286",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 32.14,
-  "prices_as_of": "2026-12-21T20:05:49Z",
-  "checked_at": "2026-12-21T20:05:51",
+  "cash_after": 1014.57,
+  "prices_as_of": "2026-12-23T14:35:06Z",
+  "checked_at": "2026-12-23T14:35:09",
   "orders_file": "trader/pares/orders.json"
 }
