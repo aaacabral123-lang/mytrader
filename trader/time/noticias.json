@@ -1,36 +1,32 @@
 {
-  "as_of": "2026-12-23T14:35:00Z",
+  "as_of": "2026-12-23T15:05:00Z",
   "items": [
     {
-      "id": "rss:b1b9bdb6-5d3d-3cd4-99a0-11c58f6e3b33",
+      "id": "rss:99c5afa3-d234-4493-b21b-af033ad1c629",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "PFE",
-      "title": "Which ETFs Hold Pfizer While Changing The Risks You Take?",
-      "summary": "You can own Pfizer outright or hold it through a fund that owns Pfizer alongside other businesses. Holding a single stock means living with its specific issues on their own, like Simply Wall St highlighting that profit margins are lower than last year and that the dividend is not well covered by earnings. An exchange traded fund spreads your Pfizer exposure across many holdings, so those company level swings matter less, and any big wins matter less too. The fresh news is a research deal...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-pfizer-while-changing-141213859.html?.tsrc=rss",
-      "time": "2026-12-23T14:12:13+00:00",
+      "ticker": "MA",
+      "title": "Why lower-income shoppers are driving holiday spending",
+      "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively. \"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
+      "link": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html?.tsrc=rss",
+      "time": "2026-12-23T14:40:01+00:00",
       "touches": [
-        "PFE"
+        "MA"
       ],
-      "tags": [
-        "earnings",
-        "deal",
-        "capital"
-      ],
+      "tags": [],
       "new": true
     },
     {
-      "id": "rss:be3653d1-3a7a-30f9-b1e4-54d84a891d6d",
+      "id": "rss:77195069-4b18-3eba-a426-e34bb011a588",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "T",
-      "title": "AST SpaceMobile (ASTS) Stock May Be Overvalued Despite Fresh Satellite Partnership News",
-      "summary": "AST SpaceMobile has seen sharp swings in its share price in 2026, and with expectations building around satellite connectivity partnerships, the real puzzle for investors is whether the current market value lines up with what its balance sheet actually supports. Over the past 3 years the stock has delivered a return of about 3.9x, which puts real weight on the question of how that move compares with the value implied by its equity base. Selection as the first direct to device satellite...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-may-141139997.html?.tsrc=rss",
-      "time": "2026-12-23T14:11:39+00:00",
+      "ticker": "PFE",
+      "title": "MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 Outlook?",
+      "summary": "Merck and Pfizer face looming patent cliffs, but new products, pipeline progress and acquisitions could give one drugmaker an edge.",
+      "link": "https://finance.yahoo.com/healthcare/articles/mrk-vs-pfe-drugmaker-holds-133700944.html?.tsrc=rss",
+      "time": "2026-12-23T13:37:00+00:00",
       "touches": [
-        "T"
+        "PFE"
       ],
       "tags": [],
       "new": true
