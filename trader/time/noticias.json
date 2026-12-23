@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-23T18:05:00Z",
-  "items": [
-    {
-      "id": "rss:c5dcd7df-a25e-3d6a-8db6-1fce8e4f67be",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "YUM",
-      "title": "Yum! Brands, Inc. (YUM) Reports Strong Earnings Growth Despite Challenges at Taco Bell",
-      "summary": "Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its \u201cU.S. Large Cap Growth Strategy\u201d. A copy of the letter can be downloaded here. The strategy returned 5.9% gross and 5.7% net in the third quarter of 2026, outperforming the Russell 1000 Growth Index\u2019s 0.9% gain and the S&P 500 [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/yum-brands-inc-yum-reports-174029302.html?.tsrc=rss",
-      "time": "2026-12-23T17:40:29+00:00",
-      "touches": [
-        "YUM"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-23T18:35:00Z",
+  "items": [],
   "atencao": []
 }
