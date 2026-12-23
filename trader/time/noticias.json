@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-23T01:35:00Z",
-  "items": [
-    {
-      "id": "rss:5a57c8d1-86e2-3051-b92f-4127869cef3d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Should Holiday Sales Growth Require Action From Mastercard (MA) Investors?",
-      "summary": "AppZen announced an expanded relationship with Mastercard to layer its AI powered Card Audit tool on Mastercard's commercial payments rails, aiming to give issuers and corporates real time spend oversight, 100% transaction auditing, and tighter compliance on authorized commercial card data. Mastercard's own SpendingPulse data shows U.S. holiday retail sales excluding gas and autos up 5.7% year over year, with e-commerce rising 13.7% and electronics and software up 18.4%, underscoring how...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-growth-require-action-011107981.html?.tsrc=rss",
-      "time": "2026-12-23T01:11:07+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-23T02:05:00Z",
+  "items": [],
   "atencao": []
 }
