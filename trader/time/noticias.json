@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-23T22:05:00Z",
-  "items": [],
+  "as_of": "2026-12-23T22:35:00Z",
+  "items": [
+    {
+      "id": "rss:08b14fb3-2884-36c4-be14-c9f3f2e82c07",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CSX",
+      "title": "Is CSX (CSX) Cheap On Its New Safety Push Or Already Fully Valued?",
+      "summary": "CSX (CSX) has introduced a 24/7 Safety Operations Support Desk that gives train crews constant access to seasoned safety specialists, a move that could matter for how investors think about operational risk. Recent trading backs up that safety focus, with CSX\u2019s share price up 3.1% over the past week and 33.6% year to date, while a 34.0% one year total shareholder return and 44.5% three year total shareholder return suggest longer term investors have already seen meaningful gains as sentiment...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/csx-csx-cheap-safety-push-220909559.html?.tsrc=rss",
+      "time": "2026-12-23T22:09:09+00:00",
+      "touches": [
+        "CSX"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
