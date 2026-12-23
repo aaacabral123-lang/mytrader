@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-23T20:35:00Z",
-  "items": [
-    {
-      "id": "rss:4d800cdc-2551-3945-887f-900cfa8f8560",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CSX",
-      "title": "Does Round The Clock Safety Desk Change The Bull Case For CSX (CSX)?",
-      "summary": "CSX has introduced a 24/7 Safety Operations Support Desk that gives train crews constant access to experienced safety and operating rules specialists and quicker reviews of event recorder data and video for incident analysis. The move channels decades of frontline know how into a single control point, tightening day to day risk management and potentially reducing disruption driven operating costs across CSX's rail network. Now the focus shifts to how CSX's investment narrative absorbs this...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/does-round-clock-safety-desk-200641952.html?.tsrc=rss",
-      "time": "2026-12-23T20:06:41+00:00",
-      "touches": [
-        "CSX"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-23T21:05:00Z",
+  "items": [],
   "atencao": []
 }
