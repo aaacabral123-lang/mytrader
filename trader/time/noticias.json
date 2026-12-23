@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-23T13:35:00Z",
-  "items": [],
+  "as_of": "2026-12-23T14:05:00Z",
+  "items": [
+    {
+      "id": "rss:de370da6-8082-3ea6-a937-0cf3b522bc1f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "T",
+      "title": "Broadcom Stock Slips as University of Virginia Patent Battle Erupts",
+      "summary": "Broadcom Faces Fresh Legal Heat Over Wi-Fi Chip Technology",
+      "link": "https://finance.yahoo.com/technology/articles/broadcom-stock-slips-university-virginia-134110575.html?.tsrc=rss",
+      "time": "2026-12-23T13:41:10+00:00",
+      "touches": [
+        "T"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
