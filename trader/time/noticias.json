@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-23T13:05:00Z",
-  "items": [
-    {
-      "id": "rss:a4f774f9-bf01-3785-8e11-c4babaa15dbd",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?",
-      "summary": "MA's holiday spending data reveals strong consumer demand, fueled by technology purchases and online shopping.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-holiday-sales-jump-5-112700461.html?.tsrc=rss",
-      "time": "2026-12-23T11:27:00+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-23T13:35:00Z",
+  "items": [],
   "atencao": []
 }
