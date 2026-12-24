@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-23T23:35:00Z",
-  "items": [
-    {
-      "id": "rss:24b9d3ab-a3f8-3515-a114-3181337a4184",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-      "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html?.tsrc=rss",
-      "time": "2026-12-23T23:21:20+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-24T00:05:00Z",
+  "items": [],
   "atencao": []
 }
