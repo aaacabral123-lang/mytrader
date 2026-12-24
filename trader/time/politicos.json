@@ -1,5 +1,18 @@
 {
-  "as_of": "2026-12-24T18:05:00Z",
-  "new": [],
+  "as_of": "2026-12-24T20:05:00Z",
+  "new": [
+    {
+      "doc_id": "20038106",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Evans",
+      "first": "Dwight",
+      "name": "Hon. Dwight Evans",
+      "district": "PA03",
+      "year": 2026,
+      "filed": "2026-12-23",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+    }
+  ],
   "hits": []
 }
