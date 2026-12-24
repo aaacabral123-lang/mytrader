@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-24T13:35:00Z",
-  "items": [
-    {
-      "id": "rss:3fa1ed53-585f-3f82-b20c-5995c651570f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "YUM",
-      "title": "Yum! Brands, Inc. Completes Refinancing of Senior Secured Credit Facilities",
-      "summary": "LOUISVILLE, Ky., December 24, 2026--Yum! Brands, Inc. Completes Refinancing of Senior Secured Credit Facilities",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/yum-brands-inc-completes-refinancing-130000119.html?.tsrc=rss",
-      "time": "2026-12-24T13:00:00+00:00",
-      "touches": [
-        "YUM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-24T14:05:00Z",
+  "items": [],
   "atencao": []
 }
