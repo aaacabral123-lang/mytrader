@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-24T22:35:00Z",
-  "items": [],
+  "as_of": "2026-12-24T23:05:00Z",
+  "items": [
+    {
+      "id": "rss:655a6e2c-35fb-322c-8988-8fd95248fe47",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing",
+      "summary": "MasterCard (MA) concluded the recent trading session at $685.49, signifying a +1.8% move from its prior day's close.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-surpasses-market-returns-214503455.html?.tsrc=rss",
+      "time": "2026-12-24T21:45:03+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
