@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "companies": [
     {
       "ticker": "CSX",
@@ -47,22 +47,6 @@
       "gross_margin": 75.7,
       "operating_margin": null,
       "net_margin": 19.6,
-      "source": "SEC XBRL company facts"
-    },
-    {
-      "ticker": "T",
-      "name": "AT&T INC.",
-      "cik": "0000732717",
-      "period_end": "2026-09-30",
-      "revenue_ttm": 128852000000,
-      "net_income_ttm": 13135000000,
-      "eps_ttm": 1.84,
-      "revenue_growth_yoy": 5.3,
-      "eps_growth_yoy": -90.7,
-      "net_income_growth_yoy": -90.4,
-      "gross_margin": null,
-      "operating_margin": 12.7,
-      "net_margin": 2.8,
       "source": "SEC XBRL company facts"
     },
     {
