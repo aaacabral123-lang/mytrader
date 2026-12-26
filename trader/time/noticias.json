@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-26T13:05:00Z",
-  "items": [],
+  "as_of": "2026-12-26T13:33:58Z",
+  "items": [
+    {
+      "id": "rss:0c301d9b-a718-36e8-84d0-6d4c066516cb",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MA",
+      "title": "What Mastercard (MA) Doubters Overlooked",
+      "summary": "Investors who held Mastercard from the start of the year are up 22.5%, including dividends. If you had bought on 1 January 2026, you would have been weighing upbeat analyst targets against worries about valuation, regulation, and rising competition in payments and stablecoins. With that return now recorded, the real question is which of those early concerns and hopes still look justified when you line them up against what actually happened. Mastercard has already moved. Pinpoint other ways to...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-doubters-overlooked-130838483.html?.tsrc=rss",
+      "time": "2026-12-26T13:08:38+00:00",
+      "touches": [
+        "MA"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
