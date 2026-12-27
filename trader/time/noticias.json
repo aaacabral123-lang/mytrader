@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-27T16:35:00Z",
-  "items": [
-    {
-      "id": "rss:2bfda92c-61d6-38c2-8a99-04f2f9f3a7c1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "MA",
-      "title": "Mastercard Stock Tops 3 High Quality US Large Caps Built For Higher Rates",
-      "summary": "Higher-for-longer interest rates, sticky inflation above 3%, and pressure on consumer and corporate budgets are reshaping which US large-cap stocks investors pay attention to. Some businesses with solid profits and healthier balance sheets may be better placed to cope with this new cost of money. This article walks through three stocks exposed to these macro crosswinds and explains how the recent Fed signals and oil shock could matter for each one. The three examples below are just a starting...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-tops-3-high-160751369.html?.tsrc=rss",
-      "time": "2026-12-27T16:07:51+00:00",
-      "touches": [
-        "MA"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-27T17:05:00Z",
+  "items": [],
   "atencao": []
 }
