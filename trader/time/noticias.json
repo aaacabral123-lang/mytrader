@@ -1,5 +1,23 @@
 {
-  "as_of": "2026-12-28T21:05:00Z",
-  "items": [],
+  "as_of": "2026-12-28T21:35:00Z",
+  "items": [
+    {
+      "id": "rss:f803362c-0e75-3dd4-b3c5-666503a104ac",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CSX",
+      "title": "CSX Corp. Announces Date for Fourth Quarter Earnings Release and Conference Call",
+      "summary": "JACKSONVILLE, Fla., Dec. 28, 2026 (GLOBE NEWSWIRE) -- CSX Corp. (NASDAQ: CSX) will release fourth quarter financial and operating results after the market close on Thursday, Jan. 28, 2027. This will be followed by a conference call and live webcast hosted by the company\u2019s management team at 4:30 p.m. ET. Those interested in participating via teleconference may register on the company\u2019s investor relations website at investors.csx.com to receive a dial-in number and unique access code. Presentatio",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/csx-corp-announces-date-fourth-210200172.html?.tsrc=rss",
+      "time": "2026-12-28T21:02:00+00:00",
+      "touches": [
+        "CSX"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
