@@ -1,5 +1,28 @@
 {
-  "as_of": "2026-12-28T10:35:00Z",
-  "items": [],
+  "as_of": "2026-12-28T11:35:00Z",
+  "items": [
+    {
+      "id": "sec:0001104659-26-140715",
+      "source": "SEC EDGAR",
+      "kind": "filing",
+      "form": "8-K",
+      "ticker": "YUM",
+      "title": "YUM BRANDS INC filed a 8-K: material agreement, new debt",
+      "summary": "Current report",
+      "items": [
+        "1.01",
+        "2.03",
+        "9.01"
+      ],
+      "important": false,
+      "link": "https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm",
+      "time": "2026-12-28T11:01:42+00:00",
+      "touches": [
+        "YUM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
