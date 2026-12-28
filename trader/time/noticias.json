@@ -1,5 +1,53 @@
 {
-  "as_of": "2026-12-28T20:05:00Z",
-  "items": [],
+  "as_of": "2026-12-28T20:35:00Z",
+  "items": [
+    {
+      "id": "rss:1e3bbe95-c155-35c4-8573-04ce99e1bdfd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+      "summary": "Oil is back in the spotlight, and not just for traders staring at Brent charts. When a single barrel can swing between being a tax on consumers and a cash machine for producers, the gap between winners and laggards can widen fast. That gap is where opportunity lives. This article unpacks the current crude story and walks through 3 integrated oil and gas stocks exposed to the latest headlines. The three integrated oil and gas stocks below are just a starter pack, while the full screen surfaced...",
+      "link": "https://finance.yahoo.com/energy/articles/chevron-stock-other-oil-giants-120650733.html?.tsrc=rss",
+      "time": "2026-12-28T12:06:50+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:e6d2bd37-117a-30b5-bf77-270d65059a6a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
+      "summary": "ExxonMobil, Chevron, BP and Shell have been highlighted in this Industry Outlook article.",
+      "link": "https://finance.yahoo.com/energy/articles/zacks-industry-outlook-highlights-exxonmobil-061000450.html?.tsrc=rss",
+      "time": "2026-12-28T06:10:00+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:54148af2-13ce-36ae-9cc5-7b7617480a3a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
+      "summary": "Valuation is the price investors pay for a company\u2019s earnings power, and the debate over whether the stock market is overvalued is really a debate about whether that price has run ahead of what the earnings can justify. A stock can look expensive because its price climbed quickly, but price alone says very little. What [\u2026]",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-overvalued-5-cheap-213021714.html?.tsrc=rss",
+      "time": "2026-12-26T21:30:21+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    }
+  ],
   "atencao": []
 }
