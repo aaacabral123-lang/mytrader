@@ -1,30 +1,5 @@
 {
-  "as_of": "2026-12-29T18:05:00Z",
-  "new": [
-    {
-      "doc_id": "20038113",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "Taylor",
-      "first": "David J.",
-      "name": "Hon. David J. Taylor",
-      "district": "OH02",
-      "year": 2026,
-      "filed": "2026-12-28",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
-    },
-    {
-      "doc_id": "20038077",
-      "type": "P",
-      "type_name": "Periodic Transaction Report",
-      "last": "DelBene",
-      "first": "Suzan K.",
-      "name": "Hon. Suzan K. DelBene",
-      "district": "WA01",
-      "year": 2026,
-      "filed": "2026-12-28",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
-    }
-  ],
+  "as_of": "2026-12-29T20:05:00Z",
+  "new": [],
   "hits": []
 }

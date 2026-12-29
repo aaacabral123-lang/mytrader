@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-29T19:35:00Z",
-  "items": [],
+  "as_of": "2026-12-29T20:05:00Z",
+  "items": [
+    {
+      "id": "rss:89a7702d-519f-321e-b728-db72780024eb",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "PFE",
+      "title": "Should Expanded Cancer Drug Approval Require Action From Pfizer (PFE) Investors?",
+      "summary": "In December 2026, Pfizer secured an expanded European Commission marketing authorization for TALZENNA plus XTANDI in HRR gene mutated metastatic hormone sensitive prostate cancer and released strong Phase 3 ELREXFIO monotherapy data in relapsed or refractory multiple myeloma. These oncology updates highlight how Pfizer is working to counter upcoming loss of exclusivity pressures by leaning on late stage cancer assets with broader approved use cases and deeper supporting data. We will look at...",
+      "link": "https://finance.yahoo.com/healthcare/articles/expanded-cancer-drug-approval-require-191939243.html?.tsrc=rss",
+      "time": "2026-12-29T19:19:39+00:00",
+      "touches": [
+        "PFE"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
