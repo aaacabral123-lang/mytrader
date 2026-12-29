@@ -1,5 +1,5 @@
 {
-  "cash": 1014.16,
+  "cash": 67.17,
   "source": "pares: a\u00e7\u00f5es dos pares + caixa dos pares",
   "positions": [
     {
@@ -13,6 +13,10 @@
     {
       "ticker": "PFE",
       "shares": 34.148607975
+    },
+    {
+      "ticker": "XOM",
+      "shares": 5.878274363
     },
     {
       "ticker": "YUM",

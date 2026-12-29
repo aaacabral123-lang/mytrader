@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "XOM",
-      "side": "buy",
-      "amount": "$947",
-      "value_usd": 947.0,
-      "fingerprint": "4d5349595bebeed3",
+      "symbol": "MA",
+      "side": "sell",
+      "amount": "1.354490968 shares",
+      "value_usd": 925.27,
+      "fingerprint": "e2858d74c2564241",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 67.16,
-  "prices_as_of": "2026-12-28T20:05:14Z",
-  "checked_at": "2026-12-28T20:05:16",
+  "cash_after": 992.44,
+  "prices_as_of": "2026-12-29T14:35:10Z",
+  "checked_at": "2026-12-29T14:35:11",
   "orders_file": "trader/pares/orders.json"
 }
