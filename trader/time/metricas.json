@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "companies": [
     {
       "ticker": "CSX",
@@ -47,6 +47,22 @@
       "gross_margin": 75.7,
       "operating_margin": null,
       "net_margin": 19.6,
+      "source": "SEC XBRL company facts"
+    },
+    {
+      "ticker": "XOM",
+      "name": "ExxonMobil Holdings Corp",
+      "cik": "0002115436",
+      "period_end": "2026-09-30",
+      "revenue_ttm": null,
+      "net_income_ttm": null,
+      "eps_ttm": null,
+      "revenue_growth_yoy": 32.7,
+      "eps_growth_yoy": 111.4,
+      "net_income_growth_yoy": 104.2,
+      "gross_margin": null,
+      "operating_margin": null,
+      "net_margin": 13.6,
       "source": "SEC XBRL company facts"
     },
     {
