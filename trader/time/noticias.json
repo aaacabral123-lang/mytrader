@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-29T13:35:00Z",
-  "items": [
-    {
-      "id": "rss:d7c98ac5-b41b-34b6-9226-34b7870c9f7f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VOO",
-      "title": "Invest Like Billionaires With These 4 Developed Market ETFs",
-      "summary": "Most billionaires are boosting developed-market stock bets while trimming private credit. See four top ETFs for capturing this global shift.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invest-billionaires-4-developed-market-120600199.html?.tsrc=rss",
-      "time": "2026-12-29T12:06:00+00:00",
-      "touches": [
-        "VOO"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-29T14:05:00Z",
+  "items": [],
   "atencao": []
 }
