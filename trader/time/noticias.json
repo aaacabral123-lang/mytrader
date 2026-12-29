@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-29T15:35:00Z",
-  "items": [],
+  "as_of": "2026-12-29T16:05:00Z",
+  "items": [
+    {
+      "id": "rss:0bd14f47-9760-3c5b-b846-bd123daae8a8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?",
+      "summary": "XOM's low-cost Permian and Guyana assets stand to gain from firm oil prices, but its valuation tops the industry. Will upstream strength drive further gains?",
+      "link": "https://finance.yahoo.com/energy/articles/oil-prices-remain-high-exxonmobils-145500680.html?.tsrc=rss",
+      "time": "2026-12-29T14:55:00+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
