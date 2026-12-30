@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-30T15:35:00Z",
-  "items": [
-    {
-      "id": "rss:629f20be-ad5e-3775-90c9-d264f53c2e39",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "XOM",
-      "title": "Is ExxonMobil Holdings (XOM) Below Fair Value After Its Iraq Deals?",
-      "summary": "ExxonMobil Holdings has delivered a powerful multi year run, and the stock most recently closed at US$162.84, which puts fresh attention on whether the underlying cash flows still justify that price. With big oil projects in Iraq moving forward and capital spending discipline in the spotlight, investors are increasingly asking how the current share level lines up with the value implied by the company\u2019s future cash generation. Over the past 5 years the stock has returned 192.2%, which raises...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-below-fair-151111761.html?.tsrc=rss",
-      "time": "2026-12-30T15:11:11+00:00",
-      "touches": [
-        "XOM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-30T16:05:00Z",
+  "items": [],
   "atencao": []
 }
