@@ -229,6 +229,16 @@
       "id": "a4b1992a-c58a-4eb9-961e-646f498a2989",
       "approved_by": "robo (automatic, paper)",
       "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+    },
+    {
+      "date": "2026-12-30",
+      "at": "2026-12-30T14:35:07Z",
+      "status": "placed",
+      "symbol": "CSX",
+      "side": "sell",
+      "id": "5f245a0d-601c-4de9-b9e0-969580b0f58d",
+      "approved_by": "robo (automatic, paper)",
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de UNP/CSX voltou ao normal (z -0.02)"
     }
   ]
 }

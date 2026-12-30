@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "MA",
+      "symbol": "CSX",
       "side": "sell",
-      "amount": "1.354490968 shares",
-      "value_usd": 925.27,
-      "fingerprint": "e2858d74c2564241",
+      "amount": "18.947162022 shares",
+      "value_usd": 949.44,
+      "fingerprint": "6ecc64a9d219b4b6",
       "verdict": "PASS",
       "reasons": [],
       "warnings": []
@@ -17,8 +17,8 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 992.44,
-  "prices_as_of": "2026-12-29T14:35:10Z",
-  "checked_at": "2026-12-29T14:35:11",
+  "cash_after": 1941.88,
+  "prices_as_of": "2026-12-30T14:35:07Z",
+  "checked_at": "2026-12-30T14:35:09",
   "orders_file": "trader/pares/orders.json"
 }

@@ -3,12 +3,12 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "MA",
+      "symbol": "CSX",
       "side": "sell",
-      "qty": "1.354490968",
+      "qty": "18.947162022",
       "type": "market",
       "time_in_force": "day",
-      "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias"
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de UNP/CSX voltou ao normal (z -0.02)"
     }
   ]
 }
