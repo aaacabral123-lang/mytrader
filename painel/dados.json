@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-30T15:05:21Z",
+  "as_of": "2026-12-30T15:35:03Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4737.24,
+  "total": 4740.25,
   "invested": 0,
   "cash": 0.0,
-  "change": -262.76,
-  "change_pct": -5.26,
+  "change": -259.75,
+  "change_pct": -5.2,
   "positions": [],
   "targets": [
     {
@@ -26,18 +26,18 @@
   "pares": {
     "start": 4627.69,
     "cash": 1941.71,
-    "value": 4737.24,
-    "change": 109.55,
-    "change_pct": 2.37,
+    "value": 4740.25,
+    "change": 112.56,
+    "change_pct": 2.43,
     "positions": [
       {
         "symbol": "PFE",
         "qty": 34.148607975,
         "avg": 26.589371,
-        "price": 26.71,
-        "value": 912.11,
-        "pl": 4.12,
-        "pl_pct": 0.45,
+        "price": 26.75,
+        "value": 913.48,
+        "pl": 5.49,
+        "pl_pct": 0.6,
         "since": "2026-12-15",
         "pair": "PFE/MRK"
       },
@@ -45,10 +45,10 @@
         "symbol": "XOM",
         "qty": 5.878274363,
         "avg": 161.1,
-        "price": 161.96,
-        "value": 952.05,
-        "pl": 5.06,
-        "pl_pct": 0.53,
+        "price": 162.24,
+        "value": 953.69,
+        "pl": 6.7,
+        "pl_pct": 0.71,
         "since": "2026-12-28",
         "pair": "XOM/CVX"
       },
@@ -68,8 +68,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4768.97,
-    "change_pct": -4.62
+    "value": 4760.93,
+    "change_pct": -4.78
   },
   "long_term": false,
   "regime": {
@@ -3086,6 +3086,11 @@
       "t": "2026-12-30T15:05:21Z",
       "v": 4737.24,
       "b": 4768.97
+    },
+    {
+      "t": "2026-12-30T15:35:03Z",
+      "v": 4740.25,
+      "b": 4760.93
     }
   ],
   "report": "trader/relatorios/2026-12-30.md",
