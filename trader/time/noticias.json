@@ -1,19 +1,21 @@
 {
-  "as_of": "2026-12-30T16:35:00Z",
+  "as_of": "2026-12-30T17:35:00Z",
   "items": [
     {
-      "id": "rss:20d5ac1d-718f-3886-9dfa-5e88f1fb5302",
+      "id": "rss:11b48687-48cb-3659-8081-215933a09f30",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "XOM",
-      "title": "ExxonMobil Holdings (XOM) Approves Final Investment Decision For Papua LNG",
-      "summary": "ExxonMobil Holdings (NYSE:XOM) has approved a final investment decision for the Papua LNG project in Papua New Guinea. The multibillion dollar liquefied natural gas development is one of the largest planned energy projects in the country. The project is expected to support jobs, contracts for local suppliers, and future revenue streams for Papua New Guinea. The Papua LNG final investment decision sits against a wider set of themes our research has uncovered. Our analysis turns up 1 major...",
-      "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-approves-final-160537386.html?.tsrc=rss",
-      "time": "2026-12-30T16:05:37+00:00",
+      "ticker": "PFE",
+      "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
+      "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
+      "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html?.tsrc=rss",
+      "time": "2026-12-30T15:54:00+00:00",
       "touches": [
-        "XOM"
+        "PFE"
       ],
-      "tags": [],
+      "tags": [
+        "capital"
+      ],
       "new": true
     }
   ],
