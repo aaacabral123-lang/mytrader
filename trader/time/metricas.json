@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "companies": [
     {
       "ticker": "CSX",
@@ -15,22 +15,6 @@
       "gross_margin": null,
       "operating_margin": 39.1,
       "net_margin": 26.2,
-      "source": "SEC XBRL company facts"
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard Inc",
-      "cik": "0001141391",
-      "period_end": "2026-09-30",
-      "revenue_ttm": 36288000000,
-      "net_income_ttm": 16958000000,
-      "eps_ttm": 19.12,
-      "revenue_growth_yoy": 14.0,
-      "eps_growth_yoy": 21.7,
-      "net_income_growth_yoy": 17.9,
-      "gross_margin": null,
-      "operating_margin": 59.8,
-      "net_margin": 47.2,
       "source": "SEC XBRL company facts"
     },
     {
