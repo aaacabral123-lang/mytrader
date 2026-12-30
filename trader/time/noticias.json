@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-30T20:05:00Z",
-  "items": [],
+  "as_of": "2026-12-30T20:35:00Z",
+  "items": [
+    {
+      "id": "rss:5e78b04b-9a19-3431-a6b7-aa1bb459aa6e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Exxon Mobil\u2019s (XOM) Guyana Expansion and Permian Growth Are Drawing Hedge Fund Interest",
+      "summary": "We just published our list of 10 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027, and Exxon Mobil Corporation (NYSE:XOM) ranked 9th on this list. Looking ahead to 2027, J.P. Morgan Asset Management highlights that US stocks continue to enjoy strong fundamentals. It forecasts 16% growth in S&P 500 company profits for next [\u2026]",
+      "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-xom-guyana-expansion-202200630.html?.tsrc=rss",
+      "time": "2026-12-30T20:22:00+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
