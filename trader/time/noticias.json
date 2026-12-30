@@ -1,23 +1,5 @@
 {
-  "as_of": "2026-12-30T17:35:00Z",
-  "items": [
-    {
-      "id": "rss:11b48687-48cb-3659-8081-215933a09f30",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "PFE",
-      "title": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
-      "summary": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability.",
-      "link": "https://finance.yahoo.com/healthcare/articles/3-dividend-pharma-stocks-2027-155400656.html?.tsrc=rss",
-      "time": "2026-12-30T15:54:00+00:00",
-      "touches": [
-        "PFE"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-30T18:05:00Z",
+  "items": [],
   "atencao": []
 }
