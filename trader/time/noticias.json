@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-29T23:35:00Z",
-  "items": [],
+  "as_of": "2026-12-30T00:05:00Z",
+  "items": [
+    {
+      "id": "rss:31494772-329e-37b4-aff5-9d6a523d8129",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Why India Just Joined Trump\u2019s Secretive 100-Year Venezuela Oil Power Play",
+      "summary": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China\u2019s influence.",
+      "link": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html?.tsrc=rss",
+      "time": "2026-12-29T23:00:00+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
