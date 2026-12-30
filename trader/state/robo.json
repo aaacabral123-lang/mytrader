@@ -1,14 +1,6 @@
 {
   "cash": 0.0,
-  "pending": [
-    {
-      "id": "5f245a0d-601c-4de9-b9e0-969580b0f58d",
-      "symbol": "CSX",
-      "side": "sell",
-      "sleeve": "pares",
-      "why": "pares, sa\u00edda: a dist\u00e2ncia de UNP/CSX voltou ao normal (z -0.02)"
-    }
-  ],
+  "pending": [],
   "strategy": "indice",
   "last_screen": "2026-11-09",
   "last_report": "2026-12-30",
@@ -17,15 +9,6 @@
     "NVDA": "2026-12-09"
   },
   "fills": [
-    {
-      "at": "2026-10-28T19:02:30Z",
-      "symbol": "ORCL",
-      "side": "sell",
-      "qty": 3.0124,
-      "price": 146.809753,
-      "amount": 442.25,
-      "why": "drifted +8.7 points from its 11.2% target (band 2)"
-    },
     {
       "at": "2026-10-28T19:02:31Z",
       "symbol": "BLK",
@@ -1012,6 +995,16 @@
       "amount": 925.27,
       "why": "pares, sa\u00edda: prazo m\u00e1ximo de 20 dias",
       "sleeve": "pares"
+    },
+    {
+      "at": "2026-12-30T14:35:31Z",
+      "symbol": "CSX",
+      "side": "sell",
+      "qty": 18.947162,
+      "price": 50.101055,
+      "amount": 949.27,
+      "why": "pares, sa\u00edda: a dist\u00e2ncia de UNP/CSX voltou ao normal (z -0.02)",
+      "sleeve": "pares"
     }
   ],
   "curto": {
@@ -1133,7 +1126,7 @@
   },
   "rescreen_done": "2026-11-05T12:05:00Z",
   "pares": {
-    "cash": 992.44,
+    "cash": 1941.71,
     "start": 4627.69,
     "positions": {
       "PFE": {
@@ -1166,79 +1159,79 @@
     },
     "signals": {
       "KO/PEP": {
-        "z": -0.85,
+        "z": -0.78,
         "corr": 0.68
       },
       "V/MA": {
-        "z": 0.78,
+        "z": 0.85,
         "corr": 0.93
       },
       "HD/LOW": {
-        "z": -0.78,
+        "z": -0.93,
         "corr": 0.94
       },
       "XOM/CVX": {
-        "z": -1.53,
+        "z": -1.15,
         "corr": 0.91
       },
       "JPM/BAC": {
-        "z": -0.31,
+        "z": -0.24,
         "corr": 0.78
       },
       "GS/MS": {
-        "z": 0.2,
+        "z": 0.12,
         "corr": 0.91
       },
       "UPS/FDX": {
-        "z": -0.27,
+        "z": 0.15,
         "corr": 0.66
       },
       "MCD/YUM": {
-        "z": 1.89,
+        "z": 1.94,
         "corr": 0.58
       },
       "WMT/TGT": {
-        "z": 0.9,
+        "z": 0.98,
         "corr": 0.35
       },
       "PG/CL": {
-        "z": 1.05,
+        "z": 1.13,
         "corr": 0.79
       },
       "CAT/DE": {
-        "z": 0.85,
+        "z": 0.92,
         "corr": 0.27
       },
       "T/VZ": {
-        "z": 0.38,
+        "z": 0.26,
         "corr": 0.83
       },
       "UNP/CSX": {
-        "z": -0.02,
+        "z": -0.04,
         "corr": 0.88
       },
       "LMT/NOC": {
-        "z": 0.53,
+        "z": 1.05,
         "corr": 0.72
       },
       "PFE/MRK": {
-        "z": -0.68,
+        "z": -0.52,
         "corr": 0.65
       },
       "COST/WMT": {
-        "z": -0.71,
+        "z": -0.54,
         "corr": 0.69
       },
       "MSFT/AAPL": {
-        "z": 0.78,
+        "z": 1.23,
         "corr": 0.22
       },
       "C/WFC": {
-        "z": -1.09,
+        "z": -1.04,
         "corr": 0.77
       },
       "COP/XOM": {
-        "z": 1.37,
+        "z": 1.51,
         "corr": 0.88
       }
     }

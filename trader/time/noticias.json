@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-30T14:35:00Z",
-  "items": [
-    {
-      "id": "rss:569eed8e-16dc-493b-9f98-99eb410f8789",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "VOO",
-      "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
-      "summary": "As part of this week's ETF Report, Interactive Brokers chief strategist Steve Sosnick joins Julie Hyman and Jake Conley on The 8:30 to look back on the record net inflows that ETFs reached in 2026, eyeing the year's biggest ETF winners and losers.",
-      "link": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html?.tsrc=rss",
-      "time": "2026-12-30T14:20:53+00:00",
-      "touches": [
-        "VOO"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-30T15:05:00Z",
+  "items": [],
   "atencao": []
 }
