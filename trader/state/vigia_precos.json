@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T20:35:14Z",
+  "as_of": "2026-12-31T14:35:03Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
@@ -18,8 +18,8 @@
     "VOO": 642.38,
     "HD": 349.373,
     "V": 414.56,
-    "XOM": 161.71,
-    "YUM": 165.109,
+    "XOM": 162.585,
+    "YUM": 163.865,
     "WMT": 125.725,
     "XLB": 49.81,
     "XLY": 119.25,
@@ -36,7 +36,7 @@
     "T": 24.065,
     "MA": 683.39,
     "CSX": 50.09,
-    "PFE": 26.56
+    "PFE": 26.505
   },
   "detail": {
     "ADBE": {
@@ -115,13 +115,13 @@
       "source": "yahoo"
     },
     "XOM": {
-      "prev_close": 162.84,
-      "time": "2026-12-30T20:35:10Z",
+      "prev_close": 161.78,
+      "time": "2026-12-31T14:35:02Z",
       "source": "yahoo"
     },
     "YUM": {
-      "prev_close": 165.91,
-      "time": "2026-12-30T20:35:11Z",
+      "prev_close": 165.16,
+      "time": "2026-12-31T14:34:58Z",
       "source": "yahoo"
     },
     "WMT": {
@@ -205,8 +205,8 @@
       "source": "yahoo"
     },
     "PFE": {
-      "prev_close": 26.67,
-      "time": "2026-12-30T20:35:13Z",
+      "prev_close": 26.54,
+      "time": "2026-12-31T14:35:03Z",
       "source": "yahoo"
     }
   }
