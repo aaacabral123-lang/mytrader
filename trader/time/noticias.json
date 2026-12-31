@@ -1,5 +1,21 @@
 {
-  "as_of": "2026-12-31T00:35:00Z",
-  "items": [],
+  "as_of": "2026-12-31T01:05:00Z",
+  "items": [
+    {
+      "id": "rss:de3b8dd6-ce12-39fb-b3e5-59fe9881a52c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "How Exxon and Chevron Could Rewrite Iraq\u2019s Oil Future",
+      "summary": "ExxonMobil and Chevron are targeting a combined output of 1.77 million bpd from Iraq\u2019s Majnoon and West Qurna 2 supergiant oilfields.",
+      "link": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html?.tsrc=rss",
+      "time": "2026-12-31T00:00:00+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
