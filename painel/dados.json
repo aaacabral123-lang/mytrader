@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-31T20:05:24Z",
+  "as_of": "2026-12-31T20:35:23Z",
   "paper": true,
   "strategy": "indice",
   "rules": "Growing, profitable, not priced for perfection",
   "start": 5000.0,
-  "total": 4719.59,
+  "total": 4721.52,
   "invested": 0,
   "cash": 0.0,
-  "change": -280.41,
-  "change_pct": -5.61,
+  "change": -278.48,
+  "change_pct": -5.57,
   "positions": [],
   "targets": [
     {
@@ -26,18 +26,18 @@
   "pares": {
     "start": 4627.69,
     "cash": 1941.71,
-    "value": 4719.59,
-    "change": 91.9,
-    "change_pct": 1.99,
+    "value": 4721.52,
+    "change": 93.83,
+    "change_pct": 2.03,
     "positions": [
       {
         "symbol": "PFE",
         "qty": 34.148607975,
         "avg": 26.589371,
-        "price": 26.305,
-        "value": 898.28,
-        "pl": -9.71,
-        "pl_pct": -1.07,
+        "price": 26.3118,
+        "value": 898.51,
+        "pl": -9.48,
+        "pl_pct": -1.04,
         "since": "2026-12-15",
         "pair": "PFE/MRK"
       },
@@ -45,10 +45,10 @@
         "symbol": "XOM",
         "qty": 5.878274363,
         "avg": 161.1,
-        "price": 162.94,
-        "value": 957.81,
-        "pl": 10.82,
-        "pl_pct": 1.14,
+        "price": 162.87,
+        "value": 957.39,
+        "pl": 10.4,
+        "pl_pct": 1.1,
         "since": "2026-12-28",
         "pair": "XOM/CVX"
       },
@@ -56,10 +56,10 @@
         "symbol": "YUM",
         "qty": 5.636324734,
         "avg": 163.58,
-        "price": 163.545,
-        "value": 921.79,
-        "pl": -0.2,
-        "pl_pct": -0.02,
+        "price": 163.92,
+        "value": 923.91,
+        "pl": 1.92,
+        "pl_pct": 0.21,
         "since": "2026-12-21",
         "pair": "MCD/YUM"
       }
@@ -68,8 +68,8 @@
   "benchmark": {
     "symbol": "SPY",
     "since": "2026-10-28",
-    "value": 4682.04,
-    "change_pct": -6.36
+    "value": 4685.96,
+    "change_pct": -6.28
   },
   "long_term": false,
   "regime": {
@@ -3211,6 +3211,11 @@
       "t": "2026-12-31T20:05:24Z",
       "v": 4719.59,
       "b": 4682.04
+    },
+    {
+      "t": "2026-12-31T20:35:23Z",
+      "v": 4721.52,
+      "b": 4685.96
     }
   ],
   "report": "trader/relatorios/2026-12-31.md",
