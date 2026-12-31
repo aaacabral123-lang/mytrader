@@ -1,21 +1,5 @@
 {
-  "as_of": "2026-12-31T17:35:00Z",
-  "items": [
-    {
-      "id": "rss:c0ed9e11-7403-3823-9118-66ddf3b1e6bb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "XOM",
-      "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
-      "summary": "BP's exploration gains and crude near $80 a barrel support its growth ambitions. Can asset sales and disciplined spending strengthen its balance sheet?",
-      "link": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html?.tsrc=rss",
-      "time": "2026-12-31T16:08:00+00:00",
-      "touches": [
-        "XOM"
-      ],
-      "tags": [],
-      "new": true
-    }
-  ],
+  "as_of": "2026-12-31T18:05:00Z",
+  "items": [],
   "atencao": []
 }
