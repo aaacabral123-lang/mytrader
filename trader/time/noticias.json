@@ -1,5 +1,21 @@
 {
-  "as_of": "2027-01-01T16:05:00Z",
-  "items": [],
+  "as_of": "2027-01-01T16:35:00Z",
+  "items": [
+    {
+      "id": "rss:0f28fe22-6261-3c26-b23d-ed0c62dc2f68",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "XOM",
+      "title": "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
+      "summary": "ExxonMobil Holdings (XOM) is back in focus after Baghdad inked major development deals for Iraq\u2019s Majnoon and West Qurna 2 oilfields, while the group also approved its Papua LNG investment. Recent deals in Iraq and the Papua LNG approval slot into a story of steady momentum for ExxonMobil Holdings, with the share price up 33.49% year to date and supported by a 39.66% total shareholder return over the past year. Scan ExxonMobil Holdings alongside a curated 39 power grid technology and...",
+      "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-bargain-iraq-160528008.html?.tsrc=rss",
+      "time": "2027-01-01T16:05:28+00:00",
+      "touches": [
+        "XOM"
+      ],
+      "tags": [],
+      "new": true
+    }
+  ],
   "atencao": []
 }
