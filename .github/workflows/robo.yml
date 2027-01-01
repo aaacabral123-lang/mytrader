@@ -37,6 +37,10 @@ jobs:
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the newest main, not the commit from when the run was queued: a backup cron that
+          # waited an hour started from stale files and could not push for 6 hours (12/29)
+          ref: main
 
       - uses: actions/setup-python@v5
         with:

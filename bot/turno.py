@@ -54,10 +54,17 @@ def save(push):
     git("commit", "-m", "robô: rodada %s" % dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"))
     if push:
         for _ in range(3):
-            if git("pull", "--rebase", "--quiet").returncode == 0 and git("push", "--quiet").returncode == 0:
+            # on a conflict this round's files win (they are the newest state); a failed rebase is
+            # always aborted, or its conflict markers break every later run of the shift (12/29)
+            if git("pull", "--rebase", "-X", "theirs", "--quiet").returncode != 0:
+                git("rebase", "--abort")
+            elif git("push", "--quiet").returncode == 0:
                 return
             time.sleep(5)
         print("aviso: não consegui enviar o estado ao GitHub", file=sys.stderr)
+        # start the next run from GitHub's copy rather than from a commit that cannot be pushed
+        if git("fetch", "--quiet", "origin").returncode == 0:
+            git("reset", "--hard", "--quiet", "@{u}")
 
 
 def dispatch_next():
